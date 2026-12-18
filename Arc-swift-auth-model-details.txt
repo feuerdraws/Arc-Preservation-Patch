@@ -1,0 +1,242 @@
+﻿ARC AUTHENTICATION MODEL DETAILS
+Read-only Swift reflection inspection
+
+========================================
+TYPE: StorableAuthState
+Context descriptor: 0x33B4304
+Field descriptor: 0x4E5F088
+Record stride: 12
+Field count: 2
+
+[0] version
+  Type reference RVA: 0x511C680
+  No local nominal type reference.
+
+[1] session
+  Type reference RVA: 0x511F124
+  Direct: BaseModels.AuthSession (descriptor 0x33B4180)
+
+========================================
+TYPE: AuthSession
+Context descriptor: 0x33B4180
+Field descriptor: 0x4E5F020
+Record stride: 12
+Field count: 4
+
+[0] user
+  Type reference RVA: 0x511F148
+  Indirect: BaseModels.User (descriptor 0x33B4C60)
+
+[1] _finishedOnboarding
+  Type reference RVA: 0x511F10E
+  Indirect: DecodableDefault.Wrapper (descriptor 0x35DCAD0)
+  Indirect: Sources.True (descriptor 0x35DCC50)
+
+[2] _wasExistingUser
+  Type reference RVA: 0x511F10E
+  Indirect: DecodableDefault.Wrapper (descriptor 0x35DCAD0)
+  Indirect: Sources.True (descriptor 0x35DCC50)
+
+[3] emailChangePendingVerification
+  Type reference RVA: 0x511F11C
+  Direct: AuthSession.EmailChangePendingVerification (descriptor 0x33B4250)
+
+========================================
+TYPE: AuthenticationResult
+Context descriptor: 0x3A424E8
+Field descriptor: 0x4F37F28
+Record stride: 12
+Field count: 6
+
+[0] session
+  Type reference RVA: 0x511F124
+  Direct: BaseModels.AuthSession (descriptor 0x33B4180)
+
+[1] isNewUser
+  Type reference RVA: 0x511C07E
+  No local nominal type reference.
+
+[2] memberCardConfiguration
+  Type reference RVA: 0x5261670
+  Indirect: MembershipCard.MembershipCardConfiguration (descriptor 0x3A9A86C)
+
+[3] profileInfos
+  Type reference RVA: 0x51AA96C
+  Indirect: NonEmpty.NonEmpty (descriptor 0x3A42B24)
+  Indirect: AuthenticationResult.ProfileInfo (descriptor 0x3A425B4)
+
+[4] enableArcMax
+  Type reference RVA: 0x511C07E
+  No local nominal type reference.
+
+[5] adBlockerSelection
+  Type reference RVA: 0x5261678
+  Indirect: AdBlockersSelection.Selection (descriptor 0x3A4554C)
+
+========================================
+TYPE: AuthFeature.Action
+Context descriptor: 0x35A33F8
+Field descriptor: 0x4EB53F0
+Record stride: 12
+Field count: 16
+
+[0] signedIn
+  Type reference RVA: 0x51A50C6
+  Indirect: BaseModels.AuthSession (descriptor 0x33B4180)
+
+[1] onUserUpdated
+  Type reference RVA: 0x511D3DA
+  Indirect: BaseModels.User (descriptor 0x33B4C60)
+
+[2] finalized
+  Type reference RVA: 0x51A50D6
+  Indirect: AuthFeature.AuthenticationResult (descriptor 0x3A424E8)
+
+[3] userAuthenticated
+  Type reference RVA: 0x51A50D6
+  Indirect: AuthFeature.AuthenticationResult (descriptor 0x3A424E8)
+
+[4] wizard
+  Type reference RVA: 0x51A50DC
+  Indirect: AuthWizard.Action (descriptor 0x3A370B0)
+
+[5] _finishOnboarding
+  Type reference RVA: 0x51A50E2
+  Indirect: OrderedCollections.OrderedSet (descriptor 0x398F180)
+  Indirect: BaseModels.TopApp (descriptor 0x3A46A6C)
+  Indirect: AdBlockersSelection.Selection (descriptor 0x3A4554C)
+
+[6] onBeginSignOut
+  Associated type: NONE
+
+[7] onCompleteSignOut
+  Associated type: NONE
+
+[8] clearEmailChangePendingVerification
+  Associated type: NONE
+
+[9] onCheckFirebaseToken
+  Associated type: NONE
+
+[10] windowClosed
+  Associated type: NONE
+
+[11] windowCreated
+  Associated type: NONE
+
+[12] onPressCmdW
+  Associated type: NONE
+
+[13] _noop
+  Associated type: NONE
+
+[14] reset
+  Associated type: NONE
+
+[15] _closeOnboardingWindow
+  Associated type: NONE
+
+========================================
+TYPE: ArcApplication
+Context descriptor: 0x33A06B8
+Field descriptor: 0x4E5CA68
+Record stride: 12
+Field count: 20
+
+[0] runLoopMode
+  Type reference RVA: 0x511CD4A
+  Indirect: RunLoopIntegration.RunLoopIntegrationMode (descriptor 0x3572298)
+
+[1] mainWindowsManager
+  Type reference RVA: 0x511CD50
+  Indirect: AppFeature.MainWindowsManager (descriptor 0x3572634)
+
+[2] unboxingManager
+  Type reference RVA: 0x511CD56
+  Indirect: AuthFeature.UnboxingManager (descriptor 0x35A3EA4)
+
+[3] followUpDefaultBrowserPromptUIManager
+  Type reference RVA: 0x511CD5E
+  Indirect: DefaultBrowserPrompts.FollowUpDefaultBrowserPromptUIManager (descriptor 0x35A4D78)
+
+[4] subscriptions
+  Type reference RVA: 0x511C6B4
+  Indirect: OpenCombine.AnyCancellable (descriptor 0x34A1E70)
+
+[5] xamlControlsResources
+  Type reference RVA: 0x511CD66
+  Indirect: WinUI.XamlControlsResources (descriptor 0x34E8600)
+
+[6] settings
+  Type reference RVA: 0x511CD6E
+  Indirect: UWP.UISettings (descriptor 0x3573908)
+
+[7] windowInteractiveCreationManager
+  Type reference RVA: 0x511CD74
+  Indirect: DragAndDrop.WindowInteractiveCreationManager (descriptor 0x35A7744)
+
+[8] importMenuProvider
+  Type reference RVA: 0x511CD7C
+  Indirect: ImportMenuFeature.ImportMenuProvider (descriptor 0x35A5874)
+
+[9] initialAuthState
+  Type reference RVA: 0x511C108
+  Indirect: BaseModels.StorableAuthState (descriptor 0x33B4304)
+
+[10] _archiveDataStore
+  Type reference RVA: 0x511CBF0
+  Indirect: Dependencies.Dependency (descriptor 0x3492C90)
+  Indirect: Storable.StorableDataStore (descriptor 0x34331C4)
+  Indirect: StorableArchive.StorableArchive (descriptor 0x3575950)
+
+[11] _defaultBrowserPromptsDataStore
+  Type reference RVA: 0x511CC12
+  Indirect: Dependencies.Dependency (descriptor 0x3492C90)
+  Indirect: Storable.StorableDataStore (descriptor 0x34331C4)
+  Indirect: DefaultBrowserPrompts.StorableDefaultBrowserPromptsState (descriptor 0x35BB494)
+
+[12] _membershipCardDataStore
+  Type reference RVA: 0x511CC34
+  Indirect: Dependencies.Dependency (descriptor 0x3492C90)
+  Indirect: Storable.StorableDataStore (descriptor 0x34331C4)
+  Indirect: MembershipCard.StorableMembershipCardState (descriptor 0x35BB85C)
+
+[13] _sidebarStorableDataStore
+  Type reference RVA: 0x511CC56
+  Indirect: Dependencies.Dependency (descriptor 0x3492C90)
+  Indirect: Storable.StorableDataStore (descriptor 0x34331C4)
+  Indirect: StorableSidebar.StorableSidebar (descriptor 0x357EB40)
+
+[14] _windowsDataStore
+  Type reference RVA: 0x511CC78
+  Indirect: Dependencies.Dependency (descriptor 0x3492C90)
+  Indirect: Storable.StorableDataStore (descriptor 0x34331C4)
+  Indirect: StorableWindows.StorableWindows (descriptor 0x35BBC40)
+
+[15] _sidebarDataStore
+  Type reference RVA: 0x511CC9A
+  Indirect: Dependencies.Dependency (descriptor 0x3492C90)
+  Indirect: SidebarDataStore.SidebarDataStore (descriptor 0x3576B94)
+
+[16] _liveDataStore
+  Type reference RVA: 0x511CCB2
+  Indirect: Dependencies.Dependency (descriptor 0x3492C90)
+  Indirect: Storable.StorableDataStore (descriptor 0x34331C4)
+  Indirect: LiveFoldersFeature.StorableLiveData (descriptor 0x3577294)
+
+[17] $__lazy_storage_$_store
+  Type reference RVA: 0x511CD84
+  Indirect: ComposableArchitecture.Store (descriptor 0x357FA50)
+  Indirect: AppFeature.AppState (descriptor 0x3592AD4)
+  Indirect: SharedAppFeature.AppAction (descriptor 0x3588E0C)
+
+[18] $__lazy_storage_$_lifecycleStore
+  Type reference RVA: 0x511CD98
+  Indirect: ComposableArchitecture.Store (descriptor 0x357FA50)
+  Indirect: AppFeature.AppState (descriptor 0x3592AD4)
+  Indirect: PlatformAction.LifecycleAction (descriptor 0x3594AC0)
+
+[19] pendingActivations
+  Type reference RVA: 0x511CD14
+  Indirect: SingleInstancing.ActivationKind (descriptor 0x342A0D0)
+
