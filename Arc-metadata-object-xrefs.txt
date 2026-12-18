@@ -1,0 +1,32 @@
+﻿ARC SWIFT METADATA OBJECT CROSS-REFERENCES
+Read-only scan of .text
+
+AuthSession metadata: 0x33B41B0
+StorableAuthState metadata: 0x33B4330
+
+Matches: 24
+
+LEA | Instruction RVA: 0x95F20 | Target RVA: 0x33B41B0 | Bytes: 4C-8D-0D-89-E2-31-03
+LEA | Instruction RVA: 0x95F21 | Target RVA: 0x33B41B0 | Bytes: 8D-0D-89-E2-31-03
+LEA | Instruction RVA: 0x9684D | Target RVA: 0x33B4330 | Bytes: 48-8D-05-DC-DA-31-03
+LEA | Instruction RVA: 0x9684E | Target RVA: 0x33B4330 | Bytes: 8D-05-DC-DA-31-03
+LEA | Instruction RVA: 0x9690C | Target RVA: 0x33B4330 | Bytes: 48-8D-15-1D-DA-31-03
+LEA | Instruction RVA: 0x9690D | Target RVA: 0x33B4330 | Bytes: 8D-15-1D-DA-31-03
+LEA | Instruction RVA: 0x971C0 | Target RVA: 0x33B41B0 | Bytes: 48-8D-05-E9-CF-31-03
+LEA | Instruction RVA: 0x971C1 | Target RVA: 0x33B41B0 | Bytes: 8D-05-E9-CF-31-03
+LEA | Instruction RVA: 0x97AC0 | Target RVA: 0x33B4330 | Bytes: 48-8D-05-69-C8-31-03
+LEA | Instruction RVA: 0x97AC1 | Target RVA: 0x33B4330 | Bytes: 8D-05-69-C8-31-03
+LEA | Instruction RVA: 0x9977D | Target RVA: 0x33B41B0 | Bytes: 48-8D-15-2C-AA-31-03
+LEA | Instruction RVA: 0x9977E | Target RVA: 0x33B41B0 | Bytes: 8D-15-2C-AA-31-03
+LEA | Instruction RVA: 0x998FE | Target RVA: 0x33B41B0 | Bytes: 48-8D-15-AB-A8-31-03
+LEA | Instruction RVA: 0x998FF | Target RVA: 0x33B41B0 | Bytes: 8D-15-AB-A8-31-03
+LEA | Instruction RVA: 0x99B8D | Target RVA: 0x33B4330 | Bytes: 48-8D-15-9C-A7-31-03
+LEA | Instruction RVA: 0x99B8E | Target RVA: 0x33B4330 | Bytes: 8D-15-9C-A7-31-03
+LEA | Instruction RVA: 0x99BCD | Target RVA: 0x33B4330 | Bytes: 48-8D-15-5C-A7-31-03
+LEA | Instruction RVA: 0x99BCE | Target RVA: 0x33B4330 | Bytes: 8D-15-5C-A7-31-03
+LEA | Instruction RVA: 0x99C0D | Target RVA: 0x33B4330 | Bytes: 48-8D-15-1C-A7-31-03
+LEA | Instruction RVA: 0x99C0E | Target RVA: 0x33B4330 | Bytes: 8D-15-1C-A7-31-03
+LEA | Instruction RVA: 0x99CDD | Target RVA: 0x33B4330 | Bytes: 48-8D-15-4C-A6-31-03
+LEA | Instruction RVA: 0x99CDE | Target RVA: 0x33B4330 | Bytes: 8D-15-4C-A6-31-03
+LEA | Instruction RVA: 0x99D1D | Target RVA: 0x33B41B0 | Bytes: 48-8D-15-8C-A4-31-03
+LEA | Instruction RVA: 0x99D1E | Target RVA: 0x33B41B0 | Bytes: 8D-15-8C-A4-31-03
