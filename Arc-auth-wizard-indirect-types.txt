@@ -1,0 +1,72 @@
+﻿ARC AUTH WIZARD INDIRECT TYPE RESOLUTION
+Image base: 0x180000000
+
+ACTION: welcome
+  Reference RVA: 0x525FBD2
+  Reference kind: 0x02
+  Initial target: 0x3A36B00
+  Indirect pointer VA: 0x183BF7270
+  Resolved descriptor RVA: 0x3BF7270
+  Descriptor flags: 0x00000052
+  Descriptor kind: 18
+  Descriptor name: Action
+
+ACTION: closedSignups
+  Reference RVA: 0x525FBD8
+  Reference kind: 0x02
+  Initial target: 0x3A36B68
+  Indirect pointer VA: 0x183BF6BA0
+  Resolved descriptor RVA: 0x3BF6BA0
+  Descriptor flags: 0x00000052
+  Descriptor kind: 18
+  Descriptor name: Action
+
+ACTION: signIn
+  Reference RVA: 0x525FBDE
+  Reference kind: 0x02
+  Initial target: 0x3A36BE0
+  Indirect pointer VA: 0x183A40E20
+  Resolved descriptor RVA: 0x3A40E20
+  Descriptor flags: 0x00000052
+  Descriptor kind: 18
+  Descriptor name: Action
+
+ACTION: startSetup
+  Reference RVA: 0x51A511A
+  Reference kind: 0x01
+  Initial target: 0x35A358C
+  Resolved descriptor RVA: 0x35A358C
+  Descriptor flags: 0x00000052
+  Descriptor kind: 18
+  Descriptor name: SetupMode
+
+ACTION: setup
+  Reference RVA: 0x525FBE4
+  Reference kind: 0x02
+  Initial target: 0x3A37100
+  Indirect pointer VA: 0x183C38A28
+  Resolved descriptor RVA: 0x3C38A28
+  Descriptor flags: 0x00000052
+  Descriptor kind: 18
+  Descriptor name: Action
+
+ACTION: updateSetupMode
+  Reference RVA: 0x525FBEA
+  Reference kind: 0x02
+  Initial target: 0x3A36F60
+  Indirect pointer VA: 0x1835A358C
+  Resolved descriptor RVA: 0x35A358C
+  Descriptor flags: 0x00000052
+  Descriptor kind: 18
+  Descriptor name: SetupMode
+
+ACTION: syncSetup
+  Reference RVA: 0x525FC04
+  Reference kind: 0x02
+  Initial target: 0x3A36C90
+  Indirect pointer VA: 0x183C38EC8
+  Resolved descriptor RVA: 0x3C38EC8
+  Descriptor flags: 0x00000052
+  Descriptor kind: 18
+  Descriptor name: Action
+
