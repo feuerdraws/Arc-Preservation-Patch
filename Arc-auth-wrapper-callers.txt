@@ -1,0 +1,8 @@
+﻿ARC AUTHSESSION WRAPPER CALLERS
+Read-only scan of .text
+
+Wrapper 0x95FC0
+Wrapper 0x98750
+
+Matches: 0
+
