@@ -1,0 +1,7 @@
+﻿AUTH WIZARD STATE LOGIC CALLER SCAN
+Targets: candidate action/state bridge and comparison routine.
+
+JMP to Structured-value comparison candidate at RVA 0x6DFDC0 -> RVA 0x6F6C90
+CALL to AuthWizard action/state bridge candidate at RVA 0x6F502A -> RVA 0x6F5E50
+
+Indirect references are not included.
