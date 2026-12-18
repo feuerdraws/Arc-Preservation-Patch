@@ -1,0 +1,6 @@
+﻿DIRECT CALL/JUMP REFERENCES
+Target RVA: 0x6E1870
+
+CALL at RVA 0x6E8A5A (raw 0x6E805A)
+
+Note: indirect calls and function-pointer references are not included.
