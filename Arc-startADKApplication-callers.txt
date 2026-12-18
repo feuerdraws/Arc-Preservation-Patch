@@ -1,0 +1,10 @@
+﻿ARC START ADK APPLICATION CALLER ANALYSIS
+Read-only static inspection
+Target function RVA: 0xD460
+Total candidates: 1
+
+========================================
+Instruction: JMP at RVA 0xE4AC
+Destination: 0xD460
+Containing function: NOT FOUND
+
