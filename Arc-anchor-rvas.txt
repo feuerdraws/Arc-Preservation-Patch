@@ -1,0 +1,12 @@
+﻿startADKApplication(initialAuthState:activations:) | Section: .rdata | File: 0x3398C50 | RVA: 0x339A250
+restoreBrowser called on uninitialized ADKApplication | Section: .rdata | File: 0x339A5D0 | RVA: 0x339BBD0
+handleCloseLastWindow(isClosingAuthWindow:) | Section: .rdata | File: 0x33A08F0 | RVA: 0x33A1EF0
+StorableAuthState | Section: .rdata | File: 0x33B2CF0 | RVA: 0x33B42F0
+AuthSession | Section: .rdata | File: 0x33B2B73 | RVA: 0x33B4173
+SessionRestorationPolicy | Section: .rdata | File: 0x339B6C7 | RVA: 0x339CCC7
+SessionRestorationPolicy | Section: .rdata | File: 0x3462837 | RVA: 0x3463E37
+BrowserRestorationStartingCallback | Section: .rdata | File: 0x343F830 | RVA: 0x3440E30
+BrowserRestorationStartingCallback | Section: .rdata | File: 0x3466818 | RVA: 0x3467E18
+BrowserRestorationCompletion | Section: .rdata | File: 0x343F720 | RVA: 0x3440D20
+BrowserRestorationCompletion | Section: .rdata | File: 0x3466878 | RVA: 0x3467E78
+postRedirectionInitialization(hasIdentity:) | Section: .rdata | File: 0x33985F0 | RVA: 0x3399BF0
