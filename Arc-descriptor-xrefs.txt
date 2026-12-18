@@ -1,0 +1,8 @@
+﻿ARC SWIFT DESCRIPTOR CROSS-REFERENCES
+Read-only scan of .text
+
+AuthSession descriptor: 0x33B4180
+StorableAuthState descriptor: 0x33B4304
+
+Matches: 0
+
