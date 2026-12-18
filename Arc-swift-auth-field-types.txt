@@ -1,0 +1,413 @@
+﻿ARC SWIFT AUTHENTICATION FIELD TYPE INSPECTION
+Read-only metadata inspection
+
+========================================
+TYPE: ArcApplication
+Field descriptor RVA: 0x4E5CA68
+Descriptor kind: 1
+Record stride: 12
+Field count: 20
+
+[0] runLoopMode
+  Flags: 0x00000002
+  Type reference RVA: 0x511CD4A
+  HEX: 02 95 3B 28 FE 00
+ENCODED: <02><95>;(<FE><NUL>
+
+[1] mainWindowsManager
+  Flags: 0x00000000
+  Type reference RVA: 0x511CD50
+  HEX: 02 97 3B 28 FE 00
+ENCODED: <02><97>;(<FE><NUL>
+
+[2] unboxingManager
+  Flags: 0x00000002
+  Type reference RVA: 0x511CD56
+  HEX: 02 99 3B 28 FE 53 67 00
+ENCODED: <02><99>;(<FE>Sg<NUL>
+
+[3] followUpDefaultBrowserPromptUIManager
+  Flags: 0x00000002
+  Type reference RVA: 0x511CD5E
+  HEX: 02 99 3B 28 FE 53 67 00
+ENCODED: <02><99>;(<FE>Sg<NUL>
+
+[4] subscriptions
+  Flags: 0x00000002
+  Type reference RVA: 0x511C6B4
+  HEX: 53 68 79 02 18 05 28 FE 47 00
+ENCODED: Shy<02><18><05>(<FE>G<NUL>
+
+[5] xamlControlsResources
+  Flags: 0x00000002
+  Type reference RVA: 0x511CD66
+  HEX: 02 A1 3B 28 FE 53 67 00
+ENCODED: <02><A1>;(<FE>Sg<NUL>
+
+[6] settings
+  Flags: 0x00000000
+  Type reference RVA: 0x511CD6E
+  HEX: 02 A1 3B 28 FE 00
+ENCODED: <02><A1>;(<FE><NUL>
+
+[7] windowInteractiveCreationManager
+  Flags: 0x00000002
+  Type reference RVA: 0x511CD74
+  HEX: 02 A3 3B 28 FE 53 67 00
+ENCODED: <02><A3>;(<FE>Sg<NUL>
+
+[8] importMenuProvider
+  Flags: 0x00000002
+  Type reference RVA: 0x511CD7C
+  HEX: 02 A3 3B 28 FE 53 67 00
+ENCODED: <02><A3>;(<FE>Sg<NUL>
+
+[9] initialAuthState
+  Flags: 0x00000000
+  Type reference RVA: 0x511C108
+  HEX: 02 C7 D9 27 FE 53 67 00
+ENCODED: <02><C7><D9>'<FE>Sg<NUL>
+
+[10] _archiveDataStore
+  Flags: 0x00000002
+  Type reference RVA: 0x511CBF0
+  HEX: 02 9F 34 28 FE 79 02 A1 34 28 FE 79 02 A3 34 28 FE 47 47 00
+ENCODED: <02><9F>4(<FE>y<02><A1>4(<FE>y<02><A3>4(<FE>GG<NUL>
+
+[11] _defaultBrowserPromptsDataStore
+  Flags: 0x00000002
+  Type reference RVA: 0x511CC12
+  HEX: 02 7D 34 28 FE 79 02 7F 34 28 FE 79 02 41 35 28 FE 47 47 00
+ENCODED: <02>}4(<FE>y<02><7F>4(<FE>y<02>A5(<FE>GG<NUL>
+
+[12] _membershipCardDataStore
+  Flags: 0x00000002
+  Type reference RVA: 0x511CC34
+  HEX: 02 5B 34 28 FE 79 02 5D 34 28 FE 79 02 67 35 28 FE 47 47 00
+ENCODED: <02>[4(<FE>y<02>]4(<FE>y<02>g5(<FE>GG<NUL>
+
+[13] _sidebarStorableDataStore
+  Flags: 0x00000002
+  Type reference RVA: 0x511CC56
+  HEX: 02 39 34 28 FE 79 02 3B 34 28 FE 79 02 8D 35 28 FE 47 47 00
+ENCODED: <02>94(<FE>y<02>;4(<FE>y<02><8D>5(<FE>GG<NUL>
+
+[14] _windowsDataStore
+  Flags: 0x00000002
+  Type reference RVA: 0x511CC78
+  HEX: 02 17 34 28 FE 79 02 19 34 28 FE 79 02 B3 35 28 FE 47 47 00
+ENCODED: <02><17>4(<FE>y<02><19>4(<FE>y<02><B3>5(<FE>GG<NUL>
+
+[15] _sidebarDataStore
+  Flags: 0x00000002
+  Type reference RVA: 0x511CC9A
+  HEX: 02 F5 33 28 FE 79 02 DF 35 28 FE 5F 70 47 00
+ENCODED: <02><F5>3(<FE>y<02><DF>5(<FE>_pG<NUL>
+
+[16] _liveDataStore
+  Flags: 0x00000002
+  Type reference RVA: 0x511CCB2
+  HEX: 02 DD 33 28 FE 79 02 DF 33 28 FE 79 02 09 36 28 FE 47 47 00
+ENCODED: <02><DD>3(<FE>y<02><DF>3(<FE>y<02><09>6(<FE>GG<NUL>
+
+[17] $__lazy_storage_$_store
+  Flags: 0x00000002
+  Type reference RVA: 0x511CD84
+  HEX: 02 A3 3B 28 FE 79 02 A5 3B 28 FE 02 A8 3B 28 FE 47 53 67 00
+ENCODED: <02><A3>;(<FE>y<02><A5>;(<FE><02><A8>;(<FE>GSg<NUL>
+
+[18] $__lazy_storage_$_lifecycleStore
+  Flags: 0x00000002
+  Type reference RVA: 0x511CD98
+  HEX: 02 8F 3B 28 FE 79 02 91 3B 28 FE 02 9C 3B 28 FE 47 53 67 00
+ENCODED: <02><8F>;(<FE>y<02><91>;(<FE><02><9C>;(<FE>GSg<NUL>
+
+[19] pendingActivations
+  Flags: 0x00000002
+  Type reference RVA: 0x511CD14
+  HEX: 53 63 53 79 02 F7 35 28 FE 47 53 67 00
+ENCODED: ScSy<02><F7>5(<FE>GSg<NUL>
+
+========================================
+TYPE: AuthFeature.Action
+Field descriptor RVA: 0x4EB53F0
+Descriptor kind: 3
+Record stride: 12
+Field count: 16
+
+[0] signedIn
+  Flags: 0x00000000
+  Type reference RVA: 0x51A50C6
+  HEX: 02 31 DC 3F FE 37 73 65 73 73 69 6F 6E 5F 74 00
+ENCODED: <02>1<DC>?<FE>7session_t<NUL>
+
+[1] onUserUpdated
+  Flags: 0x00000000
+  Type reference RVA: 0x511D3DA
+  HEX: 02 B5 48 28 FE 53 67 00
+ENCODED: <02><B5>H(<FE>Sg<NUL>
+
+[2] finalized
+  Flags: 0x00000000
+  Type reference RVA: 0x51A50D6
+  HEX: 02 61 E3 3F FE 00
+ENCODED: <02>a<E3>?<FE><NUL>
+
+[3] userAuthenticated
+  Flags: 0x00000000
+  Type reference RVA: 0x51A50D6
+  HEX: 02 61 E3 3F FE 00
+ENCODED: <02>a<E3>?<FE><NUL>
+
+[4] wizard
+  Flags: 0x00000000
+  Type reference RVA: 0x51A50DC
+  HEX: 02 63 E3 3F FE 00
+ENCODED: <02>c<E3>?<FE><NUL>
+
+[5] _finishOnboarding
+  Flags: 0x00000000
+  Type reference RVA: 0x51A50E2
+  HEX: 02 65 E3 3F FE 79 02 67 E3 3F FE 47 5F 53 62 31 32 65 6E 61 62 6C 65 41 72 63 4D 61 78 02 58 E3 3F FE 31 38 61 64 42 6C 6F 63 6B 65 72 53 65 6C 65 63 74 69 6F 6E 74 00
+ENCODED: <02>e<E3>?<FE>y<02>g<E3>?<FE>G_Sb12enableArcMax<02>X<E3>?<FE>18adBlockerSelectiont<NUL>
+
+[6] onBeginSignOut
+  Flags: 0x00000000
+  Type reference: NONE
+
+[7] onCompleteSignOut
+  Flags: 0x00000000
+  Type reference: NONE
+
+[8] clearEmailChangePendingVerification
+  Flags: 0x00000000
+  Type reference: NONE
+
+[9] onCheckFirebaseToken
+  Flags: 0x00000000
+  Type reference: NONE
+
+[10] windowClosed
+  Flags: 0x00000000
+  Type reference: NONE
+
+[11] windowCreated
+  Flags: 0x00000000
+  Type reference: NONE
+
+[12] onPressCmdW
+  Flags: 0x00000000
+  Type reference: NONE
+
+[13] _noop
+  Flags: 0x00000000
+  Type reference: NONE
+
+[14] reset
+  Flags: 0x00000000
+  Type reference: NONE
+
+[15] _closeOnboardingWindow
+  Flags: 0x00000000
+  Type reference: NONE
+
+========================================
+TYPE: WindowsFeature.WindowsState
+Field descriptor RVA: 0x4EB5AD4
+Descriptor kind: 0
+Record stride: 12
+Field count: 27
+
+[0] restorableWindows
+  Flags: 0x00000002
+  Type reference RVA: 0x51A58F2
+  HEX: 53 61 79 02 AA 0B 40 FE 47 00
+ENCODED: Say<02><AA><0B>@<FE>G<NUL>
+
+[1] persistedWindows
+  Flags: 0x00000002
+  Type reference RVA: 0x51A59CC
+  HEX: 02 0B 0D 40 FE 79 02 F5 0A 40 FE 02 C8 0A 40 FE 47 00
+ENCODED: <02><0B><0D>@<FE>y<02><F5><0A>@<FE><02><C8><0A>@<FE>G<NUL>
+
+[2] webContentBehaviorConfiguration
+  Flags: 0x00000000
+  Type reference RVA: 0x51A1B4E
+  HEX: 02 A9 73 3E FE 00
+ENCODED: <02><A9>s><FE><NUL>
+
+[3] keyWindowHistory
+  Flags: 0x00000002
+  Type reference RVA: 0x51A59DE
+  HEX: 02 09 0D 40 FE 79 02 F3 0A 40 FE 47 00
+ENCODED: <02><09><0D>@<FE>y<02><F3><0A>@<FE>G<NUL>
+
+[4] sidebarViewPreferences
+  Flags: 0x00000002
+  Type reference RVA: 0x51A59EC
+  HEX: 02 03 0D 40 FE 00
+ENCODED: <02><03><0D>@<FE><NUL>
+
+[5] keyBindingsState
+  Flags: 0x00000000
+  Type reference RVA: 0x519F5A2
+  HEX: 02 15 8B 3D FE 00
+ENCODED: <02><15><8B>=<FE><NUL>
+
+[6] lastFocusedSpaceID
+  Flags: 0x00000002
+  Type reference RVA: 0x51A5938
+  HEX: 02 77 0B 40 FE 79 02 79 0B 40 FE 47 53 67 00
+ENCODED: <02>w<0B>@<FE>y<02>y<0B>@<FE>GSg<NUL>
+
+[7] spacesWithCollapsedPinnedSections
+  Flags: 0x00000002
+  Type reference RVA: 0x51A5948
+  HEX: 53 68 79 02 64 0B 40 FE 79 02 66 0B 40 FE 47 47 00
+ENCODED: Shy<02>d<0B>@<FE>y<02>f<0B>@<FE>GG<NUL>
+
+[8] sidebar
+  Flags: 0x00000002
+  Type reference RVA: 0x519F59C
+  HEX: 02 13 8B 3D FE 00
+ENCODED: <02><13><8B>=<FE><NUL>
+
+[9] sidebarWidth
+  Flags: 0x00000002
+  Type reference RVA: 0x51A59F2
+  HEX: 02 DD 82 E8 FE 00
+ENCODED: <02><DD><82><E8><FE><NUL>
+
+[10] sidebarBannerState
+  Flags: 0x00000000
+  Type reference RVA: 0x51A3E94
+  HEX: 02 13 EB 3E FE 53 67 00
+ENCODED: <02><13><EB>><FE>Sg<NUL>
+
+[11] devToolsState
+  Flags: 0x00000002
+  Type reference RVA: 0x51A59F8
+  HEX: 02 0F 0D 40 FE 00
+ENCODED: <02><0F><0D>@<FE><NUL>
+
+[12] newDefaultBrowserPromptType
+  Flags: 0x00000000
+  Type reference RVA: 0x51A553C
+  HEX: 02 2B F1 3F FE 53 67 00
+ENCODED: <02>+<F1>?<FE>Sg<NUL>
+
+[13] featureFlags
+  Flags: 0x00000002
+  Type reference RVA: 0x511D4AC
+  HEX: 02 43 43 28 FE 00
+ENCODED: <02>CC(<FE><NUL>
+
+[14] authSession
+  Flags: 0x00000000
+  Type reference RVA: 0x511F124
+  HEX: 01 5B 50 29 FE 53 67 00
+ENCODED: <01>[P)<FE>Sg<NUL>
+
+[15] isReadyToDisplayDebugModeEnabled
+  Flags: 0x00000002
+  Type reference RVA: 0x511C07E
+  HEX: 53 62 00
+ENCODED: Sb<NUL>
+
+[16] downloadsState
+  Flags: 0x00000002
+  Type reference RVA: 0x51A2454
+  HEX: 02 C3 9C 3E FE 00
+ENCODED: <02><C3><9C>><FE><NUL>
+
+[17] sidebarItemDragState
+  Flags: 0x00000002
+  Type reference RVA: 0x51A58B0
+  HEX: 02 DF 09 40 FE 53 67 00
+ENCODED: <02><DF><09>@<FE>Sg<NUL>
+
+[18] topBarDisplayedPreference
+  Flags: 0x00000002
+  Type reference RVA: 0x511C07E
+  HEX: 53 62 00
+ENCODED: Sb<NUL>
+
+[19] autoApproveExtensionIDs
+  Flags: 0x00000000
+  Type reference RVA: 0x51A0412
+  HEX: 53 68 79 53 53 47 00
+ENCODED: ShySSG<NUL>
+
+[20] platformData
+  Flags: 0x00000002
+  Type reference RVA: 0x51A59FE
+  HEX: 02 29 0D 40 FE 53 67 00
+ENCODED: <02>)<0D>@<FE>Sg<NUL>
+
+[21] pictureInPictureState
+  Flags: 0x00000002
+  Type reference RVA: 0x519E6BA
+  HEX: 02 5D 41 3D FE 53 67 00
+ENCODED: <02>]A=<FE>Sg<NUL>
+
+[22] liveCalendarsState
+  Flags: 0x00000002
+  Type reference RVA: 0x51A3F70
+  HEX: 02 BF EC 3E FE 00
+ENCODED: <02><BF><EC>><FE><NUL>
+
+[23] persistedLiveFoldersState
+  Flags: 0x00000002
+  Type reference RVA: 0x51A3F76
+  HEX: 02 C1 EC 3E FE 00
+ENCODED: <02><C1><EC>><FE><NUL>
+
+[24] isRestoringSession
+  Flags: 0x00000002
+  Type reference RVA: 0x511C07E
+  HEX: 53 62 00
+ENCODED: Sb<NUL>
+
+[25] preferencesState
+  Flags: 0x00000002
+  Type reference RVA: 0x51A58E2
+  HEX: 02 7D 0B 40 FE 53 67 00
+ENCODED: <02>}<0B>@<FE>Sg<NUL>
+
+[26] pendingDocumentPipState
+  Flags: 0x00000002
+  Type reference RVA: 0x51A58EA
+  HEX: 02 7D 0B 40 FE 53 67 00
+ENCODED: <02>}<0B>@<FE>Sg<NUL>
+
+========================================
+TYPE: ADKApplicationFeatures
+Field descriptor RVA: 0x4E5C2DC
+Descriptor kind: 0
+Record stride: 12
+Field count: 4
+
+[0] sessionRestorationPolicy
+  Flags: 0x00000000
+  Type reference RVA: 0x511C69A
+  HEX: 01 3D 0E 28 FE 00
+ENCODED: <01>=<0E>(<FE><NUL>
+
+[1] shouldLoadAllProfilesAtStartup
+  Flags: 0x00000000
+  Type reference RVA: 0x511C07E
+  HEX: 53 62 00
+ENCODED: Sb<NUL>
+
+[2] quitRunLoopOnTermination
+  Flags: 0x00000000
+  Type reference RVA: 0x511C07E
+  HEX: 53 62 00
+ENCODED: Sb<NUL>
+
+[3] periodicallyEmptyWorkQueueOnBrowserWindowResize
+  Flags: 0x00000000
+  Type reference RVA: 0x511C07E
+  HEX: 53 62 00
+ENCODED: Sb<NUL>
+
