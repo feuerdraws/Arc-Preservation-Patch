@@ -1,0 +1,89 @@
+﻿ARC AUTH WIZARD ACTION ASSOCIATED TYPE REFERENCES
+Field descriptor RVA: 0x4F36BC4
+
+[0] featureFlagsChanged
+  Type reference RVA: 0x51A1322
+  Symbolic reference kind: 0x02
+  Displacement: -29487747
+  Calculated target RVA: 0x35820A0
+  Reference bytes: 02 7D 0D 3E FE 79 02 CF 0B 3E FE 5F 70 47 00 00 02 9D A2 E8 FE 79 02 6F 0D 3E FE 02 BA 0B 3E FE
+  Target bytes: 78 3F 59 83 01 00 00 00 D4 18 9A 83 01 00 00 00 BC 41 59 83 01 00 00 00 60 7A 5F 80 01 00 00 00
+
+[1] welcome
+  Type reference RVA: 0x525FBD2
+  Symbolic reference kind: 0x02
+  Displacement: -25333971
+  Calculated target RVA: 0x3A36B00
+  Reference bytes: 02 2D 6F 7D FE 00 02 8F 6F 7D FE 00 02 01 70 7D FE 00 02 1B 75 7D FE 00 02 75 73 7D FE 5F 02 BF
+  Target bytes: 70 72 BF 83 01 00 00 00 30 AA 59 81 01 00 00 00 00 00 00 00 00 00 00 00 00 04 00 00 00 00 00 00
+
+[2] closedSignups
+  Type reference RVA: 0x525FBD8
+  Symbolic reference kind: 0x02
+  Displacement: -25333873
+  Calculated target RVA: 0x3A36B68
+  Reference bytes: 02 8F 6F 7D FE 00 02 01 70 7D FE 00 02 1B 75 7D FE 00 02 75 73 7D FE 5F 02 BF F8 DC FE 31 30 73
+  Target bytes: A0 6B BF 83 01 00 00 00 B0 73 5A 81 01 00 00 00 00 00 00 00 00 00 00 00 00 04 00 00 00 00 00 00
+
+[3] signIn
+  Type reference RVA: 0x525FBDE
+  Symbolic reference kind: 0x02
+  Displacement: -25333759
+  Calculated target RVA: 0x3A36BE0
+  Reference bytes: 02 01 70 7D FE 00 02 1B 75 7D FE 00 02 75 73 7D FE 5F 02 BF F8 DC FE 31 30 73 69 67 6E 55 70 44
+  Target bytes: 20 0E A4 83 01 00 00 00 C0 73 5A 81 01 00 00 00 00 00 00 00 00 00 00 00 00 04 00 00 00 00 00 00
+
+[4] startSetup
+  Type reference RVA: 0x51A511A
+  Symbolic reference kind: 0x01
+  Displacement: -29367183
+  Calculated target RVA: 0x35A358C
+  Reference bytes: 01 71 E4 3F FE 00 FF 09 0E E0 54 FB 00 00 01 53 E5 3F FE 00 FF 07 F0 E0 54 FB 00 00 02 E9 E5 3F
+  Target bytes: 52 00 00 00 30 FF FF FF EC FF FF FF 88 FB 14 FD 58 1F 91 01 00 00 00 00 03 00 00 00 00 00 00 00
+
+[5] _fetchedImportSources
+  Type reference RVA: 0x51A5692
+  Symbolic reference kind: 0x53
+  Displacement: 2046982497
+  Calculated target RVA: 0x7F1CCFF4
+  Reference bytes: 53 61 79 02 7A FC 3F FE 47 00 02 4B FE 3F FE 00 02 4D FE 3F FE 00 02 4F FE 3F FE 00 53 61 79 02
+  Target bytes: (unmapped)
+
+[6] setup
+  Type reference RVA: 0x525FBE4
+  Symbolic reference kind: 0x02
+  Displacement: -25332453
+  Calculated target RVA: 0x3A37100
+  Reference bytes: 02 1B 75 7D FE 00 02 75 73 7D FE 5F 02 BF F8 DC FE 31 30 73 69 67 6E 55 70 44 61 74 65 74 00 00
+  Target bytes: 28 8A C3 83 01 00 00 00 C0 05 01 80 01 00 00 00 60 FF 00 80 01 00 00 00 C0 05 01 80 01 00 00 00
+
+[7] updateSetupMode
+  Type reference RVA: 0x525FBEA
+  Symbolic reference kind: 0x02
+  Displacement: -25332875
+  Calculated target RVA: 0x3A36F60
+  Reference bytes: 02 75 73 7D FE 5F 02 BF F8 DC FE 31 30 73 69 67 6E 55 70 44 61 74 65 74 00 00 02 8B 70 7D FE 00
+  Target bytes: 8C 35 5A 83 01 00 00 00 A4 B5 A4 83 01 00 00 00 18 39 58 83 01 00 00 00 88 77 9C 83 01 00 00 00
+
+[8] startSyncSetup
+  Type reference RVA: 0x511C24C
+  Symbolic reference kind: 0x53
+  Displacement: 16777299
+  Calculated target RVA: 0x611C2A0
+  Reference bytes: 53 53 00 00 01 FB E9 27 FE 00 24 73 53 59 00 00 53 61 79 01 EC E9 27 FE 47 00 FF 07 A8 4E EF FA
+  Target bytes: (unmapped)
+
+[9] syncSetup
+  Type reference RVA: 0x525FC04
+  Symbolic reference kind: 0x02
+  Displacement: -25333621
+  Calculated target RVA: 0x3A36C90
+  Reference bytes: 02 8B 70 7D FE 00 01 71 75 7D FE 00 FF 09 1E 47 34 FC 00 00 01 53 76 7D FE 00 02 89 78 7D FE 79
+  Target bytes: C8 8E C3 83 01 00 00 00 D0 73 5A 81 01 00 00 00 00 00 00 00 00 00 00 00 00 04 00 00 00 00 00 00
+
+[10] appear
+  Associated type: none
+
+[11] finalizedWindowSettings
+  Associated type: none
+
