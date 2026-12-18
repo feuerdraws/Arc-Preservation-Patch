@@ -1,0 +1,17 @@
+﻿ARC AUTHSESSION FUNCTION POINTER REFERENCES
+Read-only scan of binary data
+
+=================================
+AuthSession wrapper 0x95FC0
+VA: 0x180095FC0
+RVA matches: 1
+  File offset: 0x488A3C4
+VA matches: 0
+
+=================================
+AuthSession wrapper 0x98750
+VA: 0x180098750
+RVA matches: 1
+  File offset: 0x488A49C
+VA matches: 0
+
