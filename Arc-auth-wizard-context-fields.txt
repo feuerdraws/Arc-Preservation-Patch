@@ -1,0 +1,86 @@
+ARC AUTH WIZARD FIELD EXTRACTION
+Arc.dll: C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll
+
+========================================
+TYPE: AuthWizard
+Descriptor RVA: 0x4F36ABC
+Kind: 0
+Stride: 12
+Count: 4
+
+[0] _importingClient
+    Type reference RVA: 0x51A8450
+
+[1] _featureFlagsClient
+    Type reference RVA: 0x511CDAC
+
+[2] _mainQueue
+    Type reference RVA: 0x511D6F6
+
+[3] _analyticsClient
+    Type reference RVA: 0x511C2DE
+
+========================================
+TYPE: AuthWizard.Stage
+Descriptor RVA: 0x4F36B78
+Kind: 3
+Stride: 12
+Count: 5
+
+[0] welcome
+    Type reference RVA: 0x525FBB4
+
+[1] signIn
+    Type reference RVA: 0x525FBBA
+
+[2] closedSignups
+    Type reference RVA: 0x525FBC0
+
+[3] setup
+    Type reference RVA: 0x525FBC6
+
+[4] syncSetup
+    Type reference RVA: 0x525FBCC
+
+========================================
+TYPE: AuthWizard.Action
+Descriptor RVA: 0x4F36BC4
+Kind: 3
+Stride: 12
+Count: 12
+
+[0] featureFlagsChanged
+    Type reference RVA: 0x51A1322
+
+[1] welcome
+    Type reference RVA: 0x525FBD2
+
+[2] closedSignups
+    Type reference RVA: 0x525FBD8
+
+[3] signIn
+    Type reference RVA: 0x525FBDE
+
+[4] startSetup
+    Type reference RVA: 0x51A511A
+
+[5] _fetchedImportSources
+    Type reference RVA: 0x51A5692
+
+[6] setup
+    Type reference RVA: 0x525FBE4
+
+[7] updateSetupMode
+    Type reference RVA: 0x525FBEA
+
+[8] startSyncSetup
+    Type reference RVA: 0x511C24C
+
+[9] syncSetup
+    Type reference RVA: 0x525FC04
+
+[10] appear
+    Type reference RVA: 0x4F36C50
+
+[11] finalizedWindowSettings
+    Type reference RVA: 0x4F36C5C
