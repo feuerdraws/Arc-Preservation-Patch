@@ -1,158 +1,107 @@
-﻿ARC PROCESS PENDING RUN LOOP WORK CALLER ANALYSIS
+﻿ARC PROCESS PENDING RUN LOOP WORK ANALYSIS
 
-Known call instruction RVA: 0x10204
-Known destination RVA: 0xD3D0
-Expected Swift symbol: 
+Swift symbol: ProcessPendingRunLoopWork()
+Symbol RVA: 0x101E0
+Forwarding stub RVA: 0x10200
+Startup dispatcher RVA: 0xD3D0
 
-Function boundary: 0x10200-0x1020F
-Unwind RVA: 0x405AC68
+EXCEPTION TABLE BOUNDARIES
 
-DIRECT BRANCH REFERENCES TO FUNCTION RVA 0x10200
+ProcessPendingRunLoopWork symbol: RVA 0x101E0
+  Begin: 0x101E0
+  End: 0x101F9
+  Unwind RVA: 0x405AC60
+
+Forwarding stub calling D3D0: RVA 0x10200
+  Begin: 0x10200
+  End: 0x1020F
+  Unwind RVA: 0x405AC68
+
+DIRECT BRANCH REFERENCES
+
+ProcessPendingRunLoopWork symbol
+Target RVA: 0x101E0
+Total candidates: 0
+
+Forwarding stub calling D3D0
+Target RVA: 0x10200
 Total candidates: 2
 
 CALL at RVA 0x105A4
+Containing function: 0x105A0-0x105AF
 
 C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:	file format coff-x86-64
 
 Disassembly of section .text:
 
 00000001800101e0 <$s3Arc25ProcessPendingRunLoopWorkyyF>:
-180010574: a2 38 03 31 d2 c3 66 0f 1f  	movabs	byte ptr [0x1f0f66c3d2310338], al
-18001057d: 44 00 00                    	add	byte ptr [rax], r8b
-180010580: 48 83 ec 28                 	sub	rsp, 0x28
-180010584: e8 47 fe ff ff              	call	0x1800103d0 <$s3Arc25ProcessPendingRunLoopWorkyyF+0x1f0>
-180010589: 90                          	nop
-18001058a: 48 83 c4 28                 	add	rsp, 0x28
-18001058e: c3                          	ret
-18001058f: 90                          	nop
-180010590: 48 83 ec 28                 	sub	rsp, 0x28
-180010594: e8 37 fe ff ff              	call	0x1800103d0 <$s3Arc25ProcessPendingRunLoopWorkyyF+0x1f0>
-180010599: 90                          	nop
-18001059a: 48 83 c4 28                 	add	rsp, 0x28
-18001059e: c3                          	ret
-18001059f: 90                          	nop
 1800105a0: 48 83 ec 28                 	sub	rsp, 0x28
 1800105a4: e8 57 fc ff ff              	call	0x180010200 <$s3Arc25ProcessPendingRunLoopWorkyyF+0x20>
 1800105a9: 90                          	nop
 1800105aa: 48 83 c4 28                 	add	rsp, 0x28
 1800105ae: c3                          	ret
-1800105af: 90                          	nop
-1800105b0: 48 83 ec 28                 	sub	rsp, 0x28
-1800105b4: e8 47 fc ff ff              	call	0x180010200 <$s3Arc25ProcessPendingRunLoopWorkyyF+0x20>
-1800105b9: 90                          	nop
-1800105ba: 48 83 c4 28                 	add	rsp, 0x28
-1800105be: c3                          	ret
-1800105bf: cc                          	int3
-1800105c0: 48 89 c8                    	mov	rax, rcx
-1800105c3: c3                          	ret
-1800105c4: cc                          	int3
-1800105c5: cc                          	int3
-1800105c6: cc                          	int3
-1800105c7: cc                          	int3
-1800105c8: cc                          	int3
-1800105c9: cc                          	int3
-1800105ca: cc                          	int3
-1800105cb: cc                          	int3
-1800105cc: cc                          	int3
-1800105cd: cc                          	int3
-1800105ce: cc                          	int3
-1800105cf: cc                          	int3
-1800105d0: 56                          	push	rsi
-1800105d1: 48 83 ec 20                 	sub	rsp, 0x20
-1800105d5: 48 89 ce                    	mov	rsi, rcx
-1800105d8: 31 c9                       	xor	ecx, ecx
-1800105da: e8 61 ea 19 00              	call	0x1801af040 <$s3Arc20MainThreadTaskRunnerCMa+0x19c480>
-1800105df: 4c 8b 40 f8                 	mov	r8, qword ptr [rax - 0x8]
-1800105e3: 48 89 f1                    	mov	rcx, rsi
-1800105e6: 48 89 c2                    	mov	rdx, rax
-1800105e9: 41 ff 50 08                 	call	qword ptr [r8 + 0x8]
-1800105ed: 48 89 f0                    	mov	rax, rsi
-1800105f0: 48 83 c4 20                 	add	rsp, 0x20
 
 CALL at RVA 0x105B4
+Containing function: 0x105B0-0x105BF
 
 C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:	file format coff-x86-64
 
 Disassembly of section .text:
 
 00000001800101e0 <$s3Arc25ProcessPendingRunLoopWorkyyF>:
-180010584: e8 47 fe ff ff              	call	0x1800103d0 <$s3Arc25ProcessPendingRunLoopWorkyyF+0x1f0>
-180010589: 90                          	nop
-18001058a: 48 83 c4 28                 	add	rsp, 0x28
-18001058e: c3                          	ret
-18001058f: 90                          	nop
-180010590: 48 83 ec 28                 	sub	rsp, 0x28
-180010594: e8 37 fe ff ff              	call	0x1800103d0 <$s3Arc25ProcessPendingRunLoopWorkyyF+0x1f0>
-180010599: 90                          	nop
-18001059a: 48 83 c4 28                 	add	rsp, 0x28
-18001059e: c3                          	ret
-18001059f: 90                          	nop
-1800105a0: 48 83 ec 28                 	sub	rsp, 0x28
-1800105a4: e8 57 fc ff ff              	call	0x180010200 <$s3Arc25ProcessPendingRunLoopWorkyyF+0x20>
-1800105a9: 90                          	nop
-1800105aa: 48 83 c4 28                 	add	rsp, 0x28
-1800105ae: c3                          	ret
-1800105af: 90                          	nop
 1800105b0: 48 83 ec 28                 	sub	rsp, 0x28
 1800105b4: e8 47 fc ff ff              	call	0x180010200 <$s3Arc25ProcessPendingRunLoopWorkyyF+0x20>
 1800105b9: 90                          	nop
 1800105ba: 48 83 c4 28                 	add	rsp, 0x28
 1800105be: c3                          	ret
-1800105bf: cc                          	int3
-1800105c0: 48 89 c8                    	mov	rax, rcx
-1800105c3: c3                          	ret
-1800105c4: cc                          	int3
-1800105c5: cc                          	int3
-1800105c6: cc                          	int3
-1800105c7: cc                          	int3
-1800105c8: cc                          	int3
-1800105c9: cc                          	int3
-1800105ca: cc                          	int3
-1800105cb: cc                          	int3
-1800105cc: cc                          	int3
-1800105cd: cc                          	int3
-1800105ce: cc                          	int3
-1800105cf: cc                          	int3
-1800105d0: 56                          	push	rsi
-1800105d1: 48 83 ec 20                 	sub	rsp, 0x20
-1800105d5: 48 89 ce                    	mov	rsi, rcx
-1800105d8: 31 c9                       	xor	ecx, ecx
-1800105da: e8 61 ea 19 00              	call	0x1801af040 <$s3Arc20MainThreadTaskRunnerCMa+0x19c480>
-1800105df: 4c 8b 40 f8                 	mov	r8, qword ptr [rax - 0x8]
-1800105e3: 48 89 f1                    	mov	rcx, rsi
-1800105e6: 48 89 c2                    	mov	rdx, rax
-1800105e9: 41 ff 50 08                 	call	qword ptr [r8 + 0x8]
-1800105ed: 48 89 f0                    	mov	rax, rsi
-1800105f0: 48 83 c4 20                 	add	rsp, 0x20
-1800105f4: 5e                          	pop	rsi
-1800105f5: c3                          	ret
-1800105f6: cc                          	int3
-1800105f7: cc                          	int3
-1800105f8: cc                          	int3
-1800105f9: cc                          	int3
-1800105fa: cc                          	int3
-1800105fb: cc                          	int3
-1800105fc: cc                          	int3
-1800105fd: cc                          	int3
-1800105fe: cc                          	int3
-1800105ff: cc                          	int3
-180010600: 56                          	push	rsi
-180010601: 48 83 ec 20                 	sub	rsp, 0x20
 
-COMPLETE PROCESS PENDING RUN LOOP WORK FUNCTION
-
+DISASSEMBLY AROUND SYMBOL AND FORWARDING STUB
 
 C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:	file format coff-x86-64
 
 Disassembly of section .text:
 
+00000001800101c0 <ProcessPendingRunLoopWork>:
+1800101c0: 48 83 ec 28                 	sub	rsp, 0x28
+1800101c4: e8 c7 f7 09 00              	call	0x1800af990 <$s3Arc20MainThreadTaskRunnerCMa+0x9cdd0>
+1800101c9: 48 8b 08                    	mov	rcx, qword ptr [rax]
+1800101cc: 48 8b 50 08                 	mov	rdx, qword ptr [rax + 0x8]
+1800101d0: 48 83 c4 28                 	add	rsp, 0x28
+1800101d4: e9 b7 f4 09 00              	jmp	0x1800af690 <$s3Arc20MainThreadTaskRunnerCMa+0x9cad0>
+1800101d9: 0f 1f 80 00 00 00 00        	nop	dword ptr [rax]
+
 00000001800101e0 <$s3Arc25ProcessPendingRunLoopWorkyyF>:
+1800101e0: 48 83 ec 28                 	sub	rsp, 0x28
+1800101e4: e8 a7 f7 09 00              	call	0x1800af990 <$s3Arc20MainThreadTaskRunnerCMa+0x9cdd0>
+1800101e9: 48 8b 08                    	mov	rcx, qword ptr [rax]
+1800101ec: 48 8b 50 08                 	mov	rdx, qword ptr [rax + 0x8]
+1800101f0: 48 83 c4 28                 	add	rsp, 0x28
+1800101f4: e9 97 f4 09 00              	jmp	0x1800af690 <$s3Arc20MainThreadTaskRunnerCMa+0x9cad0>
+1800101f9: 0f 1f 80 00 00 00 00        	nop	dword ptr [rax]
 180010200: 48 83 ec 28                 	sub	rsp, 0x28
 180010204: e8 c7 d1 ff ff              	call	0x18000d3d0 <.text+0xc3d0>
 180010209: 90                          	nop
 18001020a: 48 83 c4 28                 	add	rsp, 0x28
 18001020e: c3                          	ret
+18001020f: 90                          	nop
+180010210: 55                          	push	rbp
+180010211: 41 57                       	push	r15
+180010213: 41 56                       	push	r14
+180010215: 41 55                       	push	r13
+180010217: 56                          	push	rsi
+180010218: 57                          	push	rdi
+180010219: 53                          	push	rbx
+18001021a: 48 81 ec b0 00 00 00        	sub	rsp, 0xb0
+180010221: 48 8d ac 24 80 00 00 00     	lea	rbp, [rsp + 0x80]
+180010229: 4d 89 e6                    	mov	r14, r12
+18001022c: 4c 89 45 20                 	mov	qword ptr [rbp + 0x20], r8
+180010230: 48 89 55 18                 	mov	qword ptr [rbp + 0x18], rdx
+180010234: 88 4d 2f                    	mov	byte ptr [rbp + 0x2f], cl
+180010237: 48 83 ec 20                 	sub	rsp, 0x20
+18001023b: 31 c9                       	xor	ecx, ecx
+18001023d: e8 fe ed 19 00              	call	0x1801af040 <$s3Arc20MainThreadTaskRunnerCMa+0x19c480>
 
-SECTION INFORMATION
-.text RVA: 0x1000
-Exception entries parsed: 202341
+EXCEPTION DIRECTORY
+RVA: 0x4B48000
+Size: 0x250CBC
+Entries parsed: 202341
