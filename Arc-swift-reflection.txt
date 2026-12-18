@@ -1,0 +1,26 @@
+﻿ARC SWIFT REFLECTION REPORT
+Read-only metadata inspection
+
+================================
+Type: AuthSession
+Kind: 17 (struct)
+Descriptor RVA: 0x33B4180
+Accessor RVA: 0x971C0
+Field descriptor RVA: 0x4E5F020
+Field count: 4
+  user
+  _finishedOnboarding
+  _wasExistingUser
+  emailChangePendingVerification
+
+================================
+Type: StorableAuthState
+Kind: 17 (struct)
+Descriptor RVA: 0x33B4304
+Accessor RVA: 0x97AC0
+Field descriptor RVA: 0x4E5F088
+Field count: 2
+  version
+  session
+
+
