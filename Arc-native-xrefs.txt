@@ -1,0 +1,6 @@
+﻿postRedirectionInitialization [anchor - 32] | Instruction RVA: 0xA139 | Function: 0x9C80-0xAC32 | Bytes: 48 8D 2D 90 FA 38 03
+startADKApplication [anchor - 32] | Instruction RVA: 0xDC51 | Function: 0xD460-0xE492 | Bytes: 4C 8D 25 D8 C5 38 03
+startADKApplication [anchor - 32] | Instruction RVA: 0xE50F | Function: 0xE4C0-0xF248 | Bytes: 48 8D 05 1A BD 38 03
+startADKApplication | Instruction RVA: 0xEE60 | Function: 0xE4C0-0xF248 | Bytes: 48 8D 0D E9 B3 38 03
+restoreBrowser diagnostic [anchor - 32] | Instruction RVA: 0x1F6F7 | Function: 0x1F4F0-0x1F75B | Bytes: 48 8D 05 B2 C4 37 03
+handleCloseLastWindow [anchor - 32] | Instruction RVA: 0x4DF35 | Function: 0x4DA80-0x4E378 | Bytes: 48 8D 3D 94 3F 35 03
