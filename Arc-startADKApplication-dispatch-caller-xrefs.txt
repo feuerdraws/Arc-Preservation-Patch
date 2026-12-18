@@ -1,0 +1,72 @@
+﻿ARC START ADK APPLICATION DISPATCH CALLER XREFS
+
+Target function RVA: 0xD3D0
+Target function VA: 0x18000D3D0
+
+DIRECT BRANCH REFERENCES
+Total candidates: 1
+
+CALL rel32 at RVA 0x10204
+
+C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:	file format coff-x86-64
+
+Disassembly of section .text:
+
+00000001800101e0 <$s3Arc25ProcessPendingRunLoopWorkyyF>:
+180010204: e8 c7 d1 ff ff              	call	0x18000d3d0 <.text+0xc3d0>
+180010209: 90                          	nop
+18001020a: 48 83 c4 28                 	add	rsp, 0x28
+18001020e: c3                          	ret
+18001020f: 90                          	nop
+180010210: 55                          	push	rbp
+180010211: 41 57                       	push	r15
+180010213: 41 56                       	push	r14
+180010215: 41 55                       	push	r13
+180010217: 56                          	push	rsi
+180010218: 57                          	push	rdi
+180010219: 53                          	push	rbx
+18001021a: 48 81 ec b0 00 00 00        	sub	rsp, 0xb0
+180010221: 48 8d ac 24 80 00 00 00     	lea	rbp, [rsp + 0x80]
+180010229: 4d 89 e6                    	mov	r14, r12
+18001022c: 4c 89 45 20                 	mov	qword ptr [rbp + 0x20], r8
+180010230: 48 89 55 18                 	mov	qword ptr [rbp + 0x18], rdx
+180010234: 88 4d 2f                    	mov	byte ptr [rbp + 0x2f], cl
+180010237: 48 83 ec 20                 	sub	rsp, 0x20
+18001023b: 31 c9                       	xor	ecx, ecx
+18001023d: e8 fe ed 19 00              	call	0x1801af040 <$s3Arc20MainThreadTaskRunnerCMa+0x19c480>
+180010242: 48 83 c4 20                 	add	rsp, 0x20
+
+RIP-RELATIVE REFERENCE CANDIDATES
+Total candidates: 0
+
+ABSOLUTE POINTER REFERENCES
+Total: 0
+
+
+SECTION INFORMATION
+.text        RVA 0x1000 | Raw 0x600 | Size 0x3397400
+.rdata       RVA 0x3399000 | Raw 0x3397A00 | Size 0xFDC400
+.data        RVA 0x4376000 | Raw 0x4373E00 | Size 0x50EE00
+.pdata       RVA 0x4B48000 | Raw 0x4882C00 | Size 0x250E00
+.detourc     RVA 0x4D99000 | Raw 0x4AD3A00 | Size 0x2400
+.detourd     RVA 0x4D9C000 | Raw 0x4AD5E00 | Size 0x200
+.sw5acfn     RVA 0x4D9D000 | Raw 0x4AD6000 | Size 0x200
+.sw5asty     RVA 0x4D9E000 | Raw 0x4AD6200 | Size 0x63A00
+.sw5bltn     RVA 0x4E02000 | Raw 0x4B39C00 | Size 0x24600
+.sw5cptr     RVA 0x4E27000 | Raw 0x4B5E200 | Size 0x34C00
+.sw5flmd     RVA 0x4E5C000 | Raw 0x4B92E00 | Size 0x130600
+.sw5hash     RVA 0x4F8D000 | Raw 0x4CC3400 | Size 0xB600
+.sw5mpen     RVA 0x4F99000 | Raw 0x4CCEA00 | Size 0x3E00
+.sw5prt      RVA 0x4F9D000 | Raw 0x4CD2800 | Size 0xA00
+.sw5prtc     RVA 0x4F9E000 | Raw 0x4CD3200 | Size 0x24800
+.sw5ratt     RVA 0x4FC3000 | Raw 0x4CF7A00 | Size 0x200
+.sw5repl     RVA 0x4FC4000 | Raw 0x4CF7C00 | Size 0x200
+.sw5reps     RVA 0x4FC5000 | Raw 0x4CF7E00 | Size 0x200
+.sw5rfst     RVA 0x4FC6000 | Raw 0x4CF8000 | Size 0x128000
+.sw5test     RVA 0x50EE000 | Raw 0x4E20000 | Size 0x200
+.sw5tym2     RVA 0x50EF000 | Raw 0x4E20200 | Size 0x200
+.sw5tymd     RVA 0x50F0000 | Raw 0x4E20400 | Size 0x2B400
+.sw5tyrf     RVA 0x511C000 | Raw 0x4E4B800 | Size 0x18DC00
+.tls         RVA 0x52AA000 | Raw 0x4FD9400 | Size 0x400
+.rsrc        RVA 0x52AB000 | Raw 0x4FD9800 | Size 0x400
+.reloc       RVA 0x52AC000 | Raw 0x4FD9C00 | Size 0x164600
