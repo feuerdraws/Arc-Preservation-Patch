@@ -1,0 +1,182 @@
+ARC ONBOARDING VIEW NATIVE XREF REPORT
+Arc.dll: C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll
+Image base: 0x180000000
+Xref hits: 102
+
+========== TARGETS ==========
+0x03A36E48 AuthWizard descriptor
+0x0159B9F0 AuthWizard accessor
+0x04F36ABC AuthWizard field descriptor
+0x03A36E78 AuthWizard metadata object
+0x03A370B0 AuthWizard.Action descriptor
+0x015A4260 AuthWizard.Action accessor
+0x04F36BC4 AuthWizard.Action field descriptor
+0x03A370E0 AuthWizard.Action metadata object
+0x03A36FF8 AuthWizard.Stage descriptor
+0x0159E9D0 AuthWizard.Stage accessor
+0x04F36B78 AuthWizard.Stage field descriptor
+0x03A37028 AuthWizard.Stage metadata object
+0x03D17F40 AuthScreen descriptor
+0x025AA770 AuthScreen accessor
+0x04F7D9AC AuthScreen field descriptor
+0x03D17F70 AuthScreen metadata object
+0x03D18300 AuthView descriptor
+0x025AD500 AuthView accessor
+0x04F7DA9C AuthView field descriptor
+0x03D8F320 ClosedSignupsView descriptor
+0x0280A7A0 ClosedSignupsView accessor
+0x04F86134 ClosedSignupsView field descriptor
+0x03D8F8B0 SignInView descriptor
+0x0280D9B0 SignInView accessor
+0x04F861A4 SignInView field descriptor
+
+========== XREF HITS ==========
+RIP LEA source=0x006B2B5F target=0x03A37028 NO .pdata MATCH [AuthWizard.Stage metadata object]
+RIP LEA source=0x006E15E6 target=0x03A370E0 function 0x6E15B0-0x6E1870 [AuthWizard.Action metadata object]
+RIP LEA source=0x006E163F target=0x03A36E78 function 0x6E15B0-0x6E1870 [AuthWizard metadata object]
+RIP LEA source=0x006E8977 target=0x03A370E0 function 0x6E8950-0x6E89DC [AuthWizard.Action metadata object]
+RIP LEA source=0x006F36A1 target=0x03A370E0 function 0x6F3690-0x6F36C9 [AuthWizard.Action metadata object]
+RIP LEA source=0x006F5F03 target=0x03A370E0 function 0x6F5E50-0x6F62D4 [AuthWizard.Action metadata object]
+RIP LEA source=0x006F6068 target=0x03A36E78 function 0x6F5E50-0x6F62D4 [AuthWizard metadata object]
+RIP LEA source=0x006F61B3 target=0x03A36E78 function 0x6F5E50-0x6F62D4 [AuthWizard metadata object]
+RIP LEA source=0x006F6F09 target=0x03A370E0 function 0x6F6C90-0x6F7E78 [AuthWizard.Action metadata object]
+RIP LEA source=0x006F7EF2 target=0x03A37028 NO .pdata MATCH [AuthWizard.Stage metadata object]
+RIP LEA source=0x006F83CF target=0x03A370E0 NO .pdata MATCH [AuthWizard.Action metadata object]
+RIP LEA source=0x006F84E2 target=0x03A370E0 NO .pdata MATCH [AuthWizard.Action metadata object]
+RIP LEA source=0x006F855D target=0x03A370E0 NO .pdata MATCH [AuthWizard.Action metadata object]
+RIP LEA source=0x01275292 target=0x03A37028 NO .pdata MATCH [AuthWizard.Stage metadata object]
+RIP LEA source=0x015944E1 target=0x03A370E0 function 0x15944B0-0x1595189 [AuthWizard.Action metadata object]
+RIP LEA source=0x01594636 target=0x03A370E0 function 0x15944B0-0x1595189 [AuthWizard.Action metadata object]
+RIP LEA source=0x0159471A target=0x03A370E0 function 0x15944B0-0x1595189 [AuthWizard.Action metadata object]
+RIP LEA source=0x0159494D target=0x03A370E0 function 0x15944B0-0x1595189 [AuthWizard.Action metadata object]
+RIP LEA source=0x01594B31 target=0x03A370E0 function 0x15944B0-0x1595189 [AuthWizard.Action metadata object]
+RIP LEA source=0x01594D3B target=0x03A370E0 function 0x15944B0-0x1595189 [AuthWizard.Action metadata object]
+RIP LEA source=0x015950DE target=0x03A370E0 function 0x15944B0-0x1595189 [AuthWizard.Action metadata object]
+RIP LEA source=0x015957EE target=0x03A370E0 function 0x1595190-0x159660A [AuthWizard.Action metadata object]
+RIP LEA source=0x01595C9E target=0x03A370E0 function 0x1595190-0x159660A [AuthWizard.Action metadata object]
+RIP LEA source=0x01595CEF target=0x03A370E0 function 0x1595190-0x159660A [AuthWizard.Action metadata object]
+RIP LEA source=0x01595EB7 target=0x03A370E0 function 0x1595190-0x159660A [AuthWizard.Action metadata object]
+RIP LEA source=0x015961AC target=0x03A370E0 function 0x1595190-0x159660A [AuthWizard.Action metadata object]
+RIP LEA source=0x015965F8 target=0x03A370E0 function 0x1595190-0x159660A [AuthWizard.Action metadata object]
+RIP LEA source=0x01596F97 target=0x03A370E0 function 0x1596EC0-0x1597571 [AuthWizard.Action metadata object]
+RIP LEA source=0x01596FF7 target=0x03A370E0 function 0x1596EC0-0x1597571 [AuthWizard.Action metadata object]
+RIP LEA source=0x01597319 target=0x03A370E0 function 0x1596EC0-0x1597571 [AuthWizard.Action metadata object]
+RIP LEA source=0x01597532 target=0x03A370E0 function 0x1596EC0-0x1597571 [AuthWizard.Action metadata object]
+RIP LEA source=0x01597653 target=0x03A370E0 function 0x1597580-0x1597C6D [AuthWizard.Action metadata object]
+RIP LEA source=0x015976C8 target=0x03A370E0 function 0x1597580-0x1597C6D [AuthWizard.Action metadata object]
+RIP LEA source=0x01597A16 target=0x03A370E0 function 0x1597580-0x1597C6D [AuthWizard.Action metadata object]
+RIP LEA source=0x01597C31 target=0x03A370E0 function 0x1597580-0x1597C6D [AuthWizard.Action metadata object]
+RIP LEA source=0x01597D43 target=0x03A370E0 function 0x1597C70-0x1598431 [AuthWizard.Action metadata object]
+RIP LEA source=0x01597DDF target=0x03A370E0 function 0x1597C70-0x1598431 [AuthWizard.Action metadata object]
+RIP LEA source=0x015981A1 target=0x03A370E0 function 0x1597C70-0x1598431 [AuthWizard.Action metadata object]
+RIP LEA source=0x015983BD target=0x03A370E0 function 0x1597C70-0x1598431 [AuthWizard.Action metadata object]
+RIP LEA source=0x01598517 target=0x03A370E0 function 0x1598440-0x1598AF7 [AuthWizard.Action metadata object]
+RIP LEA source=0x01598577 target=0x03A370E0 function 0x1598440-0x1598AF7 [AuthWizard.Action metadata object]
+RIP LEA source=0x0159889C target=0x03A370E0 function 0x1598440-0x1598AF7 [AuthWizard.Action metadata object]
+RIP LEA source=0x01598AB8 target=0x03A370E0 function 0x1598440-0x1598AF7 [AuthWizard.Action metadata object]
+RIP LEA source=0x01598BD7 target=0x03A370E0 function 0x1598B00-0x1599174 [AuthWizard.Action metadata object]
+RIP LEA source=0x01598C35 target=0x03A370E0 function 0x1598B00-0x1599174 [AuthWizard.Action metadata object]
+RIP LEA source=0x01598F26 target=0x03A370E0 function 0x1598B00-0x1599174 [AuthWizard.Action metadata object]
+RIP LEA source=0x01599148 target=0x03A370E0 function 0x1598B00-0x1599174 [AuthWizard.Action metadata object]
+RIP LEA source=0x01599D42 target=0x03A370E0 function 0x1599C30-0x1599D6B [AuthWizard.Action metadata object]
+RIP LEA source=0x0159A747 target=0x03A370E0 function 0x159A720-0x159A7AC [AuthWizard.Action metadata object]
+RIP LEA source=0x0159A822 target=0x03A370E0 function 0x159A7F0-0x159A84D [AuthWizard.Action metadata object]
+RIP LEA source=0x0159B9F0 target=0x03A36E78 NO .pdata MATCH [AuthWizard metadata object]
+RIP LEA source=0x0159E9D0 target=0x03A37028 NO .pdata MATCH [AuthWizard.Stage metadata object]
+RIP LEA source=0x015A4260 target=0x03A370E0 NO .pdata MATCH [AuthWizard.Action metadata object]
+RIP LEA source=0x015A5A3D target=0x03A370E0 function 0x15A5A20-0x15A5A59 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A5AF9 target=0x03A370E0 function 0x15A5AD0-0x15A5B26 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A5CF9 target=0x03A370E0 function 0x15A5CD0-0x15A5D24 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A626D target=0x03A370E0 function 0x15A6250-0x15A6289 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A632D target=0x03A370E0 function 0x15A6310-0x15A635A [AuthWizard.Action metadata object]
+RIP LEA source=0x015A6529 target=0x03A370E0 function 0x15A6500-0x15A6554 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A658E target=0x03A370E0 function 0x15A6570-0x15A65B2 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A666D target=0x03A370E0 function 0x15A6640-0x15A6696 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A6921 target=0x03A370E0 function 0x15A6910-0x15A6942 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A69DD target=0x03A370E0 function 0x15A69C0-0x15A6A0A [AuthWizard.Action metadata object]
+RIP LEA source=0x015A6C09 target=0x03A370E0 function 0x15A6BE0-0x15A6C34 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A6FCA target=0x03A370E0 function 0x15A6FA0-0x15A6FF7 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A7273 target=0x03A370E0 function 0x15A7240-0x15A729E [AuthWizard.Action metadata object]
+RIP LEA source=0x015A7CDA target=0x03A370E0 function 0x15A7B10-0x15A7DA4 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A7D79 target=0x03A370E0 function 0x15A7B10-0x15A7DA4 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A7F7A target=0x03A370E0 function 0x15A7DB0-0x15A8044 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A8019 target=0x03A370E0 function 0x15A7DB0-0x15A8044 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A821A target=0x03A370E0 function 0x15A8050-0x15A82E4 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A82B9 target=0x03A370E0 function 0x15A8050-0x15A82E4 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A84BA target=0x03A370E0 function 0x15A82F0-0x15A8584 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A8559 target=0x03A370E0 function 0x15A82F0-0x15A8584 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A875A target=0x03A370E0 function 0x15A8590-0x15A8824 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A87F9 target=0x03A370E0 function 0x15A8590-0x15A8824 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A89FA target=0x03A370E0 function 0x15A8830-0x15A8AC4 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A8A99 target=0x03A370E0 function 0x15A8830-0x15A8AC4 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A8C8E target=0x03A370E0 function 0x15A8AD0-0x15A8D58 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A8D2D target=0x03A370E0 function 0x15A8AD0-0x15A8D58 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A9205 target=0x03A370E0 function 0x15A8E30-0x15A9449 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A9329 target=0x03A370E0 function 0x15A8E30-0x15A9449 [AuthWizard.Action metadata object]
+RIP LEA source=0x015A94EE target=0x03A370E0 function 0x15A9450-0x15A9599 [AuthWizard.Action metadata object]
+RIP LEA source=0x015AA133 target=0x03A370E0 function 0x15AA080-0x15AA4EC [AuthWizard.Action metadata object]
+RIP LEA source=0x015AA1A0 target=0x03A370E0 function 0x15AA080-0x15AA4EC [AuthWizard.Action metadata object]
+RIP LEA source=0x015AA4B6 target=0x03A370E0 function 0x15AA080-0x15AA4EC [AuthWizard.Action metadata object]
+RIP LEA source=0x015AA53C target=0x03A370E0 function 0x15AA4F0-0x15AA567 [AuthWizard.Action metadata object]
+RIP LEA source=0x015AA5BD target=0x03A370E0 function 0x15AA570-0x15AA5F0 [AuthWizard.Action metadata object]
+RIP LEA source=0x015AA62A target=0x03A370E0 function 0x15AA5F0-0x15AA64B [AuthWizard.Action metadata object]
+RIP LEA source=0x0163F8FE target=0x03A370E0 function 0x163F8C0-0x163F9C2 [AuthWizard.Action metadata object]
+RIP LEA source=0x01E37BA2 target=0x03A370E0 function 0x1E37B90-0x1E37BBF [AuthWizard.Action metadata object]
+RIP LEA source=0x02057485 target=0x03A370E0 function 0x2056FD0-0x2057774 [AuthWizard.Action metadata object]
+RIP LEA source=0x02057734 target=0x03A370E0 function 0x2056FD0-0x2057774 [AuthWizard.Action metadata object]
+CALL rel32 source=0x0208C466 target=0x025AD500 function 0x208C390-0x208C4A7 [AuthView accessor]
+RIP LEA source=0x025AA770 target=0x03D17F70 NO .pdata MATCH [AuthScreen metadata object]
+RIP LEA source=0x025AA92D target=0x03D17F70 NO .pdata MATCH [AuthScreen metadata object]
+RIP LEA source=0x025AD51A target=0x03D18300 NO .pdata MATCH [AuthView descriptor]
+RIP LEA source=0x025AD830 target=0x0280A7A0 NO .pdata MATCH [ClosedSignupsView accessor]
+RIP LEA source=0x025AD850 target=0x0280D9B0 NO .pdata MATCH [SignInView accessor]
+RIP LEA source=0x025ADC0D target=0x03A37028 NO .pdata MATCH [AuthWizard.Stage metadata object]
+RIP LEA source=0x0280A7BA target=0x03D8F320 NO .pdata MATCH [ClosedSignupsView descriptor]
+RIP LEA source=0x0280D9CA target=0x03D8F8B0 NO .pdata MATCH [SignInView descriptor]
+
+========== UNIQUE CONTAINING FUNCTIONS ==========
+RVA 0x006E15B0-0x006E1870
+RVA 0x006E8950-0x006E89DC
+RVA 0x006F3690-0x006F36C9
+RVA 0x006F5E50-0x006F62D4
+RVA 0x006F6C90-0x006F7E78
+RVA 0x015944B0-0x01595189
+RVA 0x01595190-0x0159660A
+RVA 0x01596EC0-0x01597571
+RVA 0x01597580-0x01597C6D
+RVA 0x01597C70-0x01598431
+RVA 0x01598440-0x01598AF7
+RVA 0x01598B00-0x01599174
+RVA 0x01599C30-0x01599D6B
+RVA 0x0159A720-0x0159A7AC
+RVA 0x0159A7F0-0x0159A84D
+RVA 0x015A5A20-0x015A5A59
+RVA 0x015A5AD0-0x015A5B26
+RVA 0x015A5CD0-0x015A5D24
+RVA 0x015A6250-0x015A6289
+RVA 0x015A6310-0x015A635A
+RVA 0x015A6500-0x015A6554
+RVA 0x015A6570-0x015A65B2
+RVA 0x015A6640-0x015A6696
+RVA 0x015A6910-0x015A6942
+RVA 0x015A69C0-0x015A6A0A
+RVA 0x015A6BE0-0x015A6C34
+RVA 0x015A6FA0-0x015A6FF7
+RVA 0x015A7240-0x015A729E
+RVA 0x015A7B10-0x015A7DA4
+RVA 0x015A7DB0-0x015A8044
+RVA 0x015A8050-0x015A82E4
+RVA 0x015A82F0-0x015A8584
+RVA 0x015A8590-0x015A8824
+RVA 0x015A8830-0x015A8AC4
+RVA 0x015A8AD0-0x015A8D58
+RVA 0x015A8E30-0x015A9449
+RVA 0x015A9450-0x015A9599
+RVA 0x015AA080-0x015AA4EC
+RVA 0x015AA4F0-0x015AA567
+RVA 0x015AA570-0x015AA5F0
+RVA 0x015AA5F0-0x015AA64B
+RVA 0x0163F8C0-0x0163F9C2
+RVA 0x01E37B90-0x01E37BBF
+RVA 0x02056FD0-0x02057774
+RVA 0x0208C390-0x0208C4A7
