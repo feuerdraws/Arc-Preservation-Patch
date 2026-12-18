@@ -1,0 +1,15 @@
+﻿ARC AUTH WIZARD SETUP MODE
+Descriptor RVA: 0x35A358C
+Flags: 0x00000052
+Kind: 18
+Parent RVA: 0x35A34C0
+Name: SetupMode
+
+Field descriptor RVA: 0x4EB54F4
+Field descriptor kind: 2
+Record size: 12
+Case count: 3
+
+[0] done
+[1] newUser
+[2] existingUser
