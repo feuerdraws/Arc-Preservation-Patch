@@ -1,0 +1,11 @@
+﻿ARC AUTH METADATA INITIALIZER CALLERS
+Read-only scan of .text
+
+StorableAuthState initializer: 0x99CC0
+AuthSession initializer: 0x99D00
+
+Matches: 3
+
+CALL | Instruction RVA: 0x96843 | Target RVA: 0x99CC0
+CALL | Instruction RVA: 0x96907 | Target RVA: 0x99CC0
+CALL | Instruction RVA: 0x998F0 | Target RVA: 0x99D00
