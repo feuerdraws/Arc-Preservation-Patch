@@ -1,0 +1,110 @@
+﻿ARC SWIFT TYPE REFERENCE RAW INSPECTION
+
+========================================
+Descriptor RVA: 0x4E5C2DC
+Type reference RVA: 0x511C5E4
+Bytes: 01 D3 FF 27 FE 00
+ASCII: ...'.<NUL>
+
+========================================
+Descriptor RVA: 0x4E5C89C
+Type reference RVA: 0x511C2AE
+Bytes: 02 B9 EA 27 FE 00
+ASCII: ...'.<NUL>
+
+========================================
+Descriptor RVA: 0x4E5CA68
+Type reference RVA: 0x511CCD4
+Bytes: 01 E3 39 28 FE 00
+ASCII: ..9(.<NUL>
+
+========================================
+Descriptor RVA: 0x4E5CBF8
+Type reference RVA: 0x511D83A
+Bytes: 01 41 60 28 FE 00
+ASCII: .A`(.<NUL>
+
+========================================
+Descriptor RVA: 0x4E5F0D8
+Type reference RVA: 0x511F160
+Bytes: 01 DF 53 29 FE 00
+ASCII: ..S).<NUL>
+
+========================================
+Descriptor RVA: 0x4EB4628
+Type reference RVA: 0x51A3E42
+Bytes: 01 75 E7 3E FE 00
+ASCII: .u.>.<NUL>
+
+========================================
+Descriptor RVA: 0x4EB53F0
+Type reference RVA: 0x51A1B2A
+Bytes: 02 9D 73 3E FE 00
+ASCII: ..s>.<NUL>
+
+========================================
+Descriptor RVA: 0x4EB5AD4
+Type reference RVA: 0x519E782
+Bytes: 02 9D 40 3D FE 00
+ASCII: ..@=.<NUL>
+
+========================================
+Descriptor RVA: 0x4EB6410
+Type reference RVA: 0x51A5962
+Bytes: 02 A5 0B 40 FE 00
+ASCII: ...@.<NUL>
+
+========================================
+Descriptor RVA: 0x4F2E354
+Type reference RVA: 0x5258038
+Bytes: 01 DB 09 79 FE 00
+ASCII: ...y.<NUL>
+
+========================================
+Descriptor RVA: 0x4F2E3B8
+Type reference RVA: 0x525804A
+Bytes: 01 99 0A 79 FE 00
+ASCII: ...y.<NUL>
+
+========================================
+Descriptor RVA: 0x4F2E4C8
+Type reference RVA: 0x52580A2
+Bytes: 01 35 13 79 FE 00
+ASCII: .5.y.<NUL>
+
+========================================
+Descriptor RVA: 0x4F2E5F8
+Type reference RVA: 0x52580DE
+Bytes: 01 BD 0A 79 FE 00
+ASCII: ...y.<NUL>
+
+========================================
+Descriptor RVA: 0x4F3A260
+Type reference RVA: 0x526347E
+Bytes: 01 89 37 7F FE 00
+ASCII: ..7..<NUL>
+
+========================================
+Descriptor RVA: 0x4F755A4
+Type reference RVA: 0x529B5BC
+Bytes: 01 83 BE A2 FE 00
+ASCII: .....<NUL>
+
+========================================
+Descriptor RVA: 0x4F7B79C
+Type reference RVA: 0x529E2D8
+Bytes: 01 BB AD A5 FE 00
+ASCII: .....<NUL>
+
+========================================
+Descriptor RVA: 0x4F7B7F4
+Type reference RVA: 0x529E2FC
+Bytes: 01 7F B0 A5 FE 00
+ASCII: .....<NUL>
+
+========================================
+Descriptor RVA: 0x4F7B864
+Type reference RVA: 0x529E302
+Bytes: 01 35 B1 A5 FE 00
+ASCII: .5...<NUL>
+
