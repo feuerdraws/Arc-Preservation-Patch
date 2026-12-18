@@ -1,0 +1,191 @@
+﻿ARC AUTH WIZARD SCREEN ACTION ENUMS
+
+=== welcome ===
+Descriptor RVA: 0x3BF7270
+Name: Action
+Field descriptor RVA: 0x4F60024
+Field descriptor kind: 2
+Record size: 12
+Case count: 5
+
+[0] _moveToNextStep
+  Type reference RVA: 0x5285FB4
+  First byte: 0x01
+  Bytes: 01-1B-14-97-FE-00-53-61-79-01-12-14-97-FE-47-00-FF-07-AA-21-BB-FC-00-00
+[1] onAppear
+  Associated type: none
+[2] nextPressed
+  Associated type: none
+[3] completed
+  Associated type: none
+[4] _reset
+  Associated type: none
+
+=== closedSignups ===
+Descriptor RVA: 0x3BF6BA0
+Name: Action
+Field descriptor RVA: 0x4F5FFBC
+Field descriptor kind: 2
+Record size: 12
+Case count: 4
+
+[0] loginPressed
+  Type reference RVA: 0x52601F6
+  First byte: 0x53
+  Bytes: 53-53-35-65-6D-61-69-6C-5F-74-00-00-01-11-88-7D-FE-00-01-CF-88-7D-FE-00
+[1] downloadDiaPressed
+  Associated type: none
+[2] copyDiaLinkPressed
+  Associated type: none
+[3] learnMorePressed
+  Associated type: none
+
+=== signIn ===
+Descriptor RVA: 0x3A40E20
+Name: Action
+Field descriptor RVA: 0x4F37CE8
+Field descriptor kind: 3
+Record size: 12
+Case count: 14
+
+[0] passwordChanged
+  Type reference RVA: 0x511C24C
+  First byte: 0x53
+  Bytes: 53-53-00-00-01-FB-E9-27-FE-00-24-73-53-59-00-00-53-61-79-01-EC-E9-27-FE
+[1] emailChanged
+  Type reference RVA: 0x511C24C
+  First byte: 0x53
+  Bytes: 53-53-00-00-01-FB-E9-27-FE-00-24-73-53-59-00-00-53-61-79-01-EC-E9-27-FE
+[2] forceOnboardingFlowChanged
+  Type reference RVA: 0x511C07E
+  First byte: 0x53
+  Bytes: 53-62-00-00-02-DD-D4-27-FE-00-53-53-53-67-00-00-02-11-D6-27-FE-00-02-D3
+[3] completed
+  Type reference RVA: 0x526126E
+  First byte: 0x53
+  Bytes: 53-53-36-75-73-65-72-49-44-5F-53-53-35-65-6D-61-69-6C-53-53-31-32-77-69
+[4] onResponse
+  Type reference RVA: 0x52612AA
+  First byte: 0x02
+  Bytes: 02-ED-B5-DC-FE-79-53-53-01-49-FE-7D-FE-47-5F-53-53-31-31-66-6F-72-50-61
+[5] signUpPressed
+  Type reference RVA: 0x52601F6
+  First byte: 0x53
+  Bytes: 53-53-35-65-6D-61-69-6C-5F-74-00-00-01-11-88-7D-FE-00-01-CF-88-7D-FE-00
+[6] emailFieldLostFocus
+  Associated type: none
+[7] continuePressed
+  Associated type: none
+[8] onErrorLinkClicked
+  Type reference RVA: 0x52612CA
+  First byte: 0x01
+  Bytes: 01-ED-FE-7D-FE-00-01-FF-FB-7D-FE-00-01-B5-FC-7D-FE-00-01-67-FD-7D-FE-00
+[9] modalBackgroundTapped
+  Associated type: none
+[10] onEscapePressed
+  Associated type: none
+[11] forgotPasswordPressed
+  Associated type: none
+[12] passwordResetSent
+  Associated type: none
+[13] failedToSendPasswordReset
+  Associated type: none
+
+=== setup ===
+Descriptor RVA: 0x3C38A28
+Name: Action
+Field descriptor RVA: 0x4F6625C
+Field descriptor kind: 3
+Record size: 12
+Case count: 23
+
+[0] stepAppeared
+  Type reference RVA: 0x5261B54
+  First byte: 0x01
+  Bytes: 01-F3-46-7E-FE-00-53-61-79-01-EA-46-7E-FE-47-00-02-63-46-7E-FE-53-67-00
+[1] makeDefaultBrowserToggled
+  Type reference RVA: 0x511C07E
+  First byte: 0x53
+  Bytes: 53-62-00-00-02-DD-D4-27-FE-00-53-53-53-67-00-00-02-11-D6-27-FE-00-02-D3
+[2] iCloudPasswordsExtensionInstallationToggled
+  Type reference RVA: 0x511C07E
+  First byte: 0x53
+  Bytes: 53-62-00-00-02-DD-D4-27-FE-00-53-53-53-67-00-00-02-11-D6-27-FE-00-02-D3
+[3] topAppTapped
+  Type reference RVA: 0x51A73C2
+  First byte: 0x02
+  Bytes: 02-ED-82-40-FE-00-01-F7-95-40-FE-00-01-49-96-40-FE-00-02-CB-3C-E8-FE-79
+[4] nextButtonTapped
+  Type reference RVA: 0x528B862
+  First byte: 0x53
+  Bytes: 53-62-39-69-73-53-6B-69-70-70-65-64-5F-74-00-00-01-C5-D2-9A-FE-00-01-AF
+[5] downloadTapped
+  Type reference RVA: 0x5168BFE
+  First byte: 0x01
+  Bytes: 01-71-7E-33-FE-00-FF-07-DA-EA-1C-FB-00-00-FF-07-E2-EA-1C-FB-00-00-FF-07
+[6] webContentFrame
+  Type reference RVA: 0x524F39A
+  First byte: 0x02
+  Bytes: 02-35-C0-73-FE-00-01-A7-C0-73-FE-00-01-89-C1-73-FE-00-01-2B-C2-73-FE-00
+[7] importProfiles
+  Type reference RVA: 0x51A88BA
+  First byte: 0x02
+  Bytes: 02-AD-D2-40-FE-79-53-61-79-02-FC-CD-40-FE-47-47-00-00-53-61-79-02-50-E8
+[8] _spaceStyleEditor
+  Type reference RVA: 0x524FBE2
+  First byte: 0x02
+  Bytes: 02-BD-E4-73-FE-00-02-C7-E4-73-FE-38-77-69-6E-64-6F-77-49-44-5F-53-68-79
+[9] _importFeatureChild
+  Type reference RVA: 0x51A56C4
+  First byte: 0x02
+  Bytes: 02-F3-FE-3F-FE-00-02-F5-FE-3F-FE-00-02-F7-FE-3F-FE-00-02-F9-FE-3F-FE-00
+[10] _importFeature
+  Type reference RVA: 0x51A56CA
+  First byte: 0x02
+  Bytes: 02-F5-FE-3F-FE-00-02-F7-FE-3F-FE-00-02-F9-FE-3F-FE-00-01-9B-FE-3F-FE-5F
+[11] browserSelection
+  Type reference RVA: 0x526234A
+  First byte: 0x02
+  Bytes: 02-FD-A3-7E-FE-00-FF-09-9E-C4-3E-FC-00-00-02-3F-A4-7E-FE-79-01-A1-A3-7E
+[12] delegate
+  Type reference RVA: 0x528B872
+  First byte: 0x01
+  Bytes: 01-C5-D2-9A-FE-00-01-AF-D1-9A-FE-5F-41-41-74-00-02-3D-D4-9A-FE-79-01-87
+[13] onAppear
+  Associated type: none
+[14] randomTapped
+  Associated type: none
+[15] previousButtonTapped
+  Associated type: none
+[16] skipTapped
+  Associated type: none
+[17] modalBackgroundTapped
+  Associated type: none
+[18] onWebContentFrameCreated
+  Associated type: none
+[19] onPressEscape
+  Associated type: none
+[20] finishImportingButtonTapped
+  Associated type: none
+[21] _arcMaxEnabled
+  Associated type: none
+[22] _defaultBrowserSelected
+  Associated type: none
+
+=== syncSetup ===
+Descriptor RVA: 0x3C38EC8
+Name: Action
+Field descriptor RVA: 0x4F663C8
+Field descriptor kind: 2
+Record size: 12
+Case count: 3
+
+[0] nextButtonTapped
+  Type reference RVA: 0x528B89A
+  First byte: 0x53
+  Bytes: 53-53-35-69-6E-70-75-74-5F-74-00-00-FF-09-A8-38-DD-FC-00-00-FF-07-50-3C
+[1] skipButtonTapped
+  Associated type: none
+[2] completed
+  Associated type: none
+
