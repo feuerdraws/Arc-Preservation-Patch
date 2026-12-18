@@ -1,0 +1,471 @@
+﻿ARC SWIFT FIELD DESCRIPTOR ANALYSIS
+Read-only metadata inspection
+Matching descriptors: 18
+
+========================================
+Field descriptor RVA: 0x4E5C2DC
+Kind: 0
+Record stride: 12
+Field count: 4
+Type name: <unresolved at 0x511C5E4>
+Matched fields: sessionRestorationPolicy
+All fields:
+  sessionRestorationPolicy
+  shouldLoadAllProfilesAtStartup
+  quitRunLoopOnTermination
+  periodicallyEmptyWorkQueueOnBrowserWindowResize
+
+========================================
+Field descriptor RVA: 0x4E5C89C
+Kind: 0
+Record stride: 12
+Field count: 7
+Type name: <unresolved at 0x511C2AE>
+Matched fields: resetIdentity
+All fields:
+  _log
+  _logEvent
+  addPlugin
+  identify
+  resetIdentity
+  isIgnorable
+  setCliaEnabled
+
+========================================
+Field descriptor RVA: 0x4E5CA68
+Kind: 1
+Record stride: 12
+Field count: 20
+Type name: <unresolved at 0x511CCD4>
+Matched fields: initialAuthState
+All fields:
+  runLoopMode
+  mainWindowsManager
+  unboxingManager
+  followUpDefaultBrowserPromptUIManager
+  subscriptions
+  xamlControlsResources
+  settings
+  windowInteractiveCreationManager
+  importMenuProvider
+  initialAuthState
+  _archiveDataStore
+  _defaultBrowserPromptsDataStore
+  _membershipCardDataStore
+  _sidebarStorableDataStore
+  _windowsDataStore
+  _sidebarDataStore
+  _liveDataStore
+  $__lazy_storage_$_store
+  $__lazy_storage_$_lifecycleStore
+  pendingActivations
+
+========================================
+Field descriptor RVA: 0x4E5CBF8
+Kind: 2
+Record stride: 12
+Field count: 55
+Type name: <unresolved at 0x511D83A>
+Matched fields: authState, sessionRestorationData
+All fields:
+  arcCore
+  boosts
+  boostsImageCache
+  database
+  sidebarFaviconCache
+  featureFlags
+  sidebar
+  windows
+  authState
+  aseConfiguration
+  arcDocuments
+  archivedItems
+  archiveFaviconCache
+  archiveSnapshotCache
+  archive
+  commandBarAdditionalRanking
+  remoteAssetDirectory
+  traces
+  capture
+  captureImageCache
+  pasteboard
+  profiles
+  previewsDataClient
+  ignoredPaths
+  library
+  easelImagesCache
+  keyBindings
+  defaultBrowserPrompts
+  membershipCards
+  linkRouting
+  home
+  developerMode
+  encryptionKey
+  firebaseSyncDebugKey
+  firebaseLastSeenSchemaVersion
+  dynamicLogLevels
+  liveData
+  uncleanShutdownSentinel
+  failedSentinelRemovalSentinel
+  sessionRestorationData
+  suspiciousEventLogFile
+  suspiciousEventDumpFilePrefix
+  shutdownCleanupStartedSentinel
+  waitingForADKNetworkConnectionSentinel
+  launchInProgressSentinel
+  pendingIncompleteLaunchReports
+  updateRestartJournal
+  blockList
+  downloadMetadata
+  localBoostsData
+  storableProfileContainers
+  memoryWebContentSnapshots
+  logFiles
+  todosData
+  tempDiaTabStorage
+
+========================================
+Field descriptor RVA: 0x4E5F0D8
+Kind: 2
+Record stride: 12
+Field count: 4
+Type name: <unresolved at 0x511F160>
+Matched fields: wasExistingUser
+All fields:
+  user
+  finishedOnboarding
+  wasExistingUser
+  emailChangePendingVerification
+
+========================================
+Field descriptor RVA: 0x4EB4628
+Kind: 2
+Record stride: 12
+Field count: 6
+Type name: <unresolved at 0x51A3E42>
+Matched fields: loginRequired
+All fields:
+  unableToLoadDocument
+  unsupportedDocumentError
+  unableToSaveToFirebase
+  unableToSaveToDisk
+  invalidFirebaseData
+  loginRequired
+
+========================================
+Field descriptor RVA: 0x4EB53F0
+Kind: 3
+Record stride: 12
+Field count: 16
+Type name: <unresolved at 0x51A1B2A>
+Matched fields: signedIn, userAuthenticated, onBeginSignOut, onCompleteSignOut
+All fields:
+  signedIn
+  onUserUpdated
+  finalized
+  userAuthenticated
+  wizard
+  _finishOnboarding
+  onBeginSignOut
+  onCompleteSignOut
+  clearEmailChangePendingVerification
+  onCheckFirebaseToken
+  windowClosed
+  windowCreated
+  onPressCmdW
+  _noop
+  reset
+  _closeOnboardingWindow
+
+========================================
+Field descriptor RVA: 0x4EB5AD4
+Kind: 0
+Record stride: 12
+Field count: 27
+Type name: <unresolved at 0x519E782>
+Matched fields: authSession
+All fields:
+  restorableWindows
+  persistedWindows
+  webContentBehaviorConfiguration
+  keyWindowHistory
+  sidebarViewPreferences
+  keyBindingsState
+  lastFocusedSpaceID
+  spacesWithCollapsedPinnedSections
+  sidebar
+  sidebarWidth
+  sidebarBannerState
+  devToolsState
+  newDefaultBrowserPromptType
+  featureFlags
+  authSession
+  isReadyToDisplayDebugModeEnabled
+  downloadsState
+  sidebarItemDragState
+  topBarDisplayedPreference
+  autoApproveExtensionIDs
+  platformData
+  pictureInPictureState
+  liveCalendarsState
+  persistedLiveFoldersState
+  isRestoringSession
+  preferencesState
+  pendingDocumentPipState
+
+========================================
+Field descriptor RVA: 0x4EB6410
+Kind: 0
+Record stride: 12
+Field count: 98
+Type name: <unresolved at 0x51A5962>
+Matched fields: authSession
+All fields:
+  id
+  appearancePhase
+  sidebarMode
+  sidebarHoverInfo
+  commandBarIntegrationPresentationInfo
+  isDismissingCommandBarViaNewTabSelection
+  windowContentsState
+  highlightedItemID
+  highlightedSwitchToSuggestion
+  focusedSpaceID
+  style
+  keyBindingsState
+  pictureInPictureState
+  activeWindowArcMenuType
+  modalItemSwitcherPresentation
+  toasts
+  restorableSplitViewLayout
+  miniPlayers
+  webContentBehaviorConfiguration
+  browserExtensions
+  toolbarActions
+  isApplicationHidden
+  fullscreen
+  fullscreenRequest
+  expandedItems
+  spacesWithCollapsedPinnedSections
+  multiSelectedItems
+  deselectedItemsState
+  previouslySelectedItem
+  referrerPool
+  itemLastActiveDates
+  itemCreatedDates
+  restorableSessionIDs
+  browserExtensionPopup
+  sidePanel
+  lastRefreshedTime
+  developerModeState
+  webContentExternalProtocolLaunchPrompt
+  sidebarWidth
+  sidebarScrollToItemRequest
+  stayOnTop
+  lastActiveTabsPerSpace
+  featureFlags
+  initialAppearanceActions
+  findInPageQuery
+  initialAnimation
+  shouldShowEaselExportPanel
+  editingItem
+  currentlyEditedHeaderSpaceID
+  iconPickerState
+  isReadyToDisplayDebugModeEnabled
+  sidebarBannerState
+  downloadsState
+  downloadsFlyoutPresentationToken
+  archiveState
+  closingState
+  closedProfiles
+  authSession
+  currentThemeEditorPresetPage
+  queuedHotkey
+  spaceCreationState
+  liveCalendarEvent
+  dividerSquiggleActiveSpaceIDs
+  isKey
+  liveCalendarPopoverState
+  webContentsLifecycleHistory
+  hasSplitViewWindowContentDimState
+  renameHintItemID
+  captureState
+  layoutPresentation
+  recentTabDisplayedPreference
+  topBarDisplayedPreference
+  sidebarItemUserAttentionRequest
+  spaceStyleEditorPresentation
+  topAppsBadgingDisabledHosts
+  topAppsSubtitleDisabledHosts
+  topAppsEmptyStateDismissedForProfiles
+  toolbarShowFullURLsEnabledPreference
+  mousedownSelectionRevertItem
+  sidebarItemPreviewHoveredState
+  showSpaceHeaderOnSingleUnnamedSpaces
+  persistedLiveFoldersState
+  liveFolderPopoverState
+  areBoostsEnabled
+  sidebarWrapper
+  sidebarItemDragState
+  appSidebarContext
+  newDefaultBrowserPromptType
+  isPulsingNewTabButton
+  platformData
+  currentWebDialog
+  backForwardListState
+  sidebarHoverRegionActive
+  linearTabSwitcherState
+  liveCalendarsState
+  isRestoringSession
+  preferencesState
+  ignoredWebContents
+
+========================================
+Field descriptor RVA: 0x4F2E354
+Kind: 3
+Record stride: 12
+Field count: 7
+Type name: <unresolved at 0x5258038>
+Matched fields: firebaseUserNotInitialized
+All fields:
+  unableToReadEncryptedData
+  reEncryptionFailed
+  internalError
+  firebaseUserNotInitialized
+  encryptionNotInitialized
+  unknownRemoteEncryptionKey
+  unableToReadListOfEncryptedDocuments
+
+========================================
+Field descriptor RVA: 0x4F2E3B8
+Kind: 3
+Record stride: 12
+Field count: 9
+Type name: <unresolved at 0x525804A>
+Matched fields: firebaseUserNotInitialized
+All fields:
+  remoteEncryptionKeyMismatchesLocal
+  firebaseError
+  internalError
+  verificationOfRemoteEncryptionKeyError
+  clientVersionTooOld
+  uninitializedPassword
+  publishTransactionFailedTooManyTimes
+  wipeInProgress
+  firebaseUserNotInitialized
+
+========================================
+Field descriptor RVA: 0x4F2E4C8
+Kind: 2
+Record stride: 12
+Field count: 7
+Type name: <unresolved at 0x52580A2>
+Matched fields: firebaseUserNotInitialized
+All fields:
+  firebaseUserNotInitialized
+  encryptionNotInitialized
+  unknownRemoteEncryptionKey
+  unableToReadListOfEncryptedDocuments
+  unableToReadEncryptedData
+  reEncryptionFailed
+  internalError
+
+========================================
+Field descriptor RVA: 0x4F2E5F8
+Kind: 2
+Record stride: 12
+Field count: 9
+Type name: <unresolved at 0x52580DE>
+Matched fields: firebaseUserNotInitialized
+All fields:
+  clientVersionTooOld
+  uninitializedPassword
+  remoteEncryptionKeyMismatchesLocal
+  publishTransactionFailedTooManyTimes
+  firebaseError
+  internalError
+  verificationOfRemoteEncryptionKeyError
+  wipeInProgress
+  firebaseUserNotInitialized
+
+========================================
+Field descriptor RVA: 0x4F3A260
+Kind: 2
+Record stride: 12
+Field count: 5
+Type name: <unresolved at 0x526347E>
+Matched fields: noAccount
+All fields:
+  couldNotDetermine
+  available
+  restricted
+  noAccount
+  temporarilyUnavailable
+
+========================================
+Field descriptor RVA: 0x4F755A4
+Kind: 2
+Record stride: 12
+Field count: 14
+Type name: <unresolved at 0x529B5BC>
+Matched fields: authenticationRequired
+All fields:
+  offline
+  timedOut
+  networkChanged
+  serviceUnavailable
+  serviceUnexpected
+  attachmentFailed
+  rateLimited
+  usageExhausted
+  contextLimit
+  contentFiltered
+  authenticationRequired
+  clientUpdateRequired
+  taskNoteNotSaved
+  other
+
+========================================
+Field descriptor RVA: 0x4F7B79C
+Kind: 2
+Record stride: 12
+Field count: 6
+Type name: <unresolved at 0x529E2D8>
+Matched fields: signInRequired
+All fields:
+  httpError
+  signInRequired
+  noAccess
+  tooLarge
+  unavailable
+  cancelled
+
+========================================
+Field descriptor RVA: 0x4F7B7F4
+Kind: 2
+Record stride: 12
+Field count: 8
+Type name: <unresolved at 0x529E2FC>
+Matched fields: signInRequired
+All fields:
+  httpError
+  signInRequired
+  notFound
+  noAccess
+  tooLarge
+  binary
+  unavailable
+  cancelled
+
+========================================
+Field descriptor RVA: 0x4F7B864
+Kind: 2
+Record stride: 12
+Field count: 3
+Type name: <unresolved at 0x529E302>
+Matched fields: signInRequired
+All fields:
+  httpError
+  signInRequired
+  notFound
+
