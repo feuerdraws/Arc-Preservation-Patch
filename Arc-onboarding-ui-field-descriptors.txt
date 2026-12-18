@@ -1,0 +1,263 @@
+﻿ARC ONBOARDING UI FIELD DESCRIPTOR MAP
+Target: Arc for Windows 1.137.1.2 x64
+Field metadata section: 4E5C000
+Field descriptor candidates: 11
+
+==================================================
+FIELD DESCRIPTOR RVA: 0x4EACE1C
+Kind: 2
+Field count: 15
+Type reference target: 0x51968F6
+Matched fields:
+  signIn
+All fields:
+  sellCompleted
+  welcome
+  signIn
+  accountConfirmation
+  spaceStyleEditor
+  topApps
+  adBlockers
+  arcMax
+  importSource
+  importFromSafari
+  safariPasswordImportOptions
+  importSelectedBookmarks
+  importSafariKeychain
+  defaultBrowser
+  finished
+
+OWNER CONTEXT DESCRIPTORS
+  Context descriptor RVA: 0x3560644
+  Type name: OnboardingStepName
+  Parent type: AnalyticsEventProperties
+  Flags: 0x00000052
+
+
+==================================================
+FIELD DESCRIPTOR RVA: 0x4EADD14
+Kind: 2
+Field count: 3
+Type reference target: 0x5196AEE
+Matched fields:
+  signIn
+All fields:
+  signIn
+  inApp
+  inAppRecoveryCard
+
+OWNER CONTEXT DESCRIPTORS
+  Context descriptor RVA: 0x3562328
+  Type name: RecoveryCardEntryPoint
+  Parent type: AnalyticsEventProperties
+  Flags: 0x00000052
+
+
+==================================================
+FIELD DESCRIPTOR RVA: 0x4EADF54
+Kind: 2
+Field count: 5
+Type reference target: 0x5196B6C
+Matched fields:
+  signIn
+All fields:
+  welcome
+  signIn
+  syncSetup
+  firebaseSyncPasswordSetup
+  shareEdu
+
+OWNER CONTEXT DESCRIPTORS
+  Context descriptor RVA: 0x3562A68
+  Type name: MobileOnboardingStep
+  Parent type: AnalyticsEventProperties
+  Flags: 0x00000052
+
+
+==================================================
+FIELD DESCRIPTOR RVA: 0x4EB92D0
+Kind: 2
+Field count: 2
+Type reference target: 0x51A961C
+Matched fields:
+  signIn
+All fields:
+  signIn
+  setup
+
+OWNER CONTEXT DESCRIPTORS
+  Context descriptor RVA: 0x35BEF20
+  Type name: FakeAuthUITestStartingScreen
+  Parent type: UITestContract
+  Flags: 0x00000052
+
+
+==================================================
+FIELD DESCRIPTOR RVA: 0x4F36B78
+Kind: 3
+Field count: 5
+Type reference target: 0x525FBAE
+Matched fields:
+  signIn
+  closedSignups
+All fields:
+  welcome
+  signIn
+  closedSignups
+  setup
+  syncSetup
+
+OWNER CONTEXT DESCRIPTORS
+  Context descriptor RVA: 0x3A36FF8
+  Type name: Stage
+  Parent type: State
+  Flags: 0x00000052
+
+
+==================================================
+FIELD DESCRIPTOR RVA: 0x4F36BC4
+Kind: 3
+Field count: 12
+Type reference target: 0x51A50DC
+Matched fields:
+  closedSignups
+  signIn
+All fields:
+  featureFlagsChanged
+  welcome
+  closedSignups
+  signIn
+  startSetup
+  _fetchedImportSources
+  setup
+  updateSetupMode
+  startSyncSetup
+  syncSetup
+  appear
+  finalizedWindowSettings
+
+OWNER CONTEXT DESCRIPTORS
+  Context descriptor RVA: 0x3A370B0
+  Type name: Action
+  Parent type: AuthWizard
+  Flags: 0x00000052
+
+
+==================================================
+FIELD DESCRIPTOR RVA: 0x4F73DA8
+Kind: 2
+Field count: 3
+Type reference target: 0x529B1A2
+Matched fields:
+  signIn
+All fields:
+  joinMeeting
+  openEvent
+  signIn
+
+OWNER CONTEXT DESCRIPTORS
+  Context descriptor RVA: 0x3CBDFDC
+  Type name: LiveCalendarPreviewAction
+  Parent type: AnalyticsClient
+  Flags: 0x00000052
+
+
+==================================================
+FIELD DESCRIPTOR RVA: 0x4F7D9AC
+Kind: 2
+Field count: 2
+Type reference target: 0x52A010E
+Matched fields:
+  signIn
+  closedSignups
+All fields:
+  signIn
+  closedSignups
+
+OWNER CONTEXT DESCRIPTORS
+  Context descriptor RVA: 0x3D17F40
+  Type name: AuthScreen
+  Parent type: AuthFeature
+  Flags: 0x00000052
+
+
+==================================================
+FIELD DESCRIPTOR RVA: 0x4F7DA9C
+Kind: 1
+Field count: 8
+Type reference target: 0x52A015E
+Matched fields:
+  $__lazy_storage_$_authScreenView
+All fields:
+  arcLogo
+  $__lazy_storage_$_authScreenView
+  $__lazy_storage_$_leftStack
+  $__lazy_storage_$_demoImage
+  $__lazy_storage_$_splitView
+  store
+  viewStore
+  subscriptions
+
+OWNER CONTEXT DESCRIPTORS
+  Context descriptor RVA: 0x3D18300
+  Type name: AuthView
+  Parent type: AuthFeature
+  Flags: 0xC0010050
+
+
+==================================================
+FIELD DESCRIPTOR RVA: 0x4F86134
+Kind: 1
+Field count: 8
+Type reference target: 0x52A60D8
+Matched fields:
+  $__lazy_storage_$_signInButton
+All fields:
+  $__lazy_storage_$_title
+  $__lazy_storage_$_subtitle
+  $__lazy_storage_$_downloadDiaButton
+  $__lazy_storage_$_downloadDiaContextFlyout
+  $__lazy_storage_$_signInButton
+  $__lazy_storage_$_stack
+  viewStore
+  subscriptions
+
+OWNER CONTEXT DESCRIPTORS
+  Context descriptor RVA: 0x3D8F320
+  Type name: ClosedSignupsView
+  Parent type: AuthFeature
+  Flags: 0xC0010050
+
+
+==================================================
+FIELD DESCRIPTOR RVA: 0x4F861A4
+Kind: 1
+Field count: 14
+Type reference target: 0x52A612A
+Matched fields:
+  $__lazy_storage_$_signInButton
+  $__lazy_storage_$_createAccountButton
+All fields:
+  $__lazy_storage_$_title
+  $__lazy_storage_$_subtitle
+  $__lazy_storage_$_titleTextStack
+  $__lazy_storage_$_emailField
+  $__lazy_storage_$_passwordField
+  $__lazy_storage_$_forgotPasswordButton
+  $__lazy_storage_$_signInButton
+  $__lazy_storage_$_forceOnboardingDevCheckbox
+  $__lazy_storage_$_createAccountButton
+  $__lazy_storage_$_additionalText
+  $__lazy_storage_$_fieldStack
+  store
+  viewStore
+  subscriptions
+
+OWNER CONTEXT DESCRIPTORS
+  Context descriptor RVA: 0x3D8F8B0
+  Type name: SignInView
+  Parent type: AuthFeature
+  Flags: 0xC0010050
+
+
+
