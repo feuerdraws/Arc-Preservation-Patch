@@ -1,0 +1,111 @@
+﻿ARC START ADK APPLICATION WRAPPER REGISTRATION ANALYSIS
+
+First wrapper: RVA 0x105A0
+Second wrapper: RVA 0x105B0
+Startup dispatcher: RVA 0xD3D0
+Runtime function entries: 202341
+
+==================================================
+First wrapper address reference
+Instruction RVA: 0x100E0
+Target wrapper RVA: 0x105A0
+==================================================
+
+C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:	file format coff-x86-64
+
+Disassembly of section .text:
+
+00000001800100b0 <$s3Arc0A11BrowserMain11sandboxInfos5Int32Vs6UInt64V_tF>:
+1800100e0: 48 8d 05 b9 04 00 00        	lea	rax, [rip + 0x4b9]      # 0x1800105a0 <$s3Arc25ProcessPendingRunLoopWorkyyF+0x3c0>
+1800100e7: 48 89 44 24 30              	mov	qword ptr [rsp + 0x30], rax
+Containing function: 0x100B0-0x10128
+Unwind RVA: 0x405AC30
+
+==================================================
+Second wrapper address reference
+Instruction RVA: 0x10134
+Target wrapper RVA: 0x105B0
+==================================================
+
+C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:	file format coff-x86-64
+
+Disassembly of section .text:
+
+00000001800100b0 <$s3Arc0A11BrowserMain11sandboxInfos5Int32Vs6UInt64V_tF>:
+180010134: 48 8d 05 75 04 00 00        	lea	rax, [rip + 0x475]      # 0x1800105b0 <$s3Arc25ProcessPendingRunLoopWorkyyF+0x3d0>
+18001013b: 48 89 44 24 30              	mov	qword ptr [rsp + 0x30], rax
+Containing function: 0x10130-0x10160
+Unwind RVA: 0x405AC40
+
+==================================================
+SOURCE FUNCTION RVA 0x100B0-0x10128
+==================================================
+
+C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:	file format coff-x86-64
+
+Disassembly of section .text:
+
+00000001800100b0 <$s3Arc0A11BrowserMain11sandboxInfos5Int32Vs6UInt64V_tF>:
+1800100b0: 41 54                       	push	r12
+1800100b2: 56                          	push	rsi
+1800100b3: 57                          	push	rdi
+1800100b4: 53                          	push	rbx
+1800100b5: 48 83 ec 68                 	sub	rsp, 0x68
+1800100b9: 48 89 cf                    	mov	rdi, rcx
+1800100bc: 31 f6                       	xor	esi, esi
+1800100be: e8 7d 3f 05 00              	call	0x180064040 <$s3Arc20MainThreadTaskRunnerCMa+0x51480>
+1800100c3: 48 89 c3                    	mov	rbx, rax
+1800100c6: 48 8d 54 24 48              	lea	rdx, [rsp + 0x48]
+1800100cb: 41 b8 01 00 00 00           	mov	r8d, 0x1
+1800100d1: 48 89 c1                    	mov	rcx, rax
+1800100d4: 45 31 c9                    	xor	r9d, r9d
+1800100d7: ff 15 73 cb 01 04           	call	qword ptr [rip + 0x401cb73] # 0x18402cc50 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc91ce0>
+1800100dd: 48 89 3b                    	mov	qword ptr [rbx], rdi
+1800100e0: 48 8d 05 b9 04 00 00        	lea	rax, [rip + 0x4b9]      # 0x1800105a0 <$s3Arc25ProcessPendingRunLoopWorkyyF+0x3c0>
+1800100e7: 48 89 44 24 30              	mov	qword ptr [rsp + 0x30], rax
+1800100ec: 48 c7 44 24 38 00 00 00 00  	mov	qword ptr [rsp + 0x38], 0x0
+1800100f5: 48 8d 0d 84 04 00 00        	lea	rcx, [rip + 0x484]      # 0x180010580 <$s3Arc25ProcessPendingRunLoopWorkyyF+0x3a0>
+1800100fc: 48 8d 54 24 20              	lea	rdx, [rsp + 0x20]
+180010101: 45 31 e4                    	xor	r12d, r12d
+180010104: e8 07 ae ff ff              	call	0x18000af10 <.text+0x9f10>
+180010109: 4d 85 e4                    	test	r12, r12
+18001010c: 74 0e                       	je	0x18001011c <$s3Arc0A11BrowserMain11sandboxInfos5Int32Vs6UInt64V_tF+0x6c>
+18001010e: 4c 89 e1                    	mov	rcx, r12
+180010111: ff 15 39 cd 01 04           	call	qword ptr [rip + 0x401cd39] # 0x18402ce50 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc91ee0>
+180010117: be 01 00 00 00              	mov	esi, 0x1
+18001011c: 89 f0                       	mov	eax, esi
+18001011e: 48 83 c4 68                 	add	rsp, 0x68
+180010122: 5b                          	pop	rbx
+180010123: 5f                          	pop	rdi
+180010124: 5e                          	pop	rsi
+180010125: 41 5c                       	pop	r12
+180010127: c3                          	ret
+
+==================================================
+SOURCE FUNCTION RVA 0x10130-0x10160
+==================================================
+
+C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:	file format coff-x86-64
+
+Disassembly of section .text:
+
+00000001800100b0 <$s3Arc0A11BrowserMain11sandboxInfos5Int32Vs6UInt64V_tF>:
+180010130: 48 83 ec 48                 	sub	rsp, 0x48
+180010134: 48 8d 05 75 04 00 00        	lea	rax, [rip + 0x475]      # 0x1800105b0 <$s3Arc25ProcessPendingRunLoopWorkyyF+0x3d0>
+18001013b: 48 89 44 24 30              	mov	qword ptr [rsp + 0x30], rax
+180010140: 48 c7 44 24 38 00 00 00 00  	mov	qword ptr [rsp + 0x38], 0x0
+180010149: 48 8d 0d 40 04 00 00        	lea	rcx, [rip + 0x440]      # 0x180010590 <$s3Arc25ProcessPendingRunLoopWorkyyF+0x3b0>
+180010150: 48 8d 54 24 20              	lea	rdx, [rsp + 0x20]
+180010155: e8 b6 ad ff ff              	call	0x18000af10 <.text+0x9f10>
+18001015a: 90                          	nop
+18001015b: 48 83 c4 48                 	add	rsp, 0x48
+18001015f: c3                          	ret
+
+==================================================
+DIRECT REFERENCES TO FUNCTION 0x100B0
+Total candidates: 0
+==================================================
+==================================================
+DIRECT REFERENCES TO FUNCTION 0x10130
+Total candidates: 0
+==================================================
