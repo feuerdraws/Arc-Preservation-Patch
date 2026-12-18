@@ -1,0 +1,205 @@
+﻿ARC SWIFT OWNER TYPE RESOLUTION
+Read-only metadata inspection
+
+========================================
+Field descriptor: 0x4E5C2DC
+Type reference: 0x511C5E4
+Reference kind: Direct context descriptor
+Reference target: 0x339C5B8
+Context descriptor: 0x339C5B8
+Descriptor kind: Struct
+Type name: ADKApplicationFeatures
+Parent descriptor: 0x339B300
+Parent name: ADK
+
+========================================
+Field descriptor: 0x4E5C89C
+Type reference: 0x511C2AE
+Reference kind: Indirect context descriptor
+Reference target: 0x339AD68
+Stored pointer: 0x18339E9B0
+Context descriptor: 0x339E9B0
+Descriptor kind: Struct
+Type name: AnalyticsClient
+Parent descriptor: 0x339E050
+Parent name: AnalyticsClient
+
+========================================
+Field descriptor: 0x4E5CA68
+Type reference: 0x511CCD4
+Reference kind: Direct context descriptor
+Reference target: 0x33A06B8
+Context descriptor: 0x33A06B8
+Descriptor kind: Class
+Type name: ArcApplication
+Parent descriptor: 0x33A0028
+Parent name: AppFeature
+
+========================================
+Field descriptor: 0x4E5CBF8
+Type reference: 0x511D83A
+Reference kind: Direct context descriptor
+Reference target: 0x33A387C
+Context descriptor: 0x33A387C
+Descriptor kind: Enum
+Type name: Location
+Parent descriptor: 0x33A37B4
+Parent name: ApplicationPaths
+
+========================================
+Field descriptor: 0x4E5F0D8
+Type reference: 0x511F160
+Reference kind: Direct context descriptor
+Reference target: 0x33B4540
+Context descriptor: 0x33B4540
+Descriptor kind: Enum
+Type name: CodingKeys
+Parent descriptor: 0x33B4A70
+Parent name: <non-ASCII name at 0x33B4ABA>
+
+========================================
+Field descriptor: 0x4EB4628
+Type reference: 0x51A3E42
+Reference kind: Direct context descriptor
+Reference target: 0x35925B8
+Context descriptor: 0x35925B8
+Descriptor kind: Enum
+Type name: DocumentError
+Parent descriptor: 0x3592360
+Parent name: DocumentsClient
+
+========================================
+Field descriptor: 0x4EB53F0
+Type reference: 0x51A1B2A
+Reference kind: Indirect context descriptor
+Reference target: 0x3588EC8
+Stored pointer: 0x1835A33F8
+Context descriptor: 0x35A33F8
+Descriptor kind: Enum
+Type name: Action
+Parent descriptor: 0x35A3334
+Parent name: AuthFeature
+
+========================================
+Field descriptor: 0x4EB5AD4
+Type reference: 0x519E782
+Reference kind: Indirect context descriptor
+Reference target: 0x3572820
+Stored pointer: 0x1835A662C
+Context descriptor: 0x35A662C
+Descriptor kind: Struct
+Type name: WindowsState
+Parent descriptor: 0x35A6844
+Parent name: WindowsFeature
+
+========================================
+Field descriptor: 0x4EB6410
+Type reference: 0x51A5962
+Reference kind: Indirect context descriptor
+Reference target: 0x35A6508
+Stored pointer: 0x1835ADB1C
+Context descriptor: 0x35ADB1C
+Descriptor kind: Struct
+Type name: WindowState
+Parent descriptor: 0x35ADFD0
+Parent name: WindowFeature
+
+========================================
+Field descriptor: 0x4F2E354
+Type reference: 0x5258038
+Reference kind: Direct context descriptor
+Reference target: 0x39E8A14
+Context descriptor: 0x39E8A14
+Descriptor kind: Enum
+Type name: MatchEncryptionKeysTransactionError
+Parent descriptor: 0x33B4A40
+Parent name: BaseModels
+
+========================================
+Field descriptor: 0x4F2E3B8
+Type reference: 0x525804A
+Reference kind: Direct context descriptor
+Reference target: 0x39E8AE4
+Context descriptor: 0x39E8AE4
+Descriptor kind: Enum
+Type name: FirebaseSyncUnrecoverableErrorType
+Parent descriptor: 0x33B4A40
+Parent name: BaseModels
+
+========================================
+Field descriptor: 0x4F2E4C8
+Type reference: 0x52580A2
+Reference kind: Direct context descriptor
+Reference target: 0x39E93D8
+Context descriptor: 0x39E93D8
+Descriptor kind: Enum
+Type name: CodingKeys
+Parent descriptor: 0x39EAABC
+Parent name: <non-ASCII name at 0x39EAB06>
+
+========================================
+Field descriptor: 0x4F2E5F8
+Type reference: 0x52580DE
+Reference kind: Direct context descriptor
+Reference target: 0x39E8B9C
+Context descriptor: 0x39E8B9C
+Descriptor kind: Enum
+Type name: CodingKeys
+Parent descriptor: 0x39EAA6C
+Parent name: 
+
+========================================
+Field descriptor: 0x4F3A260
+Type reference: 0x526347E
+Reference kind: Direct context descriptor
+Reference target: 0x3A56C08
+Context descriptor: 0x3A56C08
+Descriptor kind: Enum
+Type name: CloudKitAccountStatus
+Parent descriptor: 0x33B4A40
+Parent name: BaseModels
+
+========================================
+Field descriptor: 0x4F755A4
+Type reference: 0x529B5BC
+Reference kind: Direct context descriptor
+Reference target: 0x3CC7440
+Context descriptor: 0x3CC7440
+Descriptor kind: Enum
+Type name: ScheduledTaskRunFailureCause
+Parent descriptor: 0x3CC6A59
+Parent name: <unresolved at 0x6831D2C4>
+
+========================================
+Field descriptor: 0x4F7B79C
+Type reference: 0x529E2D8
+Reference kind: Direct context descriptor
+Reference target: 0x3CF9094
+Context descriptor: 0x3CF9094
+Descriptor kind: Enum
+Type name: DiffFailure
+Parent descriptor: 0x3CF9081
+Parent name: <unresolved at 0x4A35F6F2>
+
+========================================
+Field descriptor: 0x4F7B7F4
+Type reference: 0x529E2FC
+Reference kind: Direct context descriptor
+Reference target: 0x3CF937C
+Context descriptor: 0x3CF937C
+Descriptor kind: Enum
+Type name: FileFailure
+Parent descriptor: 0x3CF9369
+Parent name: <unresolved at 0x4A34FFDA>
+
+========================================
+Field descriptor: 0x4F7B864
+Type reference: 0x529E302
+Reference kind: Direct context descriptor
+Reference target: 0x3CF9438
+Context descriptor: 0x3CF9438
+Descriptor kind: Enum
+Type name: SessionFailure
+Parent descriptor: 0x3CF9369
+Parent name: <unresolved at 0x4A34FFDA>
+
