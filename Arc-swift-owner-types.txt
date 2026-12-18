@@ -1,0 +1,75 @@
+﻿ARC SWIFT OWNER TYPE RESOLUTION
+Read-only metadata inspection
+
+========================================
+Field descriptor: 0x4E5C2DC
+ERROR: RVA 0x511C5E4 is outside the expected .rdata section
+
+========================================
+Field descriptor: 0x4E5C89C
+ERROR: RVA 0x511C2AE is outside the expected .rdata section
+
+========================================
+Field descriptor: 0x4E5CA68
+ERROR: RVA 0x511CCD4 is outside the expected .rdata section
+
+========================================
+Field descriptor: 0x4E5CBF8
+ERROR: RVA 0x511D83A is outside the expected .rdata section
+
+========================================
+Field descriptor: 0x4E5F0D8
+ERROR: RVA 0x511F160 is outside the expected .rdata section
+
+========================================
+Field descriptor: 0x4EB4628
+ERROR: RVA 0x51A3E42 is outside the expected .rdata section
+
+========================================
+Field descriptor: 0x4EB53F0
+ERROR: RVA 0x51A1B2A is outside the expected .rdata section
+
+========================================
+Field descriptor: 0x4EB5AD4
+ERROR: RVA 0x519E782 is outside the expected .rdata section
+
+========================================
+Field descriptor: 0x4EB6410
+ERROR: RVA 0x51A5962 is outside the expected .rdata section
+
+========================================
+Field descriptor: 0x4F2E354
+ERROR: RVA 0x5258038 is outside the expected .rdata section
+
+========================================
+Field descriptor: 0x4F2E3B8
+ERROR: RVA 0x525804A is outside the expected .rdata section
+
+========================================
+Field descriptor: 0x4F2E4C8
+ERROR: RVA 0x52580A2 is outside the expected .rdata section
+
+========================================
+Field descriptor: 0x4F2E5F8
+ERROR: RVA 0x52580DE is outside the expected .rdata section
+
+========================================
+Field descriptor: 0x4F3A260
+ERROR: RVA 0x526347E is outside the expected .rdata section
+
+========================================
+Field descriptor: 0x4F755A4
+ERROR: RVA 0x529B5BC is outside the expected .rdata section
+
+========================================
+Field descriptor: 0x4F7B79C
+ERROR: RVA 0x529E2D8 is outside the expected .rdata section
+
+========================================
+Field descriptor: 0x4F7B7F4
+ERROR: RVA 0x529E2FC is outside the expected .rdata section
+
+========================================
+Field descriptor: 0x4F7B864
+ERROR: RVA 0x529E302 is outside the expected .rdata section
+
