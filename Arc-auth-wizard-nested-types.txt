@@ -1,2 +1,28 @@
-ARC AUTH WIZARD NESTED TYPE DESCRIPTORS
+﻿ARC AUTH WIZARD NESTED TYPE DESCRIPTORS
 Parent descriptor RVA: 0x3A36E48
+
+Name: State
+  Descriptor RVA: 0x3A36EF8
+  Kind: 17
+  Flags: 0x00000051
+  Access displacement: -38378900
+  Field descriptor RVA: 0x4F36AFC
+  Section: .rdata
+
+Name: Action
+  Descriptor RVA: 0x3A370B0
+  Kind: 18
+  Flags: 0x00000052
+  Access displacement: -38350428
+  Field descriptor RVA: 0x4F36BC4
+  Section: .rdata
+
+Name: Q
+  Descriptor RVA: 0x510E098
+  Kind: 16
+  Flags: 0xFE927490
+  Access displacement: -23949484
+  Field descriptor RVA: 0x3A370B0
+  Section: .sw5tymd
+
+Total matching descriptors: 3
