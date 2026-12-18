@@ -1,0 +1,70 @@
+﻿ARC AUTH WIZARD SYMBOLIC TYPE TARGETS
+
+FIELD: stage
+  Reference RVA: 0x525FBAE
+  Symbolic reference kind: 0x01
+  Displacement: -25332663
+  Resolved target RVA: 0x3A36FF8
+  Target section: .rdata
+  Target bytes: 52 00 00 00 FC FE FF FF F0 FF FF FF CC 79 B6 FD 70 FB 4F 01 04 00 00 00 01 00 00 00 00 00 00 00
+
+FIELD: windowButtonsVisible
+  Reference RVA: 0x511C07E
+  Symbolic reference kind: 0x53
+  Displacement: 33554530
+  Resolved target RVA: 0x711C0E1
+  Target bytes: unmapped
+
+FIELD: mode
+  Reference RVA: 0x51A511A
+  Symbolic reference kind: 0x01
+  Displacement: -29367183
+  Resolved target RVA: 0x35A358C
+  Target section: .rdata
+  Target bytes: 52 00 00 00 30 FF FF FF EC FF FF FF 88 FB 14 FD 58 1F 91 01 00 00 00 00 03 00 00 00 00 00 00 00
+
+FIELD: sources
+  Reference RVA: 0x51A5692
+  Symbolic reference kind: 0x53
+  Displacement: 2046982497
+  Resolved target RVA: 0x7F1CCFF4
+  Target bytes: unmapped
+
+FIELD: appFeatureFlags
+  Reference RVA: 0x511D4A6
+  Symbolic reference kind: 0x02
+  Displacement: -30914359
+  Resolved target RVA: 0x33A1D70
+  Target section: .rdata
+  Target bytes: 18 39 58 83 01 00 00 00 9C 38 58 83 01 00 00 00 00 E9 61 80 01 00 00 00 48 4B 4E 01 00 00 00 00
+
+FIELD: unboxingFeatureFlags
+  Reference RVA: 0x51AA9C4
+  Symbolic reference kind: 0x02
+  Displacement: -29248813
+  Resolved target RVA: 0x35C5C98
+  Target section: .rdata
+  Target bytes: 88 77 9C 83 01 00 00 00 04 77 9C 83 01 00 00 00 70 77 26 81 01 00 00 00 88 C1 34 01 00 00 00 00
+
+FIELD: name
+  Reference RVA: 0x511C24C
+  Symbolic reference kind: 0x53
+  Displacement: 16777299
+  Resolved target RVA: 0x611C2A0
+  Target bytes: unmapped
+
+FIELD: signUpDate
+  Reference RVA: 0x511F23E
+  Symbolic reference kind: 0x02
+  Displacement: -17759631
+  Resolved target RVA: 0x402F4B0
+  Target section: .rdata
+  Target bytes: 30 2A 05 04 00 00 00 00 54 2A 05 04 00 00 00 00 76 2A 05 04 00 00 00 00 9E 2A 05 04 00 00 00 00
+
+FIELD: hasDefaultSidebar
+  Reference RVA: 0x511C07E
+  Symbolic reference kind: 0x53
+  Displacement: 33554530
+  Resolved target RVA: 0x711C0E1
+  Target bytes: unmapped
+
