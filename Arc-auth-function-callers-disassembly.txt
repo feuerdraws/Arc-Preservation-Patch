@@ -1,0 +1,62 @@
+﻿========== FUNCTION RVA 0x95FC0-0x96024 ==========
+
+C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000180012bc0 <$s3Arc20MainThreadTaskRunnerCMa>:
+180095fc0: 56                          	push	rsi
+180095fc1: 48 81 ec 90 00 00 00        	sub	rsp, 0x90
+180095fc8: 48 89 ce                    	mov	rsi, rcx
+180095fcb: 48 8d 4c 24 20              	lea	rcx, [rsp + 0x20]
+180095fd0: e8 cb 37 00 00              	call	0x1800997a0 <$s3Arc20MainThreadTaskRunnerCMa+0x86be0>
+180095fd5: 4d 85 e4                    	test	r12, r12
+180095fd8: 75 41                       	jne	0x18009601b <$s3Arc20MainThreadTaskRunnerCMa+0x8345b>
+180095fda: 0f 10 84 24 80 00 00 00     	movups	xmm0, xmmword ptr [rsp + 0x80]
+180095fe2: 0f 11 46 60                 	movups	xmmword ptr [rsi + 0x60], xmm0
+180095fe6: 0f 10 44 24 70              	movups	xmm0, xmmword ptr [rsp + 0x70]
+180095feb: 0f 11 46 50                 	movups	xmmword ptr [rsi + 0x50], xmm0
+180095fef: 0f 10 44 24 60              	movups	xmm0, xmmword ptr [rsp + 0x60]
+180095ff4: 0f 11 46 40                 	movups	xmmword ptr [rsi + 0x40], xmm0
+180095ff8: 0f 10 44 24 20              	movups	xmm0, xmmword ptr [rsp + 0x20]
+180095ffd: 0f 10 4c 24 30              	movups	xmm1, xmmword ptr [rsp + 0x30]
+180096002: 0f 10 54 24 40              	movups	xmm2, xmmword ptr [rsp + 0x40]
+180096007: 0f 10 5c 24 50              	movups	xmm3, xmmword ptr [rsp + 0x50]
+18009600c: 0f 11 5e 30                 	movups	xmmword ptr [rsi + 0x30], xmm3
+180096010: 0f 11 56 20                 	movups	xmmword ptr [rsi + 0x20], xmm2
+180096014: 0f 11 4e 10                 	movups	xmmword ptr [rsi + 0x10], xmm1
+180096018: 0f 11 06                    	movups	xmmword ptr [rsi], xmm0
+18009601b: 48 81 c4 90 00 00 00        	add	rsp, 0x90
+180096022: 5e                          	pop	rsi
+180096023: c3                          	ret
+========== FUNCTION RVA 0x98750-0x987B4 ==========
+
+C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000180012bc0 <$s3Arc20MainThreadTaskRunnerCMa>:
+180098750: 56                          	push	rsi
+180098751: 48 81 ec 90 00 00 00        	sub	rsp, 0x90
+180098758: 48 89 ce                    	mov	rsi, rcx
+18009875b: 48 8d 4c 24 20              	lea	rcx, [rsp + 0x20]
+180098760: e8 3b 10 00 00              	call	0x1800997a0 <$s3Arc20MainThreadTaskRunnerCMa+0x86be0>
+180098765: 4d 85 e4                    	test	r12, r12
+180098768: 75 41                       	jne	0x1800987ab <$s3Arc20MainThreadTaskRunnerCMa+0x85beb>
+18009876a: 0f 10 84 24 80 00 00 00     	movups	xmm0, xmmword ptr [rsp + 0x80]
+180098772: 0f 11 46 60                 	movups	xmmword ptr [rsi + 0x60], xmm0
+180098776: 0f 10 44 24 70              	movups	xmm0, xmmword ptr [rsp + 0x70]
+18009877b: 0f 11 46 50                 	movups	xmmword ptr [rsi + 0x50], xmm0
+18009877f: 0f 10 44 24 60              	movups	xmm0, xmmword ptr [rsp + 0x60]
+180098784: 0f 11 46 40                 	movups	xmmword ptr [rsi + 0x40], xmm0
+180098788: 0f 10 44 24 20              	movups	xmm0, xmmword ptr [rsp + 0x20]
+18009878d: 0f 10 4c 24 30              	movups	xmm1, xmmword ptr [rsp + 0x30]
+180098792: 0f 10 54 24 40              	movups	xmm2, xmmword ptr [rsp + 0x40]
+180098797: 0f 10 5c 24 50              	movups	xmm3, xmmword ptr [rsp + 0x50]
+18009879c: 0f 11 5e 30                 	movups	xmmword ptr [rsi + 0x30], xmm3
+1800987a0: 0f 11 56 20                 	movups	xmmword ptr [rsi + 0x20], xmm2
+1800987a4: 0f 11 4e 10                 	movups	xmmword ptr [rsi + 0x10], xmm1
+1800987a8: 0f 11 06                    	movups	xmmword ptr [rsi], xmm0
+1800987ab: 48 81 c4 90 00 00 00        	add	rsp, 0x90
+1800987b2: 5e                          	pop	rsi
+1800987b3: c3                          	ret
