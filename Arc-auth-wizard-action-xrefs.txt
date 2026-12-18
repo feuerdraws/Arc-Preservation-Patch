@@ -1,0 +1,31 @@
+﻿ARC AUTH WIZARD ACTION ACCESSOR XREFS
+Arc.dll: C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll
+Runtime-function entries: 202341
+
+==================================================
+TYPE: AuthWizard
+Descriptor RVA: 0x3A36E48
+Descriptor name: AuthWizard
+Metadata accessor RVA: 0x159B9F0
+Direct CALL/JMP references: 0
+Accessor function boundary: NOT FOUND
+
+==================================================
+TYPE: AuthWizard.Action
+Descriptor RVA: 0x3A370B0
+Descriptor name: Action
+Metadata accessor RVA: 0x15A4260
+Direct CALL/JMP references: 0
+Accessor function boundary: NOT FOUND
+
+==================================================
+TYPE: AuthFeature.Action
+Descriptor RVA: 0x35A33F8
+Descriptor name: Action
+Metadata accessor RVA: 0x6F1120
+Direct CALL/JMP references: 0
+Accessor function boundary: NOT FOUND
+
+==================================================
+DISASSEMBLY OF ACCESSORS AND DIRECT CALLERS
+==================================================
