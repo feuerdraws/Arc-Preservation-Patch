@@ -1,0 +1,6 @@
+﻿ARC AUTH REDUCER CONSTRUCTION DISASSEMBLY
+Image base: 0x180000000
+RVA range: 0x6E0000-0x6E4000
+
+
+C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:	file format coff-x86-64
