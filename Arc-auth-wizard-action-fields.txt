@@ -1,0 +1,77 @@
+﻿ARC AUTH WIZARD ACTION METADATA
+Arc.dll: C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll
+Context descriptor RVA: 0x3A370B0
+
+TYPE DESCRIPTOR
+Type name: Action
+Type name RVA: 0x3A370A8
+Parent descriptor RVA: 0x3A36E48
+Parent type name: AuthWizard
+Field descriptor RVA: 0x4F36BC4
+
+FIELD DESCRIPTOR
+Kind: 3
+Record stride: 12
+Field count: 12
+
+[0] featureFlagsChanged
+    Flags: 0x00000000
+    Type reference raw: 0x0026A74A
+    Name RVA: 0x507F060
+
+[1] welcome
+    Flags: 0x00000000
+    Type reference raw: 0x00328FEE
+    Name RVA: 0x507F032
+
+[2] closedSignups
+    Flags: 0x00000000
+    Type reference raw: 0x00328FE8
+    Name RVA: 0x507F041
+
+[3] signIn
+    Flags: 0x00000000
+    Type reference raw: 0x00328FE2
+    Name RVA: 0x507F03A
+
+[4] startSetup
+    Flags: 0x00000000
+    Type reference raw: 0x0026E512
+    Name RVA: 0x507F074
+
+[5] _fetchedImportSources
+    Flags: 0x00000000
+    Type reference raw: 0x0026EA7E
+    Name RVA: 0x507F080
+
+[6] setup
+    Flags: 0x00000000
+    Type reference raw: 0x00328FC4
+    Name RVA: 0x507F04F
+
+[7] updateSetupMode
+    Flags: 0x00000000
+    Type reference raw: 0x00328FBE
+    Name RVA: 0x507F096
+
+[8] startSyncSetup
+    Flags: 0x00000000
+    Type reference raw: 0x001E5614
+    Name RVA: 0x507F0A6
+
+[9] syncSetup
+    Flags: 0x00000000
+    Type reference raw: 0x00328FC0
+    Name RVA: 0x507F055
+
+[10] appear
+    Flags: 0x00000000
+    Type reference raw: 0x00000000
+    Name RVA: 0x507F0B5
+
+[11] finalizedWindowSettings
+    Flags: 0x00000000
+    Type reference raw: 0x00000000
+    Name RVA: 0x507F0C0
+
+END OF REPORT
