@@ -1,0 +1,32 @@
+﻿ARC AUTH WIZARD MODE TYPE
+
+MODE TYPE
+  Descriptor RVA: 0x35A358C
+  Kind: 18
+  Flags: 0x00000052
+  Parent RVA: 0x35A34C0
+  Name RVA: 0x35A3580
+  Name: SetupMode
+  Field descriptor RVA: 0x4EB54F4
+  Field descriptor kind: 2
+  Record size: 12
+  Record count: 3
+    [0] done
+    [1] newUser
+    [2] existingUser
+
+PARENT TYPE
+  Descriptor RVA: 0x35A34C0
+  Kind: 17
+  Flags: 0x00000051
+  Parent RVA: 0x35A3334
+  Name RVA: 0x35A34B8
+  Name: State
+  Field descriptor RVA: 0x4EB54C0
+  Field descriptor kind: 0
+  Record size: 12
+  Record count: 3
+    [0] session
+    [1] setupMode
+    [2] wizard
+
