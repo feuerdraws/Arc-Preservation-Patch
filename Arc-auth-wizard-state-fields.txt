@@ -1,0 +1,38 @@
+﻿ARC AUTH WIZARD STATE FIELDS
+State descriptor RVA: 0x3A36EF8
+Field descriptor RVA: 0x4F36AFC
+
+Kind: 0
+Record size: 12
+Field count: 9
+Type mangling: �?�
+Superclass mangling: (none)
+
+FIELDS
+[0] stage
+    Type: It}�
+    Flags: 0x00000002
+[1] windowButtonsVisible
+    Type: Sb
+    Flags: 0x00000002
+[2] mode
+    Type: q�?�
+    Flags: 0x00000002
+[3] sources
+    Type: Sayz�?�G
+    Flags: 0x00000002
+[4] appFeatureFlags
+    Type: �H(�
+    Flags: 0x00000002
+[5] unboxingFeatureFlags
+    Type: ӲA�
+    Flags: 0x00000002
+[6] name
+    Type: SS
+    Flags: 0x00000002
+[7] signUpDate
+    Type: q��
+    Flags: 0x00000002
+[8] hasDefaultSidebar
+    Type: Sb
+    Flags: 0x00000002
