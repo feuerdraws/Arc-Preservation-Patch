@@ -1,0 +1,36 @@
+﻿ARC START ADK APPLICATION JUMP CONTEXT
+
+DISASSEMBLY
+
+
+C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000180001000 <.text>:
+18000e480: 63 68 61                    	movsxd	ebp, dword ptr [rax + 0x61]
+18000e483: ba 0b 00 00 00              	mov	edx, 0xb
+18000e488: 41 b0 02                    	mov	r8b, 0x2
+18000e48b: ff 15 5f d0 01 04           	call	qword ptr [rip + 0x401d05f] # 0x18402b4f0 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc90580>
+18000e491: cc                          	int3
+18000e492: 66 66 66 66 66 2e 0f 1f 84 00 00 00 00 00   	nop	word ptr cs:[rax + rax]
+18000e4a0: 49 8b 4d 10                 	mov	rcx, qword ptr [r13 + 0x10]
+18000e4a4: 49 8b 55 18                 	mov	rdx, qword ptr [r13 + 0x18]
+18000e4a8: 4d 8b 45 20                 	mov	r8, qword ptr [r13 + 0x20]
+18000e4ac: e9 af ef ff ff              	jmp	0x18000d460 <.text+0xc460>
+18000e4b1: 66 66 66 66 66 66 2e 0f 1f 84 00 00 00 00 00	nop	word ptr cs:[rax + rax]
+18000e4c0: 41 57                       	push	r15
+18000e4c2: 41 56                       	push	r14
+18000e4c4: 41 55                       	push	r13
+18000e4c6: 56                          	push	rsi
+18000e4c7: 57                          	push	rdi
+18000e4c8: 55                          	push	rbp
+18000e4c9: 53                          	push	rbx
+18000e4ca: 48 81 ec d0 05 00 00        	sub	rsp, 0x5d0
+
+NEARBY EXCEPTION FUNCTION TABLE ENTRIES
+
+0xD460-0xE492 | Unwind: 0x405AB28 | Contains E4AC: False
+0xE4C0-0xF248 | Unwind: 0x405AB44 | Contains E4AC: False
+
+TOTAL NEARBY ENTRIES: 2
