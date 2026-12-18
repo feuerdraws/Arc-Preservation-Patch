@@ -1,0 +1,323 @@
+﻿========== FUNCTION RVA 0x96750-0x968F3 ==========
+
+C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000180012bc0 <$s3Arc20MainThreadTaskRunnerCMa>:
+180096750: 41 57                       	push	r15
+180096752: 41 56                       	push	r14
+180096754: 41 55                       	push	r13
+180096756: 41 54                       	push	r12
+180096758: 56                          	push	rsi
+180096759: 57                          	push	rdi
+18009675a: 53                          	push	rbx
+18009675b: 48 81 ec 20 01 00 00        	sub	rsp, 0x120
+180096762: 48 8d 0d 97 e2 31 03        	lea	rcx, [rip + 0x331e297]  # 0x1833b4a00 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0x19a90>
+180096769: ff 15 f1 65 f9 03           	call	qword ptr [rip + 0x3f965f1] # 0x18402cd60 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc91df0>
+18009676f: 48 8d 0d 6a d0 30 03        	lea	rcx, [rip + 0x330d06a]  # 0x1833a37e0 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0x8870>
+180096776: 48 89 4c 24 50              	mov	qword ptr [rsp + 0x50], rcx
+18009677b: 48 8d 0d 1e d7 31 03        	lea	rcx, [rip + 0x331d71e]  # 0x1833b3ea0 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0x18f30>
+180096782: 48 89 4c 24 28              	mov	qword ptr [rsp + 0x28], rcx
+180096787: 48 c7 44 24 48 14 00 00 00  	mov	qword ptr [rsp + 0x48], 0x14
+180096790: 48 c7 44 24 40 54 00 00 00  	mov	qword ptr [rsp + 0x40], 0x54
+180096799: c6 44 24 38 02              	mov	byte ptr [rsp + 0x38], 0x2
+18009679e: 48 c7 44 24 30 4d 00 00 00  	mov	qword ptr [rsp + 0x30], 0x4d
+1800967a7: c6 44 24 20 02              	mov	byte ptr [rsp + 0x20], 0x2
+1800967ac: 4c 8d 05 cd d6 31 03        	lea	r8, [rip + 0x331d6cd]   # 0x1833b3e80 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0x18f10>
+1800967b3: 48 8d b4 24 b8 00 00 00     	lea	rsi, [rsp + 0xb8]
+1800967bb: 41 b9 1c 00 00 00           	mov	r9d, 0x1c
+1800967c1: 48 89 f1                    	mov	rcx, rsi
+1800967c4: 48 89 c2                    	mov	rdx, rax
+1800967c7: e8 04 e1 24 00              	call	0x1802e48d0 <$s3Arc20MainThreadTaskRunnerCMa+0x2d1d10>
+1800967cc: 48 8d 3d b5 f8 2d 04        	lea	rdi, [rip + 0x42df8b5]  # 0x184376088
+1800967d3: 48 89 f9                    	mov	rcx, rdi
+1800967d6: e8 e5 e1 f6 ff              	call	0x1800049c0 <.text+0x39c0>
+1800967db: 48 8d 4c 24 58              	lea	rcx, [rsp + 0x58]
+1800967e0: 48 89 c2                    	mov	rdx, rax
+1800967e3: 49 89 f5                    	mov	r13, rsi
+1800967e6: e8 75 e3 24 00              	call	0x1802e4b60 <$s3Arc20MainThreadTaskRunnerCMa+0x2d1fa0>
+1800967eb: 4c 8b 74 24 58              	mov	r14, qword ptr [rsp + 0x58]
+1800967f0: 4c 8b 7c 24 68              	mov	r15, qword ptr [rsp + 0x68]
+1800967f5: 44 0f b6 44 24 60           	movzx	r8d, byte ptr [rsp + 0x60]
+1800967fb: b1 08                       	mov	cl, 0x8
+1800967fd: 4c 89 f2                    	mov	rdx, r14
+180096800: 4d 89 f9                    	mov	r9, r15
+180096803: e8 98 13 fc ff              	call	0x180057ba0 <$s3Arc20MainThreadTaskRunnerCMa+0x44fe0>
+180096808: 48 89 c3                    	mov	rbx, rax
+18009680b: 4c 8b 25 3e 66 f9 03        	mov	r12, qword ptr [rip + 0x3f9663e] # 0x18402ce50 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc91ee0>
+180096812: 4c 89 f1                    	mov	rcx, r14
+180096815: 41 ff d4                    	call	r12
+180096818: 4c 89 f9                    	mov	rcx, r15
+18009681b: 41 ff d4                    	call	r12
+18009681e: 31 c9                       	xor	ecx, ecx
+180096820: ff 15 72 86 f9 03           	call	qword ptr [rip + 0x3f98672] # 0x18402ee98 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc93f28>
+180096826: 8b 50 18                    	mov	edx, dword ptr [rax + 0x18]
+180096829: 44 0f b7 40 1c              	movzx	r8d, word ptr [rax + 0x1c]
+18009682e: 48 89 c1                    	mov	rcx, rax
+180096831: ff 15 d9 63 f9 03           	call	qword ptr [rip + 0x3f963d9] # 0x18402cc10 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc91ca0>
+180096837: 49 89 c5                    	mov	r13, rax
+18009683a: ff 15 50 86 f9 03           	call	qword ptr [rip + 0x3f98650] # 0x18402ee90 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc93f20>
+180096840: 49 89 c6                    	mov	r14, rax
+180096843: e8 78 34 00 00              	call	0x180099cc0 <$s3Arc20MainThreadTaskRunnerCMa+0x87100>
+180096848: 48 89 44 24 38              	mov	qword ptr [rsp + 0x38], rax
+18009684d: 48 8d 05 dc da 31 03        	lea	rax, [rip + 0x331dadc]  # 0x1833b4330 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0x193c0>
+180096854: 48 89 44 24 30              	mov	qword ptr [rsp + 0x30], rax
+180096859: 0f 57 c0                    	xorps	xmm0, xmm0
+18009685c: 0f 11 44 24 20              	movups	xmmword ptr [rsp + 0x20], xmm0
+180096861: 4c 8d 0d 88 20 00 00        	lea	r9, [rip + 0x2088]      # 0x1800988f0 <$s3Arc20MainThreadTaskRunnerCMa+0x85d30>
+180096868: 48 8d 4c 24 58              	lea	rcx, [rsp + 0x58]
+18009686d: 48 89 da                    	mov	rdx, rbx
+180096870: 4d 89 f0                    	mov	r8, r14
+180096873: e8 08 cd 13 00              	call	0x1801d3580 <$s3Arc20MainThreadTaskRunnerCMa+0x1c09c0>
+180096878: 48 89 d9                    	mov	rcx, rbx
+18009687b: 41 ff d4                    	call	r12
+18009687e: 4c 89 f1                    	mov	rcx, r14
+180096881: 41 ff d4                    	call	r12
+180096884: 48 89 f1                    	mov	rcx, rsi
+180096887: 48 89 fa                    	mov	rdx, rdi
+18009688a: e8 01 19 00 00              	call	0x180098190 <$s3Arc20MainThreadTaskRunnerCMa+0x855d0>
+18009688f: 0f 10 44 24 58              	movups	xmm0, xmmword ptr [rsp + 0x58]
+180096894: 0f 10 4c 24 68              	movups	xmm1, xmmword ptr [rsp + 0x68]
+180096899: 0f 10 54 24 78              	movups	xmm2, xmmword ptr [rsp + 0x78]
+18009689e: 0f 10 9c 24 88 00 00 00     	movups	xmm3, xmmword ptr [rsp + 0x88]
+1800968a6: 0f 29 05 63 62 7f 04        	movaps	xmmword ptr [rip + 0x47f6263], xmm0 # 0x18488cb10 <$s3Arc20MainThreadTaskRunnerCN+0x516888>
+1800968ad: 0f 29 0d 6c 62 7f 04        	movaps	xmmword ptr [rip + 0x47f626c], xmm1 # 0x18488cb20 <$s3Arc20MainThreadTaskRunnerCN+0x516898>
+1800968b4: 0f 29 15 75 62 7f 04        	movaps	xmmword ptr [rip + 0x47f6275], xmm2 # 0x18488cb30 <$s3Arc20MainThreadTaskRunnerCN+0x5168a8>
+1800968bb: 0f 29 1d 7e 62 7f 04        	movaps	xmmword ptr [rip + 0x47f627e], xmm3 # 0x18488cb40 <$s3Arc20MainThreadTaskRunnerCN+0x5168b8>
+1800968c2: 0f 10 84 24 98 00 00 00     	movups	xmm0, xmmword ptr [rsp + 0x98]
+1800968ca: 0f 29 05 7f 62 7f 04        	movaps	xmmword ptr [rip + 0x47f627f], xmm0 # 0x18488cb50 <$s3Arc20MainThreadTaskRunnerCN+0x5168c8>
+1800968d1: 0f 10 84 24 a8 00 00 00     	movups	xmm0, xmmword ptr [rsp + 0xa8]
+1800968d9: 0f 29 05 80 62 7f 04        	movaps	xmmword ptr [rip + 0x47f6280], xmm0 # 0x18488cb60 <$s3Arc20MainThreadTaskRunnerCN+0x5168d8>
+1800968e0: 48 81 c4 20 01 00 00        	add	rsp, 0x120
+1800968e7: 5b                          	pop	rbx
+1800968e8: 5f                          	pop	rdi
+1800968e9: 5e                          	pop	rsi
+1800968ea: 41 5c                       	pop	r12
+1800968ec: 41 5d                       	pop	r13
+1800968ee: 41 5e                       	pop	r14
+1800968f0: 41 5f                       	pop	r15
+1800968f2: c3                          	ret
+========== FUNCTION RVA 0x96900-0x96970 ==========
+
+C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000180012bc0 <$s3Arc20MainThreadTaskRunnerCMa>:
+180096900: 48 81 ec 88 00 00 00        	sub	rsp, 0x88
+180096907: e8 b4 33 00 00              	call	0x180099cc0 <$s3Arc20MainThreadTaskRunnerCMa+0x87100>
+18009690c: 48 8d 15 1d da 31 03        	lea	rdx, [rip + 0x331da1d]  # 0x1833b4330 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0x193c0>
+180096913: 48 8d 4c 24 28              	lea	rcx, [rsp + 0x28]
+180096918: 49 89 c0                    	mov	r8, rax
+18009691b: e8 90 d1 13 00              	call	0x1801d3ab0 <$s3Arc20MainThreadTaskRunnerCMa+0x1c0ef0>
+180096920: 0f 10 44 24 78              	movups	xmm0, xmmword ptr [rsp + 0x78]
+180096925: 0f 29 05 c4 61 7f 04        	movaps	xmmword ptr [rip + 0x47f61c4], xmm0 # 0x18488caf0 <$s3Arc20MainThreadTaskRunnerCN+0x516868>
+18009692c: 0f 10 44 24 68              	movups	xmm0, xmmword ptr [rsp + 0x68]
+180096931: 0f 29 05 a8 61 7f 04        	movaps	xmmword ptr [rip + 0x47f61a8], xmm0 # 0x18488cae0 <$s3Arc20MainThreadTaskRunnerCN+0x516858>
+180096938: 0f 10 44 24 28              	movups	xmm0, xmmword ptr [rsp + 0x28]
+18009693d: 0f 10 4c 24 38              	movups	xmm1, xmmword ptr [rsp + 0x38]
+180096942: 0f 10 54 24 48              	movups	xmm2, xmmword ptr [rsp + 0x48]
+180096947: 0f 10 5c 24 58              	movups	xmm3, xmmword ptr [rsp + 0x58]
+18009694c: 0f 29 1d 7d 61 7f 04        	movaps	xmmword ptr [rip + 0x47f617d], xmm3 # 0x18488cad0 <$s3Arc20MainThreadTaskRunnerCN+0x516848>
+180096953: 0f 29 15 66 61 7f 04        	movaps	xmmword ptr [rip + 0x47f6166], xmm2 # 0x18488cac0 <$s3Arc20MainThreadTaskRunnerCN+0x516838>
+18009695a: 0f 29 0d 4f 61 7f 04        	movaps	xmmword ptr [rip + 0x47f614f], xmm1 # 0x18488cab0 <$s3Arc20MainThreadTaskRunnerCN+0x516828>
+180096961: 0f 29 05 38 61 7f 04        	movaps	xmmword ptr [rip + 0x47f6138], xmm0 # 0x18488caa0 <$s3Arc20MainThreadTaskRunnerCN+0x516818>
+180096968: 48 81 c4 88 00 00 00        	add	rsp, 0x88
+18009696f: c3                          	ret
+========== FUNCTION RVA 0x997A0-0x99B2C ==========
+
+C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:	file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000180012bc0 <$s3Arc20MainThreadTaskRunnerCMa>:
+1800997a0: 55                          	push	rbp
+1800997a1: 41 57                       	push	r15
+1800997a3: 41 56                       	push	r14
+1800997a5: 41 55                       	push	r13
+1800997a7: 56                          	push	rsi
+1800997a8: 57                          	push	rdi
+1800997a9: 53                          	push	rbx
+1800997aa: 48 81 ec 50 02 00 00        	sub	rsp, 0x250
+1800997b1: 48 8d ac 24 80 00 00 00     	lea	rbp, [rsp + 0x80]
+1800997b9: 4c 89 a5 c0 01 00 00        	mov	qword ptr [rbp + 0x1c0], r12
+1800997c0: 48 89 d7                    	mov	rdi, rdx
+1800997c3: 48 89 8d b8 01 00 00        	mov	qword ptr [rbp + 0x1b8], rcx
+1800997ca: 48 83 ec 20                 	sub	rsp, 0x20
+1800997ce: 48 8d 0d 3b 5c 2e 04        	lea	rcx, [rip + 0x42e5c3b]  # 0x18437f410 <$s3Arc20MainThreadTaskRunnerCN+0x9188>
+1800997d5: e8 e6 b1 f6 ff              	call	0x1800049c0 <.text+0x39c0>
+1800997da: 48 83 c4 20                 	add	rsp, 0x20
+1800997de: 48 89 85 b0 01 00 00        	mov	qword ptr [rbp + 0x1b0], rax
+1800997e5: 48 8b 70 f8                 	mov	rsi, qword ptr [rax - 0x8]
+1800997e9: 48 8b 46 40                 	mov	rax, qword ptr [rsi + 0x40]
+1800997ed: 48 83 c0 0f                 	add	rax, 0xf
+1800997f1: 48 83 e0 f0                 	and	rax, -0x10
+1800997f5: e8 66 b6 93 02              	call	0x1829d4e60 <$s3Arc20MainThreadTaskRunnerCMa+0x29c22a0>
+1800997fa: 48 29 c4                    	sub	rsp, rax
+1800997fd: 48 89 e3                    	mov	rbx, rsp
+180099800: 0f 57 c0                    	xorps	xmm0, xmm0
+180099803: 0f 11 85 98 01 00 00        	movups	xmmword ptr [rbp + 0x198], xmm0
+18009980a: 0f 11 85 88 01 00 00        	movups	xmmword ptr [rbp + 0x188], xmm0
+180099811: 0f 11 85 78 01 00 00        	movups	xmmword ptr [rbp + 0x178], xmm0
+180099818: 0f 11 85 68 01 00 00        	movups	xmmword ptr [rbp + 0x168], xmm0
+18009981f: 0f 11 85 58 01 00 00        	movups	xmmword ptr [rbp + 0x158], xmm0
+180099826: 0f 11 85 48 01 00 00        	movups	xmmword ptr [rbp + 0x148], xmm0
+18009982d: 48 c7 85 a8 01 00 00 00 00 00 00    	mov	qword ptr [rbp + 0x1a8], 0x0
+180099838: 4c 8b 6f 18                 	mov	r13, qword ptr [rdi + 0x18]
+18009983c: 4c 8b 7f 20                 	mov	r15, qword ptr [rdi + 0x20]
+180099840: 48 83 ec 20                 	sub	rsp, 0x20
+180099844: 48 89 f9                    	mov	rcx, rdi
+180099847: 4c 89 ea                    	mov	rdx, r13
+18009984a: e8 c1 a9 f6 ff              	call	0x180004210 <.text+0x3210>
+18009984f: 48 83 c4 20                 	add	rsp, 0x20
+180099853: 49 89 c6                    	mov	r14, rax
+180099856: 48 83 ec 20                 	sub	rsp, 0x20
+18009985a: e8 91 d4 ff ff              	call	0x180096cf0 <$s3Arc20MainThreadTaskRunnerCMa+0x84130>
+18009985f: 48 83 ec 10                 	sub	rsp, 0x10
+180099863: 4c 89 7c 24 28              	mov	qword ptr [rsp + 0x28], r15
+180099868: 4c 89 6c 24 20              	mov	qword ptr [rsp + 0x20], r13
+18009986d: 48 8d 15 4c ac 31 03        	lea	rdx, [rip + 0x331ac4c]  # 0x1833b44c0 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0x19550>
+180099874: 49 89 df                    	mov	r15, rbx
+180099877: 48 89 d9                    	mov	rcx, rbx
+18009987a: 49 89 d0                    	mov	r8, rdx
+18009987d: 49 89 c1                    	mov	r9, rax
+180099880: 4d 89 f5                    	mov	r13, r14
+180099883: 4c 8b a5 c0 01 00 00        	mov	r12, qword ptr [rbp + 0x1c0]
+18009988a: ff 15 f8 30 f9 03           	call	qword ptr [rip + 0x3f930f8] # 0x18402c988 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc91a18>
+180099890: 48 83 c4 30                 	add	rsp, 0x30
+180099894: 4c 89 e3                    	mov	rbx, r12
+180099897: 4d 85 e4                    	test	r12, r12
+18009989a: 0f 85 a6 00 00 00           	jne	0x180099946 <$s3Arc20MainThreadTaskRunnerCMa+0x86d86>
+1800998a0: 48 89 bd c0 01 00 00        	mov	qword ptr [rbp + 0x1c0], rdi
+1800998a7: 49 89 f6                    	mov	r14, rsi
+1800998aa: c6 85 d0 00 00 00 00        	mov	byte ptr [rbp + 0xd0], 0x0
+1800998b1: 48 83 ec 20                 	sub	rsp, 0x20
+1800998b5: 48 8d 8d d0 00 00 00        	lea	rcx, [rbp + 0xd0]
+1800998bc: 48 8b b5 b0 01 00 00        	mov	rsi, qword ptr [rbp + 0x1b0]
+1800998c3: 48 89 f2                    	mov	rdx, rsi
+1800998c6: 4d 89 fd                    	mov	r13, r15
+1800998c9: 49 89 dc                    	mov	r12, rbx
+1800998cc: ff 15 fe 1d f9 03           	call	qword ptr [rip + 0x3f91dfe] # 0x18402b6d0 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc90760>
+1800998d2: 48 83 c4 20                 	add	rsp, 0x20
+1800998d6: 4c 89 e3                    	mov	rbx, r12
+1800998d9: 4d 85 e4                    	test	r12, r12
+1800998dc: 75 4f                       	jne	0x18009992d <$s3Arc20MainThreadTaskRunnerCMa+0x86d6d>
+1800998de: 48 89 85 40 01 00 00        	mov	qword ptr [rbp + 0x140], rax
+1800998e5: c6 85 cf 01 00 00 01        	mov	byte ptr [rbp + 0x1cf], 0x1
+1800998ec: 48 83 ec 20                 	sub	rsp, 0x20
+1800998f0: e8 0b 04 00 00              	call	0x180099d00 <$s3Arc20MainThreadTaskRunnerCMa+0x87140>
+1800998f5: 48 83 ec 10                 	sub	rsp, 0x10
+1800998f9: 48 89 44 24 28              	mov	qword ptr [rsp + 0x28], rax
+1800998fe: 48 8d 15 ab a8 31 03        	lea	rdx, [rip + 0x331a8ab]  # 0x1833b41b0 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0x19240>
+180099905: 48 89 54 24 20              	mov	qword ptr [rsp + 0x20], rdx
+18009990a: 48 8d 4d f8                 	lea	rcx, [rbp - 0x8]
+18009990e: 4c 8d 85 cf 01 00 00        	lea	r8, [rbp + 0x1cf]
+180099915: 49 89 f1                    	mov	r9, rsi
+180099918: 49 89 dc                    	mov	r12, rbx
+18009991b: ff 15 77 1d f9 03           	call	qword ptr [rip + 0x3f91d77] # 0x18402b698 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc90728>
+180099921: 48 83 c4 30                 	add	rsp, 0x30
+180099925: 4c 89 e3                    	mov	rbx, r12
+180099928: 4d 85 e4                    	test	r12, r12
+18009992b: 74 51                       	je	0x18009997e <$s3Arc20MainThreadTaskRunnerCMa+0x86dbe>
+18009992d: 48 83 ec 20                 	sub	rsp, 0x20
+180099931: 4c 89 e9                    	mov	rcx, r13
+180099934: 48 89 f2                    	mov	rdx, rsi
+180099937: 41 ff 56 08                 	call	qword ptr [r14 + 0x8]
+18009993b: 48 83 c4 20                 	add	rsp, 0x20
+18009993f: 48 8b bd c0 01 00 00        	mov	rdi, qword ptr [rbp + 0x1c0]
+180099946: 48 83 ec 20                 	sub	rsp, 0x20
+18009994a: 48 89 f9                    	mov	rcx, rdi
+18009994d: e8 ee a8 f6 ff              	call	0x180004240 <.text+0x3240>
+180099952: 48 8d 15 a7 5a 2e 04        	lea	rdx, [rip + 0x42e5aa7]  # 0x18437f400 <$s3Arc20MainThreadTaskRunnerCN+0x9178>
+180099959: 48 8d 8d 48 01 00 00        	lea	rcx, [rbp + 0x148]
+180099960: e8 2b e8 ff ff              	call	0x180098190 <$s3Arc20MainThreadTaskRunnerCMa+0x855d0>
+180099965: 48 83 c4 20                 	add	rsp, 0x20
+180099969: 49 89 dc                    	mov	r12, rbx
+18009996c: 48 8d a5 d0 01 00 00        	lea	rsp, [rbp + 0x1d0]
+180099973: 5b                          	pop	rbx
+180099974: 5f                          	pop	rdi
+180099975: 5e                          	pop	rsi
+180099976: 41 5d                       	pop	r13
+180099978: 41 5e                       	pop	r14
+18009997a: 41 5f                       	pop	r15
+18009997c: 5d                          	pop	rbp
+18009997d: c3                          	ret
+18009997e: 48 83 ec 20                 	sub	rsp, 0x20
+180099982: 4c 89 e9                    	mov	rcx, r13
+180099985: 48 89 f2                    	mov	rdx, rsi
+180099988: 41 ff 56 08                 	call	qword ptr [r14 + 0x8]
+18009998c: 48 83 c4 20                 	add	rsp, 0x20
+180099990: 48 8b 45 58                 	mov	rax, qword ptr [rbp + 0x58]
+180099994: 48 89 85 c0 00 00 00        	mov	qword ptr [rbp + 0xc0], rax
+18009999b: 0f 10 45 48                 	movups	xmm0, xmmword ptr [rbp + 0x48]
+18009999f: 0f 29 85 b0 00 00 00        	movaps	xmmword ptr [rbp + 0xb0], xmm0
+1800999a6: 0f 10 45 38                 	movups	xmm0, xmmword ptr [rbp + 0x38]
+1800999aa: 0f 29 85 a0 00 00 00        	movaps	xmmword ptr [rbp + 0xa0], xmm0
+1800999b1: 0f 10 45 f8                 	movups	xmm0, xmmword ptr [rbp - 0x8]
+1800999b5: 0f 10 4d 08                 	movups	xmm1, xmmword ptr [rbp + 0x8]
+1800999b9: 0f 10 55 18                 	movups	xmm2, xmmword ptr [rbp + 0x18]
+1800999bd: 0f 10 5d 28                 	movups	xmm3, xmmword ptr [rbp + 0x28]
+1800999c1: 0f 29 9d 90 00 00 00        	movaps	xmmword ptr [rbp + 0x90], xmm3
+1800999c8: 0f 29 95 80 00 00 00        	movaps	xmmword ptr [rbp + 0x80], xmm2
+1800999cf: 0f 29 4d 70                 	movaps	xmmword ptr [rbp + 0x70], xmm1
+1800999d3: 0f 29 45 60                 	movaps	xmmword ptr [rbp + 0x60], xmm0
+1800999d7: 48 83 ec 20                 	sub	rsp, 0x20
+1800999db: 48 8d 15 1e 5a 2e 04        	lea	rdx, [rip + 0x42e5a1e]  # 0x18437f400 <$s3Arc20MainThreadTaskRunnerCN+0x9178>
+1800999e2: 48 8d b5 48 01 00 00        	lea	rsi, [rbp + 0x148]
+1800999e9: 48 89 f1                    	mov	rcx, rsi
+1800999ec: e8 9f e7 ff ff              	call	0x180098190 <$s3Arc20MainThreadTaskRunnerCMa+0x855d0>
+1800999f1: 48 83 c4 20                 	add	rsp, 0x20
+1800999f5: 0f 28 45 60                 	movaps	xmm0, xmmword ptr [rbp + 0x60]
+1800999f9: 0f 28 4d 70                 	movaps	xmm1, xmmword ptr [rbp + 0x70]
+1800999fd: 0f 28 95 80 00 00 00        	movaps	xmm2, xmmword ptr [rbp + 0x80]
+180099a04: 0f 28 9d 90 00 00 00        	movaps	xmm3, xmmword ptr [rbp + 0x90]
+180099a0b: 0f 11 06                    	movups	xmmword ptr [rsi], xmm0
+180099a0e: 0f 11 4e 10                 	movups	xmmword ptr [rsi + 0x10], xmm1
+180099a12: 0f 11 56 20                 	movups	xmmword ptr [rsi + 0x20], xmm2
+180099a16: 0f 11 5e 30                 	movups	xmmword ptr [rsi + 0x30], xmm3
+180099a1a: 0f 28 85 a0 00 00 00        	movaps	xmm0, xmmword ptr [rbp + 0xa0]
+180099a21: 0f 11 46 40                 	movups	xmmword ptr [rsi + 0x40], xmm0
+180099a25: 0f 28 85 b0 00 00 00        	movaps	xmm0, xmmword ptr [rbp + 0xb0]
+180099a2c: 0f 11 46 50                 	movups	xmmword ptr [rsi + 0x50], xmm0
+180099a30: 48 8b 85 c0 00 00 00        	mov	rax, qword ptr [rbp + 0xc0]
+180099a37: 48 89 46 60                 	mov	qword ptr [rsi + 0x60], rax
+180099a3b: 0f 10 85 40 01 00 00        	movups	xmm0, xmmword ptr [rbp + 0x140]
+180099a42: 0f 10 8d 50 01 00 00        	movups	xmm1, xmmword ptr [rbp + 0x150]
+180099a49: 0f 10 95 60 01 00 00        	movups	xmm2, xmmword ptr [rbp + 0x160]
+180099a50: 0f 10 9d 70 01 00 00        	movups	xmm3, xmmword ptr [rbp + 0x170]
+180099a57: 0f 29 85 d0 00 00 00        	movaps	xmmword ptr [rbp + 0xd0], xmm0
+180099a5e: 0f 29 8d e0 00 00 00        	movaps	xmmword ptr [rbp + 0xe0], xmm1
+180099a65: 0f 29 95 f0 00 00 00        	movaps	xmmword ptr [rbp + 0xf0], xmm2
+180099a6c: 0f 29 9d 00 01 00 00        	movaps	xmmword ptr [rbp + 0x100], xmm3
+180099a73: 0f 10 85 80 01 00 00        	movups	xmm0, xmmword ptr [rbp + 0x180]
+180099a7a: 0f 29 85 10 01 00 00        	movaps	xmmword ptr [rbp + 0x110], xmm0
+180099a81: 0f 10 85 90 01 00 00        	movups	xmm0, xmmword ptr [rbp + 0x190]
+180099a88: 0f 29 85 20 01 00 00        	movaps	xmmword ptr [rbp + 0x120], xmm0
+180099a8f: 0f 10 85 a0 01 00 00        	movups	xmm0, xmmword ptr [rbp + 0x1a0]
+180099a96: 0f 29 85 30 01 00 00        	movaps	xmmword ptr [rbp + 0x130], xmm0
+180099a9d: 48 83 ec 20                 	sub	rsp, 0x20
+180099aa1: 48 8d 8d d0 00 00 00        	lea	rcx, [rbp + 0xd0]
+180099aa8: 48 8d 55 88                 	lea	rdx, [rbp - 0x78]
+180099aac: e8 7f fc ff ff              	call	0x180099730 <$s3Arc20MainThreadTaskRunnerCMa+0x86b70>
+180099ab1: 48 8b 8d c0 01 00 00        	mov	rcx, qword ptr [rbp + 0x1c0]
+180099ab8: e8 83 a7 f6 ff              	call	0x180004240 <.text+0x3240>
+180099abd: 48 8d 8d 40 01 00 00        	lea	rcx, [rbp + 0x140]
+180099ac4: e8 77 fc ff ff              	call	0x180099740 <$s3Arc20MainThreadTaskRunnerCMa+0x86b80>
+180099ac9: 48 83 c4 20                 	add	rsp, 0x20
+180099acd: 0f 28 85 d0 00 00 00        	movaps	xmm0, xmmword ptr [rbp + 0xd0]
+180099ad4: 0f 28 8d e0 00 00 00        	movaps	xmm1, xmmword ptr [rbp + 0xe0]
+180099adb: 0f 28 95 f0 00 00 00        	movaps	xmm2, xmmword ptr [rbp + 0xf0]
+180099ae2: 0f 28 9d 00 01 00 00        	movaps	xmm3, xmmword ptr [rbp + 0x100]
+180099ae9: 4c 8b b5 b8 01 00 00        	mov	r14, qword ptr [rbp + 0x1b8]
+180099af0: 41 0f 11 06                 	movups	xmmword ptr [r14], xmm0
+180099af4: 41 0f 11 4e 10              	movups	xmmword ptr [r14 + 0x10], xmm1
+180099af9: 41 0f 11 56 20              	movups	xmmword ptr [r14 + 0x20], xmm2
+180099afe: 41 0f 11 5e 30              	movups	xmmword ptr [r14 + 0x30], xmm3
+180099b03: 0f 28 85 10 01 00 00        	movaps	xmm0, xmmword ptr [rbp + 0x110]
+180099b0a: 41 0f 11 46 40              	movups	xmmword ptr [r14 + 0x40], xmm0
+180099b0f: 0f 28 85 20 01 00 00        	movaps	xmm0, xmmword ptr [rbp + 0x120]
+180099b16: 41 0f 11 46 50              	movups	xmmword ptr [r14 + 0x50], xmm0
+180099b1b: 0f 28 85 30 01 00 00        	movaps	xmm0, xmmword ptr [rbp + 0x130]
+180099b22: 41 0f 11 46 60              	movups	xmmword ptr [r14 + 0x60], xmm0
+180099b27: e9 3d fe ff ff              	jmp	0x180099969 <$s3Arc20MainThreadTaskRunnerCMa+0x86da9>
