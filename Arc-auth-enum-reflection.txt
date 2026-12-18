@@ -1,0 +1,8 @@
+﻿ARC SWIFT NOMINAL METADATA PROBE
+Read-only inspection
+
+No valid nominal descriptor found: AuthenticationMethod
+No valid nominal descriptor found: InitialAuthState
+No valid nominal descriptor found: AuthState
+No valid nominal descriptor found: LaunchState
+No valid nominal descriptor found: StorableAuthStateKey
