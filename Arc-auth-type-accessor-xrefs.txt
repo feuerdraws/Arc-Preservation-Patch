@@ -1,0 +1,69 @@
+﻿ARC AUTHENTICATION TYPE ACCESSOR XREFS
+Read-only static inspection
+
+SWIFT METADATA ACCESSORS
+
+ArcApplication
+  Context descriptor: 0x33A06B8
+  Accessor RVA: 0x3F6D0
+  Field descriptor RVA: 0x4E5CA68
+
+StorableAuthState
+  Context descriptor: 0x33B4304
+  Accessor RVA: 0x97AC0
+  Field descriptor RVA: 0x4E5F088
+
+AuthSession
+  Context descriptor: 0x33B4180
+  Accessor RVA: 0x971C0
+  Field descriptor RVA: 0x4E5F020
+
+AuthFeature.Action
+  Context descriptor: 0x35A33F8
+  Accessor RVA: 0x6F1120
+  Field descriptor RVA: 0x4EB53F0
+
+AuthenticationResult
+  Context descriptor: 0x3A424E8
+  Accessor RVA: 0x1608FB0
+  Field descriptor RVA: 0x4F37F28
+
+CODE REFERENCES
+Total matches: 6
+
+ArcApplication
+  Reference kind: CALL
+  Instruction RVA: 0x9FAD
+  Target RVA: 0x3F6D0
+  Containing function: 0x9C80-0xAC32
+
+ArcApplication
+  Reference kind: CALL
+  Instruction RVA: 0xD411
+  Target RVA: 0x3F6D0
+  Containing function: 0xD3D0-0xD454
+
+ArcApplication
+  Reference kind: CALL
+  Instruction RVA: 0xE254
+  Target RVA: 0x3F6D0
+  Containing function: 0xD460-0xE492
+
+ArcApplication
+  Reference kind: CALL
+  Instruction RVA: 0x4EADA
+  Target RVA: 0x3F6D0
+  Containing function: 0x4E9A0-0x4FC8C
+
+ArcApplication
+  Reference kind: CALL
+  Instruction RVA: 0x4FE57
+  Target RVA: 0x3F6D0
+  Containing function: 0x4FD10-0x4FF7B
+
+ArcApplication
+  Reference kind: CALL
+  Instruction RVA: 0x55EEFF
+  Target RVA: 0x3F6D0
+  Containing function: 0x55EE60-0x55EF9A
+
