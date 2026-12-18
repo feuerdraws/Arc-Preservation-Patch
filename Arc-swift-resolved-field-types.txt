@@ -1,0 +1,748 @@
+﻿ARC SWIFT RESOLVED FIELD TYPES
+Read-only metadata inspection
+
+========================================
+OWNER TYPE: ArcApplication
+Field descriptor RVA: 0x4E5CA68
+Kind: 1
+Field count: 20
+
+[0] runLoopMode
+  Mangled type RVA: 0x511CD4A
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A08E0
+  Stored pointer: 0x183572298
+  Context descriptor: 0x3572298
+  Type kind: Enum
+  Type name: RunLoopIntegrationMode
+  Parent: RunLoopIntegration
+
+[1] mainWindowsManager
+  Mangled type RVA: 0x511CD50
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A08E8
+  Stored pointer: 0x183572634
+  Context descriptor: 0x3572634
+  Type kind: Class
+  Type name: MainWindowsManager
+  Parent: AppFeature
+
+[2] unboxingManager
+  Mangled type RVA: 0x511CD56
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A08F0
+  Stored pointer: 0x1835A3EA4
+  Context descriptor: 0x35A3EA4
+  Type kind: Class
+  Type name: UnboxingManager
+  Parent: AuthFeature
+
+[3] followUpDefaultBrowserPromptUIManager
+  Mangled type RVA: 0x511CD5E
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A08F8
+  Stored pointer: 0x1835A4D78
+  Context descriptor: 0x35A4D78
+  Type kind: Class
+  Type name: FollowUpDefaultBrowserPromptUIManager
+  Parent: DefaultBrowserPrompts
+
+[4] subscriptions
+  Mangled type RVA: 0x511C6B4
+  Reference: Indirect context descriptor
+  Target RVA: 0x339CBD0
+  Stored pointer: 0x1834A1E70
+  Context descriptor: 0x34A1E70
+  Type kind: Class
+  Type name: AnyCancellable
+  Parent: OpenCombine
+
+[5] xamlControlsResources
+  Mangled type RVA: 0x511CD66
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0908
+  Stored pointer: 0x1834E8600
+  Context descriptor: 0x34E8600
+  Type kind: Class
+  Type name: XamlControlsResources
+  Parent: WinUI
+
+[6] settings
+  Mangled type RVA: 0x511CD6E
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0910
+  Stored pointer: 0x183573908
+  Context descriptor: 0x3573908
+  Type kind: Class
+  Type name: UISettings
+  Parent: UWP
+
+[7] windowInteractiveCreationManager
+  Mangled type RVA: 0x511CD74
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0918
+  Stored pointer: 0x1835A7744
+  Context descriptor: 0x35A7744
+  Type kind: Class
+  Type name: WindowInteractiveCreationManager
+  Parent: DragAndDrop
+
+[8] importMenuProvider
+  Mangled type RVA: 0x511CD7C
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0920
+  Stored pointer: 0x1835A5874
+  Context descriptor: 0x35A5874
+  Type kind: Class
+  Type name: ImportMenuProvider
+  Parent: ImportMenuFeature
+
+[9] initialAuthState
+  Mangled type RVA: 0x511C108
+  Reference: Indirect context descriptor
+  Target RVA: 0x3399AD0
+  Stored pointer: 0x1833B4304
+  Context descriptor: 0x33B4304
+  Type kind: Struct
+  Type name: StorableAuthState
+  Parent: BaseModels
+
+[10] _archiveDataStore
+  Mangled type RVA: 0x511CBF0
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0090
+  Stored pointer: 0x183492C90
+  Context descriptor: 0x3492C90
+  Type kind: Struct
+  Type name: Dependency
+  Parent: Dependencies
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0098
+  Stored pointer: 0x1834331C4
+  Context descriptor: 0x34331C4
+  Type kind: Struct
+  Type name: StorableDataStore
+  Parent: Storable
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A00A0
+  Stored pointer: 0x183575950
+  Context descriptor: 0x3575950
+  Type kind: Struct
+  Type name: StorableArchive
+  Parent: StorableArchive
+
+[11] _defaultBrowserPromptsDataStore
+  Mangled type RVA: 0x511CC12
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0090
+  Stored pointer: 0x183492C90
+  Context descriptor: 0x3492C90
+  Type kind: Struct
+  Type name: Dependency
+  Parent: Dependencies
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0098
+  Stored pointer: 0x1834331C4
+  Context descriptor: 0x34331C4
+  Type kind: Struct
+  Type name: StorableDataStore
+  Parent: Storable
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0160
+  Stored pointer: 0x1835BB494
+  Context descriptor: 0x35BB494
+  Type kind: Struct
+  Type name: StorableDefaultBrowserPromptsState
+  Parent: DefaultBrowserPrompts
+
+[12] _membershipCardDataStore
+  Mangled type RVA: 0x511CC34
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0090
+  Stored pointer: 0x183492C90
+  Context descriptor: 0x3492C90
+  Type kind: Struct
+  Type name: Dependency
+  Parent: Dependencies
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0098
+  Stored pointer: 0x1834331C4
+  Context descriptor: 0x34331C4
+  Type kind: Struct
+  Type name: StorableDataStore
+  Parent: Storable
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A01A8
+  Stored pointer: 0x1835BB85C
+  Context descriptor: 0x35BB85C
+  Type kind: Struct
+  Type name: StorableMembershipCardState
+  Parent: MembershipCard
+
+[13] _sidebarStorableDataStore
+  Mangled type RVA: 0x511CC56
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0090
+  Stored pointer: 0x183492C90
+  Context descriptor: 0x3492C90
+  Type kind: Struct
+  Type name: Dependency
+  Parent: Dependencies
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0098
+  Stored pointer: 0x1834331C4
+  Context descriptor: 0x34331C4
+  Type kind: Struct
+  Type name: StorableDataStore
+  Parent: Storable
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A01F0
+  Stored pointer: 0x18357EB40
+  Context descriptor: 0x357EB40
+  Type kind: Struct
+  Type name: StorableSidebar
+  Parent: StorableSidebar
+
+[14] _windowsDataStore
+  Mangled type RVA: 0x511CC78
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0090
+  Stored pointer: 0x183492C90
+  Context descriptor: 0x3492C90
+  Type kind: Struct
+  Type name: Dependency
+  Parent: Dependencies
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0098
+  Stored pointer: 0x1834331C4
+  Context descriptor: 0x34331C4
+  Type kind: Struct
+  Type name: StorableDataStore
+  Parent: Storable
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0238
+  Stored pointer: 0x1835BBC40
+  Context descriptor: 0x35BBC40
+  Type kind: Struct
+  Type name: StorableWindows
+  Parent: StorableWindows
+
+[15] _sidebarDataStore
+  Mangled type RVA: 0x511CC9A
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0090
+  Stored pointer: 0x183492C90
+  Context descriptor: 0x3492C90
+  Type kind: Struct
+  Type name: Dependency
+  Parent: Dependencies
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0280
+  Stored pointer: 0x183576B94
+  Context descriptor: 0x3576B94
+  Type kind: Protocol
+  Type name: SidebarDataStore
+  Parent: SidebarDataStore
+
+[16] _liveDataStore
+  Mangled type RVA: 0x511CCB2
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0090
+  Stored pointer: 0x183492C90
+  Context descriptor: 0x3492C90
+  Type kind: Struct
+  Type name: Dependency
+  Parent: Dependencies
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0098
+  Stored pointer: 0x1834331C4
+  Context descriptor: 0x34331C4
+  Type kind: Struct
+  Type name: StorableDataStore
+  Parent: Storable
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A02C8
+  Stored pointer: 0x183577294
+  Context descriptor: 0x3577294
+  Type kind: Struct
+  Type name: StorableLiveData
+  Parent: LiveFoldersFeature
+
+[17] $__lazy_storage_$_store
+  Mangled type RVA: 0x511CD84
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0928
+  Stored pointer: 0x18357FA50
+  Context descriptor: 0x357FA50
+  Type kind: Class
+  Type name: Store
+  Parent: ComposableArchitecture
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0930
+  Stored pointer: 0x183592AD4
+  Context descriptor: 0x3592AD4
+  Type kind: Struct
+  Type name: AppState
+  Parent: AppFeature
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0938
+  Stored pointer: 0x183588E0C
+  Context descriptor: 0x3588E0C
+  Type kind: Enum
+  Type name: AppAction
+  Parent: SharedAppFeature
+
+[18] $__lazy_storage_$_lifecycleStore
+  Mangled type RVA: 0x511CD98
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0928
+  Stored pointer: 0x18357FA50
+  Context descriptor: 0x357FA50
+  Type kind: Class
+  Type name: Store
+  Parent: ComposableArchitecture
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0930
+  Stored pointer: 0x183592AD4
+  Context descriptor: 0x3592AD4
+  Type kind: Struct
+  Type name: AppState
+  Parent: AppFeature
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0940
+  Stored pointer: 0x183594AC0
+  Context descriptor: 0x3594AC0
+  Type kind: Enum
+  Type name: LifecycleAction
+  Parent: PlatformAction
+
+[19] pendingActivations
+  Mangled type RVA: 0x511CD14
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A0310
+  Stored pointer: 0x18342A0D0
+  Context descriptor: 0x342A0D0
+  Type kind: Enum
+  Type name: ActivationKind
+  Parent: SingleInstancing
+
+========================================
+OWNER TYPE: AuthFeature.Action
+Field descriptor RVA: 0x4EB53F0
+Kind: 3
+Field count: 16
+
+[0] signedIn
+  Mangled type RVA: 0x51A50C6
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A2CF8
+  Stored pointer: 0x1833B4180
+  Context descriptor: 0x33B4180
+  Type kind: Struct
+  Type name: AuthSession
+  Parent: BaseModels
+
+[1] onUserUpdated
+  Mangled type RVA: 0x511D3DA
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A1C90
+  Stored pointer: 0x1833B4C60
+  Context descriptor: 0x33B4C60
+  Type kind: Struct
+  Type name: User
+  Parent: BaseModels
+
+[2] finalized
+  Mangled type RVA: 0x51A50D6
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A3438
+  Stored pointer: 0x183A424E8
+  Context descriptor: 0x3A424E8
+  Type kind: Struct
+  Type name: AuthenticationResult
+  Parent: AuthFeature
+
+[3] userAuthenticated
+  Mangled type RVA: 0x51A50D6
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A3438
+  Stored pointer: 0x183A424E8
+  Context descriptor: 0x3A424E8
+  Type kind: Struct
+  Type name: AuthenticationResult
+  Parent: AuthFeature
+
+[4] wizard
+  Mangled type RVA: 0x51A50DC
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A3440
+  Stored pointer: 0x183A370B0
+  Context descriptor: 0x3A370B0
+  Type kind: Enum
+  Type name: Action
+  Parent: AuthWizard
+
+[5] _finishOnboarding
+  Mangled type RVA: 0x51A50E2
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A3448
+  Stored pointer: 0x18398F180
+  Context descriptor: 0x398F180
+  Type kind: Struct
+  Type name: OrderedSet
+  Parent: OrderedCollections
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A3450
+  Stored pointer: 0x183A46A6C
+  Context descriptor: 0x3A46A6C
+  Type kind: Enum
+  Type name: TopApp
+  Parent: BaseModels
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A3458
+  Stored pointer: 0x183A4554C
+  Context descriptor: 0x3A4554C
+  Type kind: Enum
+  Type name: Selection
+  Parent: AdBlockersSelection
+
+[6] onBeginSignOut
+  Associated type: NONE
+
+[7] onCompleteSignOut
+  Associated type: NONE
+
+[8] clearEmailChangePendingVerification
+  Associated type: NONE
+
+[9] onCheckFirebaseToken
+  Associated type: NONE
+
+[10] windowClosed
+  Associated type: NONE
+
+[11] windowCreated
+  Associated type: NONE
+
+[12] onPressCmdW
+  Associated type: NONE
+
+[13] _noop
+  Associated type: NONE
+
+[14] reset
+  Associated type: NONE
+
+[15] _closeOnboardingWindow
+  Associated type: NONE
+
+========================================
+OWNER TYPE: WindowsFeature.WindowsState
+Field descriptor RVA: 0x4EB5AD4
+Kind: 0
+Field count: 27
+
+[0] restorableWindows
+  Mangled type RVA: 0x51A58F2
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A64A0
+  Stored pointer: 0x1835ADE98
+  Context descriptor: 0x35ADE98
+  Type kind: Struct
+  Type name: PersistedWindowState
+  Parent: WindowFeature
+
+[1] persistedWindows
+  Mangled type RVA: 0x51A59CC
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A66D8
+  Stored pointer: 0x1835B50E8
+  Context descriptor: 0x35B50E8
+  Type kind: Struct
+  Type name: IdentifiedArray
+  Parent: IdentifiedCollections
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A64C8
+  Stored pointer: 0x18349FDDC
+  Context descriptor: 0x349FDDC
+  Type kind: Struct
+  Type name: WindowID
+  Parent: ADKModels
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A64A0
+  Stored pointer: 0x1835ADE98
+  Context descriptor: 0x35ADE98
+  Type kind: Struct
+  Type name: PersistedWindowState
+  Parent: WindowFeature
+
+[2] webContentBehaviorConfiguration
+  Mangled type RVA: 0x51A1B4E
+  Reference: Indirect context descriptor
+  Target RVA: 0x3588EF8
+  Stored pointer: 0x1835B7860
+  Context descriptor: 0x35B7860
+  Type kind: Struct
+  Type name: WebContentBehaviorConfiguration
+  Parent: WebContentBehaviorConfigurationClient
+
+[3] keyWindowHistory
+  Mangled type RVA: 0x51A59DE
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A66E8
+  Stored pointer: 0x183A5575C
+  Context descriptor: 0x3A5575C
+  Type kind: Struct
+  Type name: History
+  Parent: ARCFoundationBase
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A64D8
+  Stored pointer: 0x183A55448
+  Context descriptor: 0x3A55448
+  Type kind: Struct
+  Type name: KeyWindowHistoryEvent
+  Parent: SharedWindowsFeature
+
+[4] sidebarViewPreferences
+  Mangled type RVA: 0x51A59EC
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A66F0
+  Stored pointer: 0x183A55D58
+  Context descriptor: 0x3A55D58
+  Type kind: Struct
+  Type name: SidebarViewPreferences
+  Parent: SharedWindowsFeature
+
+[5] keyBindingsState
+  Mangled type RVA: 0x519F5A2
+  Reference: Indirect context descriptor
+  Target RVA: 0x35780B8
+  Stored pointer: 0x1835C2704
+  Context descriptor: 0x35C2704
+  Type kind: Struct
+  Type name: KeyBindingsState
+  Parent: KeyBindings
+
+[6] lastFocusedSpaceID
+  Mangled type RVA: 0x51A5938
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A64B0
+  Stored pointer: 0x1835CFA14
+  Context descriptor: 0x35CFA14
+  Type kind: Struct
+  Type name: Identifier
+  Parent: ARCFoundationBase
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A64B8
+  Stored pointer: 0x1839EB248
+  Context descriptor: 0x39EB248
+  Type kind: Struct
+  Type name: SpaceModel
+  Parent: BaseModels
+
+[7] spacesWithCollapsedPinnedSections
+  Mangled type RVA: 0x51A5948
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A64B0
+  Stored pointer: 0x1835CFA14
+  Context descriptor: 0x35CFA14
+  Type kind: Struct
+  Type name: Identifier
+  Parent: ARCFoundationBase
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A64B8
+  Stored pointer: 0x1839EB248
+  Context descriptor: 0x39EB248
+  Type kind: Struct
+  Type name: SpaceModel
+  Parent: BaseModels
+
+[8] sidebar
+  Mangled type RVA: 0x519F59C
+  Reference: Indirect context descriptor
+  Target RVA: 0x35780B0
+  Stored pointer: 0x1835B4938
+  Context descriptor: 0x35B4938
+  Type kind: Struct
+  Type name: AppSidebarReducerState
+  Parent: SidebarDataStore
+
+[9] sidebarWidth
+  Mangled type RVA: 0x51A59F2
+  Reference: Indirect context descriptor
+  Target RVA: 0x402DCD0
+  Stored pointer: 0x4048954
+  Context descriptor: NOT RESOLVED
+
+[10] sidebarBannerState
+  Mangled type RVA: 0x51A3E94
+  Reference: Indirect context descriptor
+  Target RVA: 0x35929A8
+  Stored pointer: 0x1839FD788
+  Context descriptor: 0x39FD788
+  Type kind: Struct
+  Type name: State
+  Parent: SidebarBanner
+
+[11] devToolsState
+  Mangled type RVA: 0x51A59F8
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A6708
+  Stored pointer: 0x183A55134
+  Context descriptor: 0x3A55134
+  Type kind: Struct
+  Type name: DevToolsState
+  Parent: SharedWindowsFeature
+
+[12] newDefaultBrowserPromptType
+  Mangled type RVA: 0x51A553C
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A4668
+  Stored pointer: 0x183A34DEC
+  Context descriptor: 0x3A34DEC
+  Type kind: Enum
+  Type name: DefaultBrowserPromptType
+  Parent: DefaultBrowserPrompts
+
+[13] featureFlags
+  Mangled type RVA: 0x511D4AC
+  Reference: Indirect context descriptor
+  Target RVA: 0x33A17F0
+  Stored pointer: 0x183579DE0
+  Context descriptor: 0x3579DE0
+  Type kind: Struct
+  Type name: ArcFeatureFlags
+  Parent: FeatureFlags
+
+[14] authSession
+  Mangled type RVA: 0x511F124
+  Reference: Direct context descriptor
+  Target RVA: 0x33B4180
+  Context descriptor: 0x33B4180
+  Type kind: Struct
+  Type name: AuthSession
+  Parent: BaseModels
+
+[15] isReadyToDisplayDebugModeEnabled
+  Mangled type RVA: 0x511C07E
+  No local context symbolic references found.
+
+[16] downloadsState
+  Mangled type RVA: 0x51A2454
+  Reference: Indirect context descriptor
+  Target RVA: 0x358C118
+  Stored pointer: 0x183A1E190
+  Context descriptor: 0x3A1E190
+  Type kind: Struct
+  Type name: State
+  Parent: SharedDownloadsFeature
+
+[17] sidebarItemDragState
+  Mangled type RVA: 0x51A58B0
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A6290
+  Stored pointer: 0x1835A7F3C
+  Context descriptor: 0x35A7F3C
+  Type kind: Struct
+  Type name: WindowsSidebarItemDragState
+  Parent: SharedWindowsFeature
+
+[18] topBarDisplayedPreference
+  Mangled type RVA: 0x511C07E
+  No local context symbolic references found.
+
+[19] autoApproveExtensionIDs
+  Mangled type RVA: 0x51A0412
+  No local context symbolic references found.
+
+[20] platformData
+  Mangled type RVA: 0x51A59FE
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A6728
+  Stored pointer: 0x183A560A4
+  Context descriptor: 0x3A560A4
+  Type kind: Struct
+  Type name: PlatformWindowsData
+  Parent: SharedWindowsFeature
+
+[21] pictureInPictureState
+  Mangled type RVA: 0x519E6BA
+  Reference: Indirect context descriptor
+  Target RVA: 0x3572818
+  Stored pointer: 0x18398B448
+  Context descriptor: 0x398B448
+  Type kind: Struct
+  Type name: PictureInPictureState
+  Parent: PictureInPicture
+
+[22] liveCalendarsState
+  Mangled type RVA: 0x51A3F70
+  Reference: Indirect context descriptor
+  Target RVA: 0x3592C30
+  Stored pointer: 0x183A055B8
+  Context descriptor: 0x3A055B8
+  Type kind: Struct
+  Type name: State
+  Parent: LiveCalendars
+
+[23] persistedLiveFoldersState
+  Mangled type RVA: 0x51A3F76
+  Reference: Indirect context descriptor
+  Target RVA: 0x3592C38
+  Stored pointer: 0x1835B70DC
+  Context descriptor: 0x35B70DC
+  Type kind: Struct
+  Type name: PersistedLiveFoldersState
+  Parent: LiveFoldersFeature
+
+[24] isRestoringSession
+  Mangled type RVA: 0x511C07E
+  No local context symbolic references found.
+
+[25] preferencesState
+  Mangled type RVA: 0x51A58E2
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A6460
+  Stored pointer: 0x183A0ACE0
+  Context descriptor: 0x3A0ACE0
+  Type kind: Struct
+  Type name: State
+  Parent: PreferencesFeature
+
+[26] pendingDocumentPipState
+  Mangled type RVA: 0x51A58EA
+  Reference: Indirect context descriptor
+  Target RVA: 0x35A6468
+  Stored pointer: 0x183989A98
+  Context descriptor: 0x3989A98
+  Type kind: Struct
+  Type name: PendingDocumentPipState
+  Parent: SharedWindowsFeature
+
+========================================
+OWNER TYPE: ADKApplicationFeatures
+Field descriptor RVA: 0x4E5C2DC
+Kind: 0
+Field count: 4
+
+[0] sessionRestorationPolicy
+  Mangled type RVA: 0x511C69A
+  Reference: Direct context descriptor
+  Target RVA: 0x339D4D8
+  Context descriptor: 0x339D4D8
+  Type kind: Struct
+  Type name: __x_ABI_CArcCoreWinRT_CSessionRestorationPolicy
+  Parent: __C
+
+[1] shouldLoadAllProfilesAtStartup
+  Mangled type RVA: 0x511C07E
+  No local context symbolic references found.
+
+[2] quitRunLoopOnTermination
+  Mangled type RVA: 0x511C07E
+  No local context symbolic references found.
+
+[3] periodicallyEmptyWorkQueueOnBrowserWindowResize
+  Mangled type RVA: 0x511C07E
+  No local context symbolic references found.
+
