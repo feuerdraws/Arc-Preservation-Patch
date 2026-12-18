@@ -1,0 +1,40 @@
+﻿ARC AUTH WIZARD STATE TYPE REFERENCES
+Field descriptor: 0x4F36AFC
+Record stride: 12
+
+[0] stage
+    Type reference RVA: 0x525FBAE
+    Bytes: 01 49 74 7D FE 00
+
+[1] windowButtonsVisible
+    Type reference RVA: 0x511C07E
+    Bytes: 53 62 00
+
+[2] mode
+    Type reference RVA: 0x51A511A
+    Bytes: 01 71 E4 3F FE 00
+
+[3] sources
+    Type reference RVA: 0x51A5692
+    Bytes: 53 61 79 02 7A FC 3F FE 47 00
+
+[4] appFeatureFlags
+    Type reference RVA: 0x511D4A6
+    Bytes: 02 C9 48 28 FE 00
+
+[5] unboxingFeatureFlags
+    Type reference RVA: 0x51AA9C4
+    Bytes: 02 D3 B2 41 FE 00
+
+[6] name
+    Type reference RVA: 0x511C24C
+    Bytes: 53 53 00
+
+[7] signUpDate
+    Type reference RVA: 0x511F23E
+    Bytes: 02 71 02 F1 FE 00
+
+[8] hasDefaultSidebar
+    Type reference RVA: 0x511C07E
+    Bytes: 53 62 00
+
