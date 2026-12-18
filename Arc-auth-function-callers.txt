@@ -1,0 +1,11 @@
+﻿ARC AUTH-RELATED FUNCTION CALLERS
+Read-only scan of .text
+
+Function 0x96750: StorableAuthState-related initialisation
+Function 0x96900: StorableAuthState-related initialisation
+Function 0x997A0: AuthSession-related routine
+
+Matches: 2
+
+CALL | Instruction RVA: 0x95FD0 | Target RVA: 0x997A0
+CALL | Instruction RVA: 0x98760 | Target RVA: 0x997A0
