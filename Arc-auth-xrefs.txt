@@ -1,0 +1,9 @@
+﻿ARC AUTH METADATA ACCESSOR CROSS-REFERENCES
+Read-only scan of .text
+
+Targets:
+AuthSession: 0x971C0
+StorableAuthState: 0x97AC0
+
+Matches: 0
+
