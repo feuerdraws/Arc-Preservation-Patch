@@ -1,0 +1,340 @@
+PS C:\Users\Feuer\Documents\GitHub\Arc-Preservation-Patch> $ErrorActionPreference = 'Stop'
+PS C:\Users\Feuer\Documents\GitHub\Arc-Preservation-Patch>
+PS C:\Users\Feuer\Documents\GitHub\Arc-Preservation-Patch> $dll = 'C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll'
+PS C:\Users\Feuer\Documents\GitHub\Arc-Preservation-Patch> $llvm = 'C:\Program Files\LLVM\bin\llvm-objdump.exe'
+PS C:\Users\Feuer\Documents\GitHub\Arc-Preservation-Patch>
+PS C:\Users\Feuer\Documents\GitHub\Arc-Preservation-Patch> if (-not (Test-Path -LiteralPath $dll)) {
+>>     throw "Arc.dll not found: $dll"
+>> }
+PS C:\Users\Feuer\Documents\GitHub\Arc-Preservation-Patch> if (-not (Test-Path -LiteralPath $llvm)) {
+>>     throw "llvm-objdump not found: $llvm"
+>> }
+PS C:\Users\Feuer\Documents\GitHub\Arc-Preservation-Patch>
+PS C:\Users\Feuer\Documents\GitHub\Arc-Preservation-Patch> $hash = (Get-FileHash -LiteralPath $dll -Algorithm SHA256).Hash
+PS C:\Users\Feuer\Documents\GitHub\Arc-Preservation-Patch> Write-Host "Arc.dll SHA-256: $hash"
+Arc.dll SHA-256: CF76323D20EA736320E0BC8B5BCAC2A89F45EF42BD05009B56F6952BB37EEEE2
+PS C:\Users\Feuer\Documents\GitHub\Arc-Preservation-Patch> Write-Host ''
+
+PS C:\Users\Feuer\Documents\GitHub\Arc-Preservation-Patch>
+PS C:\Users\Feuer\Documents\GitHub\Arc-Preservation-Patch> $ranges = @(
+>>     @{ Name = 'Metadata accessor used by 0x180109460'; Start = '0x180108FC0'; Stop = '0x1801090D0' },
+>>     @{ Name = 'Referenced state metadata and adjacent routines'; Start = '0x1801090D0'; Stop = '0x180109210' },
+>>     @{ Name = 'State-check function'; Start = '0x180109460'; Stop = '0x1801094E0' },
+>>     @{ Name = 'Caller: state-check and branch'; Start = '0x180009F7E'; Stop = '0x180009FC9' },
+>>     @{ Name = 'Caller: post-check continuation'; Start = '0x18000ABC0'; Stop = '0x18000AC80' }
+>> )
+PS C:\Users\Feuer\Documents\GitHub\Arc-Preservation-Patch>
+PS C:\Users\Feuer\Documents\GitHub\Arc-Preservation-Patch> foreach ($range in $ranges) {
+>>     Write-Host ''
+>>     Write-Host ('=' * 78)
+>>     Write-Host $range.Name
+>>     Write-Host ('=' * 78)
+>>
+>>     & $llvm --disassemble --x86-asm-syntax=intel `
+>>         "--start-address=$($range.Start)" `
+>>         "--stop-address=$($range.Stop)" `
+>>         $dll 2>&1
+>> }
+
+==============================================================================
+Metadata accessor used by 0x180109460
+==============================================================================
+
+C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:    file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000180012bc0 <$s3Arc20MainThreadTaskRunnerCMa>:
+180108fc0: 41 57                        push    r15
+180108fc2: 41 56                        push    r14
+180108fc4: 56                           push    rsi
+180108fc5: 57                           push    rdi
+180108fc6: 53                           push    rbx
+180108fc7: 48 83 ec 20                  sub     rsp, 0x20
+180108fcb: 4c 89 c6                     mov     rsi, r8
+180108fce: 49 8b 7d 28                  mov     rdi, qword ptr [r13 + 0x28]
+180108fd2: 49 89 fe                     mov     r14, rdi
+180108fd5: 48 83 ff 01                  cmp     rdi, 0x1
+180108fd9: 75 2b                        jne     0x180109006 <$s3Arc20MainThreadTaskRunnerCMa+0xf6446>
+180108fdb: 48 89 d3                     mov     rbx, rdx
+180108fde: 48 89 c8                     mov     rax, rcx
+180108fe1: 31 c9                        xor     ecx, ecx
+180108fe3: ff d0                        call    rax
+180108fe5: 48 89 c1                     mov     rcx, rax
+180108fe8: e8 23 4e 20 00               call    0x18030de10 <$s3Arc20MainThreadTaskRunnerCMa+0x2fb250>
+180108fed: 49 89 c6                     mov     r14, rax
+180108ff0: 4d 8b 7d 28                  mov     r15, qword ptr [r13 + 0x28]
+180108ff4: 49 89 45 28                  mov     qword ptr [r13 + 0x28], rax
+180108ff8: 48 89 c1                     mov     rcx, rax
+180108ffb: ff 15 5f 3e f2 03            call    qword ptr [rip + 0x3f23e5f] # 0x18402ce60 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc91ef0>
+180109001: 4c 89 f9                     mov     rcx, r15
+180109004: ff d3                        call    rbx
+180109006: 48 89 f9                     mov     rcx, rdi
+180109009: ff d6                        call    rsi
+18010900b: 4c 89 f0                     mov     rax, r14
+18010900e: 48 83 c4 20                  add     rsp, 0x20
+180109012: 5b                           pop     rbx
+180109013: 5f                           pop     rdi
+180109014: 5e                           pop     rsi
+180109015: 41 5e                        pop     r14
+180109017: 41 5f                        pop     r15
+180109019: c3                           ret
+18010901a: 66 0f 1f 44 00 00            nop     word ptr [rax + rax]
+180109020: b8 01 00 00 00               mov     eax, 0x1
+180109025: c3                           ret
+180109026: 66 2e 0f 1f 84 00 00 00 00 00        nop     word ptr cs:[rax + rax]
+180109030: 48 83 ec 28                  sub     rsp, 0x28
+180109034: 48 8d 05 a5 33 00 00         lea     rax, [rip + 0x33a5]     # 0x18010c3e0 <$s3Arc20MainThreadTaskRunnerCMa+0xf9820>
+18010903b: 48 89 44 24 20               mov     qword ptr [rsp + 0x20], rax
+180109040: 48 8d 15 d9 2c 00 00         lea     rdx, [rip + 0x2cd9]     # 0x18010bd20 <$s3Arc20MainThreadTaskRunnerCMa+0xf9160>
+180109047: 4c 8d 05 82 00 00 00         lea     r8, [rip + 0x82]        # 0x1801090d0 <$s3Arc20MainThreadTaskRunnerCMa+0xf6510>
+18010904e: 4c 8d 0d 6b 33 00 00         lea     r9, [rip + 0x336b]      # 0x18010c3c0 <$s3Arc20MainThreadTaskRunnerCMa+0xf9800>
+180109055: e8 06 00 00 00               call    0x180109060 <$s3Arc20MainThreadTaskRunnerCMa+0xf64a0>
+18010905a: 90                           nop
+18010905b: 48 83 c4 28                  add     rsp, 0x28
+18010905f: c3                           ret
+180109060: 41 56                        push    r14
+180109062: 56                           push    rsi
+180109063: 57                           push    rdi
+180109064: 53                           push    rbx
+180109065: 48 83 ec 28                  sub     rsp, 0x28
+180109069: 4c 89 cb                     mov     rbx, r9
+18010906c: 4c 89 c7                     mov     rdi, r8
+18010906f: 48 89 ce                     mov     rsi, rcx
+180109072: 4c 8b 74 24 70               mov     r14, qword ptr [rsp + 0x70]
+180109077: 31 c9                        xor     ecx, ecx
+180109079: ff d2                        call    rdx
+18010907b: 48 39 c6                     cmp     rsi, rax
+18010907e: 74 11                        je      0x180109091 <$s3Arc20MainThreadTaskRunnerCMa+0xf64d1>
+180109080: 48 89 f1                     mov     rcx, rsi
+180109083: 48 83 c4 28                  add     rsp, 0x28
+180109087: 5b                           pop     rbx
+180109088: 5f                           pop     rdi
+180109089: 5e                           pop     rsi
+18010908a: 41 5e                        pop     r14
+18010908c: e9 3f 47 20 00               jmp     0x18030d7d0 <$s3Arc20MainThreadTaskRunnerCMa+0x2fac10>
+180109091: 48 89 f9                     mov     rcx, rdi
+180109094: 48 89 da                     mov     rdx, rbx
+180109097: 4d 89 f0                     mov     r8, r14
+18010909a: e8 21 ff ff ff               call    0x180108fc0 <$s3Arc20MainThreadTaskRunnerCMa+0xf6400>
+18010909f: 48 89 c3                     mov     rbx, rax
+1801090a2: 31 c9                        xor     ecx, ecx
+1801090a4: ff d7                        call    rdi
+1801090a6: 48 89 d9                     mov     rcx, rbx
+1801090a9: 48 89 c2                     mov     rdx, rax
+1801090ac: 49 89 f0                     mov     r8, rsi
+1801090af: e8 2c c7 84 00               call    0x1809557e0 <$s3Arc20MainThreadTaskRunnerCMa+0x942c20>
+1801090b4: 48 89 c6                     mov     rsi, rax
+1801090b7: 48 89 d9                     mov     rcx, rbx
+1801090ba: ff 15 90 3d f2 03            call    qword ptr [rip + 0x3f23d90] # 0x18402ce50 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc91ee0>
+1801090c0: 48 89 f0                     mov     rax, rsi
+1801090c3: 48 83 c4 28                  add     rsp, 0x28
+1801090c7: 5b                           pop     rbx
+1801090c8: 5f                           pop     rdi
+1801090c9: 5e                           pop     rsi
+1801090ca: 41 5e                        pop     r14
+1801090cc: c3                           ret
+1801090cd: 0f 1f 00                     nop     dword ptr [rax]
+
+==============================================================================
+Referenced state metadata and adjacent routines
+==============================================================================
+
+C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:    file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000180012bc0 <$s3Arc20MainThreadTaskRunnerCMa>:
+1801090d0: 48 8d 15 29 a0 78 04         lea     rdx, [rip + 0x478a029]  # 0x184893100 <$s3Arc20MainThreadTaskRunnerCN+0x51ce78>
+1801090d7: 4c 8d 05 8e e1 2c 03         lea     r8, [rip + 0x32ce18e]   # 0x1833d726c <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0x3c2fc>
+1801090de: e9 4d 23 00 00               jmp     0x18010b430 <$s3Arc20MainThreadTaskRunnerCMa+0xf8870>
+1801090e3: 66 66 66 66 2e 0f 1f 84 00 00 00 00 00       nop     word ptr cs:[rax + rax]
+1801090f0: 41 55                        push    r13
+1801090f2: 56                           push    rsi
+1801090f3: 48 83 ec 28                  sub     rsp, 0x28
+1801090f7: 48 89 ce                     mov     rsi, rcx
+1801090fa: ba 50 00 00 00               mov     edx, 0x50
+1801090ff: 41 b8 07 00 00 00            mov     r8d, 0x7
+180109105: 4c 89 e9                     mov     rcx, r13
+180109108: ff 15 02 3b f2 03            call    qword ptr [rip + 0x3f23b02] # 0x18402cc10 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc91ca0>
+18010910e: 48 c7 40 28 01 00 00 00      mov     qword ptr [rax + 0x28], 0x1
+180109116: 0f 57 c0                     xorps   xmm0, xmm0
+180109119: 0f 11 40 30                  movups  xmmword ptr [rax + 0x30], xmm0
+18010911d: 0f 11 40 40                  movups  xmmword ptr [rax + 0x40], xmm0
+180109121: 48 89 f1                     mov     rcx, rsi
+180109124: 49 89 c5                     mov     r13, rax
+180109127: e8 64 46 20 00               call    0x18030d790 <$s3Arc20MainThreadTaskRunnerCMa+0x2fabd0>
+18010912c: 90                           nop
+18010912d: 48 83 c4 28                  add     rsp, 0x28
+180109131: 5e                           pop     rsi
+180109132: 41 5d                        pop     r13
+180109134: c3                           ret
+180109135: 66 66 2e 0f 1f 84 00 00 00 00 00     nop     word ptr cs:[rax + rax]
+180109140: 49 c7 45 28 01 00 00 00      mov     qword ptr [r13 + 0x28], 0x1
+180109148: 0f 57 c0                     xorps   xmm0, xmm0
+18010914b: 41 0f 11 45 30               movups  xmmword ptr [r13 + 0x30], xmm0
+180109150: 41 0f 11 45 40               movups  xmmword ptr [r13 + 0x40], xmm0
+180109155: e9 36 46 20 00               jmp     0x18030d790 <$s3Arc20MainThreadTaskRunnerCMa+0x2fabd0>
+18010915a: 66 0f 1f 44 00 00            nop     word ptr [rax + rax]
+180109160: 31 c0                        xor     eax, eax
+180109162: 31 d2                        xor     edx, edx
+180109164: 31 c9                        xor     ecx, ecx
+180109166: 45 31 c0                     xor     r8d, r8d
+180109169: c3                           ret
+18010916a: 66 0f 1f 44 00 00            nop     word ptr [rax + rax]
+180109170: 48 8d 15 79 22 00 00         lea     rdx, [rip + 0x2279]     # 0x18010b3f0 <$s3Arc20MainThreadTaskRunnerCMa+0xf8830>
+180109177: 4c 8d 05 7a 9d 78 04         lea     r8, [rip + 0x4789d7a]   # 0x184892ef8 <$s3Arc20MainThreadTaskRunnerCN+0x51cc70>
+18010917e: 41 b9 6e 01 00 00            mov     r9d, 0x16e
+180109184: e9 f7 00 00 00               jmp     0x180109280 <$s3Arc20MainThreadTaskRunnerCMa+0xf66c0>
+180109189: 0f 1f 80 00 00 00 00         nop     dword ptr [rax]
+180109190: 41 55                        push    r13
+180109192: 56                           push    rsi
+180109193: 48 83 ec 28                  sub     rsp, 0x28
+180109197: 4c 89 e6                     mov     rsi, r12
+18010919a: 48 8d 0d 4f 9d 78 04         lea     rcx, [rip + 0x4789d4f]  # 0x184892ef0 <$s3Arc20MainThreadTaskRunnerCN+0x51cc68>
+1801091a1: 48 8d 15 c8 ff ff ff         lea     rdx, [rip - 0x38]       # 0x180109170 <$s3Arc20MainThreadTaskRunnerCMa+0xf65b0>
+1801091a8: ff 15 8a 3c f2 03            call    qword ptr [rip + 0x3f23c8a] # 0x18402ce38 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc91ec8>
+1801091ae: 4c 8b 2d 43 9d 78 04         mov     r13, qword ptr [rip + 0x4789d43] # 0x184892ef8 <$s3Arc20MainThreadTaskRunnerCN+0x51cc70>
+1801091b5: 49 8b 45 00                  mov     rax, qword ptr [r13]
+1801091b9: 49 89 f4                     mov     r12, rsi
+1801091bc: ff 90 80 00 00 00            call    qword ptr [rax + 0x80]
+1801091c2: 90                           nop
+1801091c3: 48 83 c4 28                  add     rsp, 0x28
+1801091c7: 5e                           pop     rsi
+1801091c8: 41 5d                        pop     r13
+1801091ca: c3                           ret
+1801091cb: 0f 1f 44 00 00               nop     dword ptr [rax + rax]
+1801091d0: 41 55                        push    r13
+1801091d2: 56                           push    rsi
+1801091d3: 48 83 ec 28                  sub     rsp, 0x28
+1801091d7: 4c 89 e6                     mov     rsi, r12
+1801091da: 48 8d 0d 0f 9d 78 04         lea     rcx, [rip + 0x4789d0f]  # 0x184892ef0 <$s3Arc20MainThreadTaskRunnerCN+0x51cc68>
+1801091e1: 48 8d 15 88 ff ff ff         lea     rdx, [rip - 0x78]       # 0x180109170 <$s3Arc20MainThreadTaskRunnerCMa+0xf65b0>
+1801091e8: ff 15 4a 3c f2 03            call    qword ptr [rip + 0x3f23c4a] # 0x18402ce38 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc91ec8>
+1801091ee: 4c 8b 2d 03 9d 78 04         mov     r13, qword ptr [rip + 0x4789d03] # 0x184892ef8 <$s3Arc20MainThreadTaskRunnerCN+0x51cc70>
+1801091f5: 49 8b 45 00                  mov     rax, qword ptr [r13]
+1801091f9: 49 89 f4                     mov     r12, rsi
+1801091fc: ff 90 88 00 00 00            call    qword ptr [rax + 0x88]
+180109202: 90                           nop
+180109203: 48 83 c4 28                  add     rsp, 0x28
+180109207: 5e                           pop     rsi
+180109208: 41 5d                        pop     r13
+18010920a: c3                           ret
+18010920b: 0f 1f 44 00 00               nop     dword ptr [rax + rax]
+
+==============================================================================
+State-check function
+==============================================================================
+
+C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:    file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000180012bc0 <$s3Arc20MainThreadTaskRunnerCMa>:
+180109460: 41 55                        push    r13
+180109462: 41 54                        push    r12
+180109464: 53                           push    rbx
+180109465: 48 83 ec 30                  sub     rsp, 0x30
+180109469: 48 8d 0d 60 fc ff ff         lea     rcx, [rip - 0x3a0]      # 0x1801090d0 <$s3Arc20MainThreadTaskRunnerCMa+0xf6510>
+180109470: 48 8d 15 49 2f 00 00         lea     rdx, [rip + 0x2f49]     # 0x18010c3c0 <$s3Arc20MainThreadTaskRunnerCMa+0xf9800>
+180109477: 4c 8d 05 62 2f 00 00         lea     r8, [rip + 0x2f62]      # 0x18010c3e0 <$s3Arc20MainThreadTaskRunnerCMa+0xf9820>
+18010947e: e8 3d fb ff ff               call    0x180108fc0 <$s3Arc20MainThreadTaskRunnerCMa+0xf6400>
+180109483: 48 85 c0                     test    rax, rax
+180109486: 74 2b                        je      0x1801094b3 <$s3Arc20MainThreadTaskRunnerCMa+0xf68f3>
+180109488: 49 89 c5                     mov     r13, rax
+18010948b: 48 8b 00                     mov     rax, qword ptr [rax]
+18010948e: 45 31 e4                     xor     r12d, r12d
+180109491: ff 90 b0 00 00 00            call    qword ptr [rax + 0xb0]
+180109497: 89 c3                        mov     ebx, eax
+180109499: 4c 89 e9                     mov     rcx, r13
+18010949c: ff 15 ae 39 f2 03            call    qword ptr [rip + 0x3f239ae] # 0x18402ce50 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc91ee0>
+1801094a2: 4d 85 e4                     test    r12, r12
+1801094a5: 75 0e                        jne     0x1801094b5 <$s3Arc20MainThreadTaskRunnerCMa+0xf68f5>
+1801094a7: 89 d8                        mov     eax, ebx
+1801094a9: 48 83 c4 30                  add     rsp, 0x30
+1801094ad: 5b                           pop     rbx
+1801094ae: 41 5c                        pop     r12
+1801094b0: 41 5d                        pop     r13
+1801094b2: c3                           ret
+1801094b3: 0f 0b                        ud2
+1801094b5: 48 c7 44 24 20 95 01 00 00   mov     qword ptr [rsp + 0x20], 0x195
+1801094be: 48 8d 15 ab d5 2c 03         lea     rdx, [rip + 0x32cd5ab]  # 0x1833d6a70 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0x3bb00>
+1801094c5: 41 b8 2e 00 00 00            mov     r8d, 0x2e
+1801094cb: 4c 89 e1                     mov     rcx, r12
+1801094ce: 41 b1 01                     mov     r9b, 0x1
+1801094d1: e8 ea 49 28 03               call    0x18338dec0 <$s3Arc20MainThreadTaskRunnerCMa+0x337b300>
+1801094d6: cc                           int3
+1801094d7: 66 0f 1f 84 00 00 00 00 00   nop     word ptr [rax + rax]
+
+==============================================================================
+Caller: state-check and branch
+==============================================================================
+
+C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:    file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000180001000 <.text>:
+180009f7e: 49 89 c6                     mov     r14, rax
+180009f81: 48 89 d9                     mov     rcx, rbx
+180009f84: ff 15 ce 2c 02 04            call    qword ptr [rip + 0x4022cce] # 0x18402cc58 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc91ce8>
+180009f8a: 4d 85 f6                     test    r14, r14
+180009f8d: 0f 84 3e 0c 00 00            je      0x18000abd1 <.text+0x9bd1>
+180009f93: 48 89 bc 24 c8 00 00 00      mov     qword ptr [rsp + 0xc8], rdi
+180009f9b: 4d 89 f5                     mov     r13, r14
+180009f9e: e8 bd f4 0f 00               call    0x180109460 <$s3Arc20MainThreadTaskRunnerCMa+0xf68a0>
+180009fa3: a8 01                        test    al, 0x1
+180009fa5: 0f 84 1d 0c 00 00            je      0x18000abc8 <.text+0x9bc8>
+180009fab: 31 c9                        xor     ecx, ecx
+180009fad: e8 1e 57 03 00               call    0x18003f6d0 <$s3Arc20MainThreadTaskRunnerCMa+0x2cb10>
+180009fb2: 49 89 c5                     mov     r13, rax
+180009fb5: e8 66 c5 03 00               call    0x180046520 <$s3Arc20MainThreadTaskRunnerCMa+0x33960>
+180009fba: e8 81 8a ff ff               call    0x180002a40 <.text+0x1a40>
+180009fbf: e8 3c 81 ff ff               call    0x180002100 <.text+0x1100>
+180009fc4: e8 67 cc ff ff               call    0x180006c30 <.text+0x5c30>
+
+==============================================================================
+Caller: post-check continuation
+==============================================================================
+
+C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll:    file format coff-x86-64
+
+Disassembly of section .text:
+
+0000000180001000 <.text>:
+18000abc0: 0f 0b                        ud2
+18000abc2: 0f 0b                        ud2
+18000abc4: 0f 0b                        ud2
+18000abc6: 0f 0b                        ud2
+18000abc8: 4c 89 f1                     mov     rcx, r14
+18000abcb: ff 15 7f 22 02 04            call    qword ptr [rip + 0x402227f] # 0x18402ce50 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc91ee0>
+18000abd1: 48 8d 05 c8 ef 38 03         lea     rax, [rip + 0x338efc8]  # 0x183399ba0
+18000abd8: 48 b9 00 00 00 00 00 00 00 80        movabs  rcx, -0x8000000000000000
+18000abe2: 48 09 c1                     or      rcx, rax
+18000abe5: 49 b9 2b 00 00 00 00 00 00 d0        movabs  r9, -0x2fffffffffffffd5
+18000abef: 49 83 c1 f9                  add     r9, -0x7
+18000abf3: 48 89 74 24 28               mov     qword ptr [rsp + 0x28], rsi
+18000abf8: 48 89 4c 24 20               mov     qword ptr [rsp + 0x20], rcx
+18000abfd: c7 44 24 48 00 00 00 00      mov     dword ptr [rsp + 0x48], 0x0
+18000ac05: 48 c7 44 24 40 27 00 00 00   mov     qword ptr [rsp + 0x40], 0x27
+18000ac0e: c6 44 24 38 02               mov     byte ptr [rsp + 0x38], 0x2
+18000ac13: 48 c7 44 24 30 2b 00 00 00   mov     qword ptr [rsp + 0x30], 0x2b
+18000ac1c: 48 8d 0d 8d ef 38 03         lea     rcx, [rip + 0x338ef8d]  # 0x183399bb0
+18000ac23: ba 0b 00 00 00               mov     edx, 0xb
+18000ac28: 41 b0 02                     mov     r8b, 0x2
+18000ac2b: ff 15 bf 08 02 04            call    qword ptr [rip + 0x40208bf] # 0x18402b4f0 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc90580>
+18000ac31: cc                           int3
+18000ac32: 66 66 66 66 66 2e 0f 1f 84 00 00 00 00 00    nop     word ptr cs:[rax + rax]
+18000ac40: 48 83 ec 28                  sub     rsp, 0x28
+18000ac44: 48 8d 0d 95 a3 87 04         lea     rcx, [rip + 0x487a395]  # 0x184884fe0 <$s3Arc20MainThreadTaskRunnerCN+0x50ed58>
+18000ac4b: 48 8d 15 1e 00 00 00         lea     rdx, [rip + 0x1e]       # 0x18000ac70 <.text+0x9c70>
+18000ac52: ff 15 e0 21 02 04            call    qword ptr [rip + 0x40221e0] # 0x18402ce38 <$s3Arc20MainThreadTaskRunnerC011postDelayedD0_5delayyyyc_SdtFTq+0xc91ec8>
+18000ac58: 48 8d 05 71 a3 87 04         lea     rax, [rip + 0x487a371]  # 0x184884fd0 <$s3Arc20MainThreadTaskRunnerCN+0x50ed48>
+18000ac5f: 48 83 c4 28                  add     rsp, 0x28
+18000ac63: c3                           ret
+18000ac64: 66 66 66 2e 0f 1f 84 00 00 00 00 00  nop     word ptr cs:[rax + rax]
+18000ac70: 41 55                        push    r13
+18000ac72: 56                           push    rsi
+18000ac73: 53                           push    rbx
+18000ac74: 48 81 ec d0 00 00 00         sub     rsp, 0xd0
+18000ac7b: 48 8d 0d 66 f0 38 03         lea     rcx, [rip + 0x338f066]  # 0x183399ce8
