@@ -1,0 +1,172 @@
+﻿ARC AUTH DISPATCH TARGETS
+Date: 2026-12-19 04:33:48
+PID: 10360
+Process path: C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.exe
+
+RELEVANT MODULES
+Arc.exe 0x7FF745540000-0x7FF7458FF000 size=0x3BF000
+  C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.exe
+windows.storage.dll 0x7FFB4DCC0000-0x7FFB4E584000 size=0x8C4000
+  C:\WINDOWS\SYSTEM32\windows.storage.dll
+windows.staterepositorycore.dll 0x7FFB32E60000-0x7FFB32E7D000 size=0x1D000
+  C:\WINDOWS\SYSTEM32\windows.staterepositorycore.dll
+ArcCore.dll 0x7FFA2D5A0000-0x7FFA40052000 size=0x12AB2000
+  C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\ArcCore.dll
+
+FUNCTION TARGETS
+Metadata descriptor A +0x40
+  Address: 0x7FFA76C79D50
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor A +0x48
+  Address: 0x7FFA76C7A8F0
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor A +0x50
+  Address: 0x7FFA76C46540
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor A +0x58
+  Address: 0x7FFA76C46630
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor A +0x60
+  Address: 0x7FFA76C466D0
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor A +0x68
+  Address: 0x7FFA76D3D8F0
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor A +0x70
+  Address: 0x7FFA76D3D950
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor A +0x78
+  Address: 0x7FFA76D3D970
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor A +0x80
+  Address: 0x7FFA76C79D70
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor A +0x88
+  Address: 0x7FFA76C79E50
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor A +0x90
+  Address: 0x7FFA76C79FF0
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor A +0x98
+  Address: 0x7FFA76C7A1A0
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor A +0xA0
+  Address: 0x7FFA76C7A450
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor A +0xA8
+  Address: 0x7FFA76C7A540
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor A +0xB0
+  Address: 0x7FFA76C7A690
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor A +0xB8
+  Address: 0x7FFA76C7A7C0
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor A +0xC8
+  Address: 0x7FFA76C7BA00
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor B +0x40
+  Address: 0x7FFA76C7A980
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor B +0x48
+  Address: 0x7FFA76C7B8D0
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor B +0x50
+  Address: 0x7FFA76C46540
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor B +0x58
+  Address: 0x7FFA76C46630
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor B +0x60
+  Address: 0x7FFA76C466D0
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor B +0x68
+  Address: 0x7FFA76D3D8F0
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor B +0x70
+  Address: 0x7FFA76D3D950
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor B +0x78
+  Address: 0x7FFA76D3D970
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor B +0x80
+  Address: 0x7FFA76C7A9A0
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor B +0x88
+  Address: 0x7FFA76C7AB50
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor B +0x90
+  Address: 0x7FFA76C7ACC0
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor B +0xA0
+  Address: 0x7FFA76C7BA10
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor B +0xF0
+  Address: 0x7FFA76C7AF20
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+Metadata descriptor B +0xF8
+  Address: 0x7FFA76C7B8E0
+  Module: <no loaded module range>
+  Bytes: <unreadable>
+
+STATIC FUNCTION ADDRESS MAPPING
