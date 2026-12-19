@@ -1,0 +1,6 @@
+﻿ARC LIVE MEMORY ANALYSIS
+Date: 2026-12-19 04:28:14
+Expected DLL: C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll
+
+No Arc process with the expected Arc.dll was found.
+Ensure Arc is open and retry.
