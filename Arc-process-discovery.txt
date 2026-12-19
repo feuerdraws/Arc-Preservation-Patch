@@ -1,3 +1,44 @@
-﻿ARC PROCESS DISCOVERY — 12/19/2026 04:29:03
-Matching processes: 0
+﻿ARC PROCESS DISCOVERY — 12/19/2026 04:29:42
+Matching processes: 4
+
+PID: 14956
+Name: Arc.exe
+Executable: C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.exe
+Command line: "C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.exe" 
+MODULE: Arc.exe | C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.exe | Base: 0x7FF745540000
+MODULE: Arc.dll | C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.dll | Base: 0x7FFA76B70000
+MODULE: swiftWinSDK.dll | C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\swiftWinSDK.dll | Base: 0x7FFAAD6A0000
+MODULE: swiftCore.dll | C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\swiftCore.dll | Base: 0x7FFA99300000
+MODULE: swift_StringProcessing.dll | C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\swift_StringProcessing.dll | Base: 0x7FFAA9730000
+MODULE: swift_Concurrency.dll | C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\swift_Concurrency.dll | Base: 0x7FFAA9690000
+MODULE: swiftCRT.dll | C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\swiftCRT.dll | Base: 0x7FFAACF40000
+MODULE: swiftRegexBuilder.dll | C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\swiftRegexBuilder.dll | Base: 0x7FFAACD80000
+MODULE: swiftDispatch.dll | C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\swiftDispatch.dll | Base: 0x7FFAAAB80000
+MODULE: swift_RegexParser.dll | C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\swift_RegexParser.dll | Base: 0x7FFA9E390000
+MODULE: swiftObservation.dll | C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\swiftObservation.dll | Base: 0x7FFAAA400000
+MODULE: swiftSynchronization.dll | C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\swiftSynchronization.dll | Base: 0x7FFAA93D0000
+MODULE: ArcCore.dll | C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\ArcCore.dll | Base: 0x7FFA2D5A0000
+MODULE: capauthz.dll | C:\WINDOWS\SYSTEM32\capauthz.dll | Base: 0x7FFB21AD0000
+MODULE: Windows.Storage.Search.dll | C:\WINDOWS\system32\Windows.Storage.Search.dll | Base: 0x7FFACEFB0000
+
+PID: 16712
+Name: Arc.exe
+Executable: C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.exe
+Command line: "C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.exe" --type=gpu-process --gpu-recent-crash-count=0 --no-pre-read-main-dll --user-data-dir="C:\Users\Feuer\AppData\Local\Packages\TheBrowserCompany.Arc_ttt1ap7aakyb4\LocalCache\Local\Arc\User Data" --bcny-app-id=0 --ignored-gpu-blocklist-rules=74 --gpu-preferences=WAAAAAAAAABgAACBAAAAAAAAAAAAAGAAQAAAAAAAAAADAAAAAAAAADgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAKAAAAAAAAAAoAAAAAAAAAAgAAAAAAAAAEAAAAAIAAAABAAAAAAAAAAgAAAAAAAAACAAAAAAAAAA= --metrics-shmem-handle=3012,i,1982059738900469923,3565189951696319893,262144 --field-trial-handle=3096,i,11023505559913075555,11584283066461597406,262144 --variations-seed-version --pseudonymization-salt-handle=3100,i,7046470097397161454,8915040679815566589,4 --trace-process-track-uuid=3190708988185955192 --mojo-platform-channel-handle=3092 /prefetch:2
+MODULE: Arc.exe | C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.exe | Base: 0x7FF745540000
+MODULE: ArcCore.dll | C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\ArcCore.dll | Base: 0x7FFA2D5A0000
+
+PID: 5624
+Name: Arc.exe
+Executable: C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.exe
+Command line: "C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.exe" --type=utility --utility-sub-type=network.mojom.NetworkService --lang=pt-BR --service-sandbox-type=none --no-pre-read-main-dll --user-data-dir="C:\Users\Feuer\AppData\Local\Packages\TheBrowserCompany.Arc_ttt1ap7aakyb4\LocalCache\Local\Arc\User Data" --bcny-app-id=0 --metrics-shmem-handle=3312,i,5342282403415436034,8597421034607413800,524288 --field-trial-handle=3096,i,11023505559913075555,11584283066461597406,262144 --variations-seed-version --pseudonymization-salt-handle=3100,i,7046470097397161454,8915040679815566589,4 --trace-process-track-uuid=3190708989122997041 --mojo-platform-channel-handle=3296 /prefetch:11
+MODULE: Arc.exe | C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.exe | Base: 0x7FF745540000
+MODULE: ArcCore.dll | C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\ArcCore.dll | Base: 0x7FFA2D5A0000
+
+PID: 10360
+Name: Arc.exe
+Executable: C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.exe
+Command line: "C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.exe" --type=utility --utility-sub-type=storage.mojom.StorageService --lang=pt-BR --service-sandbox-type=service --no-pre-read-main-dll --user-data-dir="C:\Users\Feuer\AppData\Local\Packages\TheBrowserCompany.Arc_ttt1ap7aakyb4\LocalCache\Local\Arc\User Data" --bcny-app-id=0 --metrics-shmem-handle=3604,i,4931163561837001375,8312741484699543745,524288 --field-trial-handle=3096,i,11023505559913075555,11584283066461597406,262144 --variations-seed-version --pseudonymization-salt-handle=3100,i,7046470097397161454,8915040679815566589,4 --trace-process-track-uuid=3190708990060038890 --mojo-platform-channel-handle=3680 /prefetch:13
+MODULE: Arc.exe | C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\Arc.exe | Base: 0x7FF745540000
+MODULE: ArcCore.dll | C:\Program Files\WindowsApps\TheBrowserCompany.Arc_1.137.1.2_x64__ttt1ap7aakyb4\ArcCore.dll | Base: 0x7FFA2D5A0000
 
